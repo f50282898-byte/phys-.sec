@@ -1,0 +1,1174 @@
+[
+  {
+    "id": "bank_ch6_01",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A constant force of $60\\text{ N}$ at an angle of $60^\\circ$ above the horizontal pulls a box $12\\text{ m}$ across a horizontal floor as shown. What is the work done by this force?",
+    "options": [
+      "$360.0\\text{ J}$",
+      "$623.5\\text{ J}$",
+      "$720.0\\text{ J}$",
+      "$-360.0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"72\" width=\"76\" height=\"48\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m</text><line x1=\"151\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"151\" y1=\"90\" x2=\"245\" y2=\"38\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255,32 241,34 247,44\" fill=\"#0284C7\"/><path d=\"M 196,90 A 45,45 0 0 0 190,68\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">60°</text><text x=\"255\" y=\"25\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 60 N</text></svg>",
+    "keywords": [
+      "work done"
+    ],
+    "explanation": "نستخدم قانون الشغل لقوة ثابتة:\n$$W = F\\Delta x \\cos\\theta = 60 \\times 12 \\times \\cos 60^\\circ = 360.0\\text{ J}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج استخدام $\\sin 60^\\circ$ بدل $\\cos 60^\\circ$ في قانون الشغل!",
+      "هذا ناتج $F \\Delta x$ مع نسيان ضرب $\\cos\\theta$!",
+      "إشارة سالبة خاطئة؛ القوة تسحب مع اتجاه الإزاحة إذن الشغل موجب."
+    ],
+    "lessonSlideRef": "ch6_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_02",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A constant force of $90\\text{ N}$ at an angle of $37^\\circ$ above the horizontal pulls a box $8\\text{ m}$ across a horizontal floor. What is the work done by this force?",
+    "options": [
+      "$433.3\\text{ J}$",
+      "$575.0\\text{ J}$",
+      "$720.0\\text{ J}$",
+      "$-575.0\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "work done"
+    ],
+    "explanation": "نستخدم قانون الشغل لقوة ثابتة:\n$$W = F\\Delta x \\cos\\theta = 90 \\times 8 \\times \\cos 37^\\circ = 575.0\\text{ J}$$",
+    "whyWrong": [
+      "هذا ناتج استخدام $\\sin 37^\\circ$ بدل $\\cos 37^\\circ$ في قانون الشغل!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج $F \\Delta x$ مع نسيان ضرب $\\cos\\theta$!",
+      "إشارة سالبة خاطئة؛ القوة تسحب مع اتجاه الإزاحة إذن الشغل موجب."
+    ],
+    "lessonSlideRef": "ch6_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_03",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $15\\text{ kg}$ crate slides $8.0\\text{ m}$ across a flat horizontal floor. How much work is done by the normal force on the crate during this displacement? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$1200\\text{ J}$",
+      "$-1200\\text{ J}$",
+      "$0\\text{ J}$",
+      "$600\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "work done"
+    ],
+    "explanation": "القوة العمودية $N$ تتجه للأعلى عموديًا على الإزاحة الأفقية ($\\theta = 90^\\circ$). وبما أن $\\cos 90^\\circ = 0$ فإن شغلها يساوي صفرًا دائمًا:\n$$W_N = N \\Delta x \\cos 90^\\circ = 0\\text{ J}$$",
+    "whyWrong": [
+      "هذا ناتج ضرب الوزن في المسافة الأفقية ($150 \\times 8 = 1200\\text{ J}$) مع نسيان $\\cos 90^\\circ = 0$!",
+      "شغل القوة العمودية على الإزاحة يساوي صفرًا دائمًا وليس سالبًا.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "لا يُبذل أي شغل عندما تكون الزاوية $90^\\circ$."
+    ],
+    "lessonSlideRef": "ch6_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_04",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A wooden block slides $14\\text{ m}$ to the right across a rough horizontal floor against a constant kinetic friction force of $35\\text{ N}$. What is the work done by the friction force?",
+    "options": [
+      "$490.0\\text{ J}$",
+      "$-35.0\\text{ J}$",
+      "$0\\text{ J}$",
+      "$-490.0\\text{ J}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "work done"
+    ],
+    "explanation": "قوة الاحتكاك الحركي تعاكس اتجاه الإزاحة بزاوية $\\theta = 180^\\circ$ ($\\cos 180^\\circ = -1$):\n$$W_{f_k} = f_k \\Delta x \\cos 180^\\circ = 35 \\times 14 \\times (-1) = -490.0\\text{ J}$$",
+    "whyWrong": [
+      "فخ الإشارة! الاحتكاك دائمًا يعاكس الحركة ($\\theta = 180^\\circ$) إذن شغله سالب دائمًا.",
+      "هذا مقدار القوة فقط دون ضربها في الإزاحة.",
+      "الاحتكاك يبذل شغلًا سالبًا لأنه موازٍ ومعاكس للحركة، وليس عموديًا.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_05",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A force $F = 80\\text{ N}$ at $\\theta = 60^\\circ$ above the horizontal pulls a crate $10\\text{ m}$ horizontally as shown against a kinetic friction force of $15\\text{ N}$. Find the net work done on the crate.",
+    "options": [
+      "$250.0\\text{ J}$",
+      "$400.0\\text{ J}$",
+      "$550.0\\text{ J}$",
+      "$650.0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"72\" width=\"76\" height=\"48\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m</text><line x1=\"151\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"151\" y1=\"90\" x2=\"245\" y2=\"38\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255,32 241,34 247,44\" fill=\"#0284C7\"/><path d=\"M 196,90 A 45,45 0 0 0 190,68\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">60°</text><text x=\"255\" y=\"25\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 80 N</text></svg>",
+    "keywords": [
+      "net work",
+      "work done"
+    ],
+    "explanation": "1) شغل السحب: $W_F = 80 \\times 10 \\times \\cos 60^\\circ = 400.0\\text{ J}$.\n2) شغل الاحتكاك: $W_f = -15 \\times 10 = -150.0\\text{ J}$ وشغل $N, mg$ صفر.\n3) الشغل المحصّل: $$W_{\\text{net}} = 400.0 - 150.0 = 250.0\\text{ J}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا شغل قوة السحب وحدها مع نسيان طرح شغل الاحتكاك السالب!",
+      "هذا ناتج جمع شغل الاحتكاك بدل طرحه!",
+      "هذا ناتج إهمال $\\cos 60^\\circ$ لقوة السحب المائلة."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_06",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A force $F = 50\\text{ N}$ at $\\theta = 37^\\circ$ above the horizontal pulls a crate $6\\text{ m}$ horizontally against a kinetic friction force of $12\\text{ N}$. Find the net work done on the crate.",
+    "options": [
+      "$239.6\\text{ J}$",
+      "$167.6\\text{ J}$",
+      "$311.6\\text{ J}$",
+      "$228.0\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "net work",
+      "work done"
+    ],
+    "explanation": "1) شغل السحب: $W_F = 50 \\times 6 \\times \\cos 37^\\circ = 239.6\\text{ J}$.\n2) شغل الاحتكاك: $W_f = -12 \\times 6 = -72.0\\text{ J}$ وشغل $N, mg$ صفر.\n3) الشغل المحصّل: $$W_{\\text{net}} = 239.6 - 72.0 = 167.6\\text{ J}$$",
+    "whyWrong": [
+      "هذا شغل قوة السحب وحدها مع نسيان طرح شغل الاحتكاك السالب!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج جمع شغل الاحتكاك بدل طرحه!",
+      "هذا ناتج إهمال $\\cos 37^\\circ$ لقوة السحب المائلة."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_07",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $500\\text{ N}$ box is pushed $9\\text{ m}$ across a rough horizontal floor at constant velocity by a horizontal force of $120\\text{ N}$. What is the net work done on the box?",
+    "options": [
+      "$1080\\text{ J}$",
+      "$-1080\\text{ J}$",
+      "$0\\text{ J}$",
+      "$4500\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "net work"
+    ],
+    "explanation": "كلمة السر هي (constant velocity = سرعة ثابتة)، وهي تعني $a = 0 \\implies F_{\\text{net}} = 0$ و$\\Delta K = 0$. وبحسب مبرهنة الشغل والطاقة فإن الشغل المحصّل يساوي صفرًا فورًا:\n$$W_{\\text{net}} = 0\\text{ J}$$",
+    "whyWrong": [
+      "هذا شغل قوة السحب وحدها، لكن الاحتكاك يلغيه تمامًا عند السرعة الثابتة ليصبح $W_{\\text{net}} = 0$!",
+      "هذا شغل الاحتكاك وحده وليس الشغل المحصّل.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "الوزن عمودي على الإزاحة الأفقية وشغله صفر."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_08",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $300\\text{ N}$ box is pushed $14\\text{ m}$ across a rough horizontal floor at constant velocity by a horizontal force of $75\\text{ N}$. What is the net work done on the box?",
+    "options": [
+      "$1050\\text{ J}$",
+      "$-1050\\text{ J}$",
+      "$4200\\text{ J}$",
+      "$0\\text{ J}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "net work"
+    ],
+    "explanation": "كلمة السر هي (constant velocity = سرعة ثابتة)، وهي تعني $a = 0 \\implies F_{\\text{net}} = 0$ و$\\Delta K = 0$. وبحسب مبرهنة الشغل والطاقة فإن الشغل المحصّل يساوي صفرًا فورًا:\n$$W_{\\text{net}} = 0\\text{ J}$$",
+    "whyWrong": [
+      "هذا شغل قوة السحب وحدها، لكن الاحتكاك يلغيه تمامًا عند السرعة الثابتة ليصبح $W_{\\text{net}} = 0$!",
+      "هذا شغل الاحتكاك وحده وليس الشغل المحصّل.",
+      "الوزن عمودي على الإزاحة الأفقية وشغله صفر.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_09",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "How much work must a worker do to push a heavy crate $8\\text{ m}$ across a horizontal floor at constant speed against a friction force of $185\\text{ N}$?",
+    "options": [
+      "$1480\\text{ J}$",
+      "$-1480\\text{ J}$",
+      "$0\\text{ J}$",
+      "$2960\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant speed",
+      "work done"
+    ],
+    "explanation": "لتحريك الصندوق بسرعة ثابتة (constant speed) يطبق العامل قوة تساوي الاحتكاك تمامًا بنفس اتجاه الحركة ($\\theta = 0^\\circ$):\n$$W_{\\text{worker}} = f_k \\Delta x = 185 \\times 8 = +1480\\text{ J}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا شغل الاحتكاك السالب؛ السؤال يطلب الشغل الذي يبذله العامل وهو موجب!",
+      "صفر هو الشغل **المحصّل** الكلي، أما الشغل المطلوب من العامل وحده فموجب ويساوي $f_k \\Delta x$!",
+      "قيمة مضاعفة عن الشغل الحقيقي المطلوب."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_10",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "How much work must a worker do to push a heavy crate $6\\text{ m}$ across a horizontal floor at constant speed against a friction force of $310\\text{ N}$?",
+    "options": [
+      "$-1860\\text{ J}$",
+      "$1860\\text{ J}$",
+      "$0\\text{ J}$",
+      "$3720\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant speed",
+      "work done"
+    ],
+    "explanation": "لتحريك الصندوق بسرعة ثابتة (constant speed) يطبق العامل قوة تساوي الاحتكاك تمامًا بنفس اتجاه الحركة ($\\theta = 0^\\circ$):\n$$W_{\\text{worker}} = f_k \\Delta x = 310 \\times 6 = +1860\\text{ J}$$",
+    "whyWrong": [
+      "هذا شغل الاحتكاك السالب؛ السؤال يطلب الشغل الذي يبذله العامل وهو موجب!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "صفر هو الشغل **المحصّل** الكلي، أما الشغل المطلوب من العامل وحده فموجب ويساوي $f_k \\Delta x$!",
+      "قيمة مضاعفة عن الشغل الحقيقي المطلوب."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_11",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $3.5\\text{ kg}$ stone falls vertically downward a distance of $4.0\\text{ m}$. What is the work done by gravity on the stone? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$-140.0\\text{ J}$",
+      "$1400.0\\text{ J}$",
+      "$+140.0\\text{ J}$",
+      "$14.0\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "potential energy",
+      "work done"
+    ],
+    "explanation": "عند السقوط للأسفل تتفق الجاذبية مع الإزاحة ($y_f < y_i$):\n$$W_g = -mg(y_f - y_i) = +3.5 \\times 10 \\times 4.0 = +140.0\\text{ J}$$",
+    "whyWrong": [
+      "فخ الإشارة! الجسم يسقط (falls) باتجاه الجاذبية، فشغل الجاذبية موجب دائمًا!",
+      "خطأ في الفاصلة العشرية بزيادة $10$ أضعاف.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان الضرب في $g = 10$!"
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_12",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ kg}$ bag is lifted vertically upward by $6.0\\text{ m}$. What is the work done by the gravitational force on the bag? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$+235.2\\text{ J}$",
+      "$-240.0\\text{ J}$",
+      "$-24.0\\text{ J}$",
+      "$-235.2\\text{ J}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "potential energy",
+      "work done"
+    ],
+    "explanation": "عند الرفع للأعلى يزداد الارتفاع ($y_f - y_i = +6.0\\text{ m}$) فيكون شغل الجاذبية سالبًا:\n$$W_g = -mg(y_f - y_i) = -4.0 \\times 9.8 \\times 6.0 = -235.2\\text{ J}$$",
+    "whyWrong": [
+      "إشارة موجبة خاطئة؛ عند الرفع للأعلى يعاكس الوزن الإزاحة فشغل الجاذبية سالب!",
+      "هذا الناتج لو استخدمت $g = 10$ بدل $g = 9.8$ المطلوبة!",
+      "هذا ناتج نسيان الضرب في $g = 9.8$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_13",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $12\\text{ kg}$ box is pulled $8\\text{ m}$ up a $30^\\circ$ incline as shown. Find the work done by gravity on the box. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$-480.0\\text{ J}$",
+      "$+480.0\\text{ J}$",
+      "$-960.0\\text{ J}$",
+      "$-831.4\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">12 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">d = 8 m (up)</text></g></svg>",
+    "keywords": [
+      "potential energy",
+      "work done",
+      "incline"
+    ],
+    "explanation": "نحسب أولًا الارتفاع الرأسي: $\\Delta y = 8\\sin 30^\\circ = 4.00\\text{ m}$. ولأن الجسم يصعد للأعلى يكون شغل الجاذبية سالبًا:\n$$W_g = -mg\\Delta y = -12 \\times 10 \\times 4.00 = -480.0\\text{ J}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "إشارة موجبة خاطئة؛ الجسم يصعد للأعلى (up) فشغل الجاذبية سالب!",
+      "هذا ناتج استخدام طول المنحدر $8\\text{ m}$ بدل الارتفاع الرأسي $L\\sin 30^\\circ$!",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ لحساب الارتفاع!"
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_14",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $20\\text{ kg}$ box is pulled $5\\text{ m}$ up a $30^\\circ$ incline. Find the work done by gravity on the box. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$+490.0\\text{ J}$",
+      "$-490.0\\text{ J}$",
+      "$-980.0\\text{ J}$",
+      "$-848.7\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "potential energy",
+      "work done",
+      "incline"
+    ],
+    "explanation": "نحسب أولًا الارتفاع الرأسي: $\\Delta y = 5\\sin 30^\\circ = 2.50\\text{ m}$. ولأن الجسم يصعد للأعلى يكون شغل الجاذبية سالبًا:\n$$W_g = -mg\\Delta y = -20 \\times 9.8 \\times 2.50 = -490.0\\text{ J}$$",
+    "whyWrong": [
+      "إشارة موجبة خاطئة؛ الجسم يصعد للأعلى (up) فشغل الجاذبية سالب!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج استخدام طول المنحدر $5\\text{ m}$ بدل الارتفاع الرأسي $L\\sin 30^\\circ$!",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ لحساب الارتفاع!"
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_15",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $6\\text{ kg}$ block slides $10\\text{ m}$ down a $30^\\circ$ incline as shown. What is the work done by the gravitational force on the block? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$-300.0\\text{ J}$",
+      "$+600.0\\text{ J}$",
+      "$+300.0\\text{ J}$",
+      "$+519.6\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">6 kg</text><line x1=\"26\" y1=\"-15\" x2=\"82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"92,-15 80,-21 80,-9\" fill=\"#0284C7\"/><text x=\"72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">d = 10 m (down)</text></g></svg>",
+    "keywords": [
+      "potential energy",
+      "work done",
+      "incline"
+    ],
+    "explanation": "عند النزول على السطح المائل يقل الارتفاع بمقدار $h = 10\\sin 30^\\circ = 5.00\\text{ m}$ فيكون شغل الجاذبية موجبًا:\n$$W_g = +mgh = +6 \\times 10 \\times 5.00 = +300.0\\text{ J}$$",
+    "whyWrong": [
+      "إشارة سالبة خاطئة؛ الجسم ينزلق للأسفل (down) فيكون شغل الجاذبية موجبًا!",
+      "هذا ناتج ضرب في طول المنحدر $10\\text{ m}$ بدل الارتفاع الرأسي $L\\sin 30^\\circ$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$!"
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_16",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $8\\text{ kg}$ block slides $5\\text{ m}$ down a $37^\\circ$ incline. What is the work done by the gravitational force on the block? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$-235.9\\text{ J}$",
+      "$+392.0\\text{ J}$",
+      "$+313.1\\text{ J}$",
+      "$+235.9\\text{ J}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "potential energy",
+      "work done",
+      "incline"
+    ],
+    "explanation": "عند النزول على السطح المائل يقل الارتفاع بمقدار $h = 5\\sin 37^\\circ = 3.01\\text{ m}$ فيكون شغل الجاذبية موجبًا:\n$$W_g = +mgh = +8 \\times 9.8 \\times 3.01 = +235.9\\text{ J}$$",
+    "whyWrong": [
+      "إشارة سالبة خاطئة؛ الجسم ينزلق للأسفل (down) فيكون شغل الجاذبية موجبًا!",
+      "هذا ناتج ضرب في طول المنحدر $5\\text{ m}$ بدل الارتفاع الرأسي $L\\sin 37^\\circ$!",
+      "هذا ناتج استخدام $\\cos 37^\\circ$ بدل $\\sin 37^\\circ$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_17",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "How much net work must be done to stop a $1200\\text{ kg}$ car traveling at $108\\text{ km/hr}$?",
+    "options": [
+      "$-5.40 \\times 10^{5}\\text{ J}$",
+      "$5.40 \\times 10^{5}\\text{ J}$",
+      "$-1.08 \\times 10^{6}\\text{ J}$",
+      "$-7.00 \\times 10^{6}\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stop",
+      "kinetic energy",
+      "net work"
+    ],
+    "explanation": "1) نحوّل السرعة إلى $\\text{m/s}$ بالقسمة على $3.6$: $v_i = 108 / 3.6 = 30.0\\text{ m/s}$.\n2) تتوقف السيارة أي $v_f = 0$: $$W_{\\text{net}} = 0 - \\frac{1}{2} m v_i^2 = -0.5(1200)(30.0)^2 = -540000\\text{ J}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "إشارة موجبة خاطئة؛ لإيقاف جسم متحرك لا بد أن يكون الشغل المحصّل سالبًا!",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في قانون الطاقة الحركية!",
+      "فخ الوحدات! تم تربيع السرعة بوحدة $\\text{km/hr}$ دون قسمتها على $3.6$ أولًا!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_18",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "How much net work must be done to stop a $900\\text{ kg}$ car traveling at $90\\text{ km/hr}$?",
+    "options": [
+      "$2.81 \\times 10^{5}\\text{ J}$",
+      "$-2.81 \\times 10^{5}\\text{ J}$",
+      "$-5.62 \\times 10^{5}\\text{ J}$",
+      "$-3.65 \\times 10^{6}\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stop",
+      "kinetic energy",
+      "net work"
+    ],
+    "explanation": "1) نحوّل السرعة إلى $\\text{m/s}$ بالقسمة على $3.6$: $v_i = 90 / 3.6 = 25.0\\text{ m/s}$.\n2) تتوقف السيارة أي $v_f = 0$: $$W_{\\text{net}} = 0 - \\frac{1}{2} m v_i^2 = -0.5(900)(25.0)^2 = -281250\\text{ J}$$",
+    "whyWrong": [
+      "إشارة موجبة خاطئة؛ لإيقاف جسم متحرك لا بد أن يكون الشغل المحصّل سالبًا!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في قانون الطاقة الحركية!",
+      "فخ الوحدات! تم تربيع السرعة بوحدة $\\text{km/hr}$ دون قسمتها على $3.6$ أولًا!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_19",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "How much net work must be done to stop a $1440\\text{ kg}$ car traveling at $54\\text{ km/hr}$?",
+    "options": [
+      "$1.62 \\times 10^{5}\\text{ J}$",
+      "$-3.24 \\times 10^{5}\\text{ J}$",
+      "$-1.62 \\times 10^{5}\\text{ J}$",
+      "$-2.10 \\times 10^{6}\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stop",
+      "kinetic energy",
+      "net work"
+    ],
+    "explanation": "1) نحوّل السرعة إلى $\\text{m/s}$ بالقسمة على $3.6$: $v_i = 54 / 3.6 = 15.0\\text{ m/s}$.\n2) تتوقف السيارة أي $v_f = 0$: $$W_{\\text{net}} = 0 - \\frac{1}{2} m v_i^2 = -0.5(1440)(15.0)^2 = -162000\\text{ J}$$",
+    "whyWrong": [
+      "إشارة موجبة خاطئة؛ لإيقاف جسم متحرك لا بد أن يكون الشغل المحصّل سالبًا!",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في قانون الطاقة الحركية!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "فخ الوحدات! تم تربيع السرعة بوحدة $\\text{km/hr}$ دون قسمتها على $3.6$ أولًا!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_20",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What net work is required to accelerate a $4.0\\text{ kg}$ object from $v_i = 3.0\\text{ m/s}$ to $v_f = 7.0\\text{ m/s}$?",
+    "options": [
+      "$32.0\\text{ J}$",
+      "$160.0\\text{ J}$",
+      "$98.0\\text{ J}$",
+      "$80.0\\text{ J}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "نطبّق مبرهنة الشغل والطاقة ($W_{\\text{net}} = K_f - K_i$):\n$$W_{\\text{net}} = \\frac{1}{2}(4.0)(7.0^2 - 3.0^2) = 2.0(49 - 9) = 80.0\\text{ J}$$",
+    "whyWrong": [
+      "فخ جبري شهير! $\\Delta K = \\frac{1}{2}m(v_f^2 - v_i^2)$ وليس $\\frac{1}{2}m(v_f - v_i)^2$!",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في الطاقة الحركية!",
+      "هذا الطاقة الحركية النهائية فقط مع إهمال الطاقة الابتدائية $K_i$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_21",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $2.0\\text{ kg}$ cart initially moving at $v_i = 4.0\\text{ m/s}$ receives $+33\\text{ J}$ of net work. What is its final speed?",
+    "options": [
+      "$7.0\\text{ m/s}$",
+      "$5.7\\text{ m/s}$",
+      "$49.0\\text{ m/s}$",
+      "$4.1\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "من مبرهنة الشغل والطاقة: $W_{\\text{net}} = \\frac{1}{2}m v_f^2 - \\frac{1}{2}m v_i^2$.\n$$33 = 0.5(2.0)v_f^2 - 0.5(2.0)(4.0)^2 \\implies v_f^2 = 33 + 16 = 49 \\implies v_f = 7.0\\text{ m/s}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج إهمال السرعة الابتدائية $v_i = 4.0\\text{ m/s}$ (كأنها من السكون)!",
+      "هذا مربع السرعة $v_f^2$ مع نسيان أخذ الجذر التربيعي!",
+      "هذا ناتج طرح $v_i^2$ بدل جمعه مع $2W/m$."
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_22",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $1000\\text{ kg}$ car traveling at $20\\text{ m/s}$ brakes uniformly to a stop in $40\\text{ m}$. What is the magnitude of the average braking force?",
+    "options": [
+      "$5000\\text{ N}$",
+      "$10000\\text{ N}$",
+      "$2500\\text{ N}$",
+      "$250\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stop",
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "بمبرهنة الشغل والطاقة: $-f d = 0 - \\frac{1}{2}m v_i^2 \\implies f = \\frac{m v_i^2}{2 d}$.\n$$f = \\frac{0.5(1000)(20)^2}{40} = 5000\\text{ N}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في الطاقة الحركية!",
+      "قيمة تساوي نصف قوة الكبح الحقيقية.",
+      "هذا ناتج نسيان تربيع السرعة $v_i^2$!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_23",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4\\text{ kg}$ block slides with initial speed $6\\text{ m/s}$ onto a rough horizontal floor ($\\mu_k = 0.30$) and comes to rest. How far does it slide before stopping? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$12.0\\text{ m}$",
+      "$6.0\\text{ m}$",
+      "$1.0\\text{ m}$",
+      "$1.8\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stop",
+      "coefficient of kinetic friction",
+      "kinetic energy"
+    ],
+    "explanation": "الشغل السالب للاحتكاك يساوي التغير في الطاقة الحركية: $-\\mu_k mg d = -\\frac{1}{2}mv_i^2 \\implies d = \\frac{v_i^2}{2\\mu_k g}$.\n$$d = \\frac{6^2}{2(0.30)(10)} = \\frac{36}{6.0} = 6.0\\text{ m}$$",
+    "whyWrong": [
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في الطاقة الحركية (يعطي ضعف المسافة)!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان تربيع السرعة!",
+      "هذا ناتج نسيان معامل الاحتكاك $\\mu_k$ في المقام!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_24",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $1500\\text{ kg}$ car traveling at $16\\text{ m/s}$ brakes uniformly to a stop in $64\\text{ m}$. What is the magnitude of the average braking force?",
+    "options": [
+      "$6000\\text{ N}$",
+      "$1500\\text{ N}$",
+      "$3000\\text{ N}$",
+      "$188\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stop",
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "بمبرهنة الشغل والطاقة: $-f d = 0 - \\frac{1}{2}m v_i^2 \\implies f = \\frac{m v_i^2}{2 d}$.\n$$f = \\frac{0.5(1500)(16)^2}{64} = 3000\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في الطاقة الحركية!",
+      "قيمة تساوي نصف قوة الكبح الحقيقية.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان تربيع السرعة $v_i^2$!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_25",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A skier of mass $40\\text{ kg}$ slides down a frictionless hill as shown and passes point A at the bottom with kinetic energy $7200\\text{ J}$. To what maximum height $h$ will the skier rise? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$9.00\\text{ m}$",
+      "$36.00\\text{ m}$",
+      "$18.37\\text{ m}$",
+      "$18.00\\text{ m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 35,34 Q 95,126 155,126 Q 218,126 305,40\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"126\" x2=\"318\" y2=\"126\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><circle cx=\"155\" cy=\"118\" r=\"7\" fill=\"#0284C7\"/><text x=\"155\" y=\"145\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"155\" y=\"102\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0284C7\">KE = 7200 J</text><line x1=\"305\" y1=\"40\" x2=\"305\" y2=\"126\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"305,40 301,49 309,49\" fill=\"#0284C7\"/><polygon points=\"305,126 301,117 309,117\" fill=\"#0284C7\"/><text x=\"322\" y=\"88\" font-family=\"Segoe UI, Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#111827\">h</text></svg>",
+    "keywords": [
+      "frictionless",
+      "kinetic energy",
+      "maximum height"
+    ],
+    "explanation": "لأن السطح أملس (frictionless) تُحفظ الطاقة الميكانيكية؛ وعند أقصى ارتفاع (maximum height) تتوقف الحركة ($K_f = 0$):\n$$m g h = K_A \\implies h = \\frac{7200}{40 \\times 10} = 18.00\\text{ m}$$",
+    "whyWrong": [
+      "قيمة تساوي نصف الارتفاع الصحيح.",
+      "هذا ناتج ضرب الناتج في 2 بالخطأ.",
+      "هذا الناتج لو استخدمت $g = 9.8$ بدل $g = 10$ المحددة!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_26",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A skier of mass $60\\text{ kg}$ slides down a frictionless hill and passes point A at the bottom with kinetic energy $8820\\text{ J}$. To what maximum height $h$ will the skier rise? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$15.00\\text{ m}$",
+      "$7.50\\text{ m}$",
+      "$30.00\\text{ m}$",
+      "$14.70\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "frictionless",
+      "kinetic energy",
+      "maximum height"
+    ],
+    "explanation": "لأن السطح أملس (frictionless) تُحفظ الطاقة الميكانيكية؛ وعند أقصى ارتفاع (maximum height) تتوقف الحركة ($K_f = 0$):\n$$m g h = K_A \\implies h = \\frac{8820}{60 \\times 9.8} = 15.00\\text{ m}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "قيمة تساوي نصف الارتفاع الصحيح.",
+      "هذا ناتج ضرب الناتج في 2 بالخطأ.",
+      "هذا الناتج لو استخدمت $g = 10$ بدل $g = 9.8$ المحددة!"
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_27",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A ball is dropped from rest from a height of $y_i = 9\\text{ m}$ as shown. Neglecting air resistance, what is its speed when it reaches $y_f = 4\\text{ m}$ above the ground? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$13.42\\text{ m/s}$",
+      "$10.00\\text{ m/s}$",
+      "$8.94\\text{ m/s}$",
+      "$7.07\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\" width=\"260\" height=\"170\"><rect width=\"260\" height=\"170\" fill=\"#FFFFFF\"/><rect x=\"75\" y=\"24\" width=\"60\" height=\"122\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"35\" y1=\"146\" x2=\"225\" y2=\"146\" stroke=\"#111827\" stroke-width=\"2.5\"/><circle cx=\"170\" cy=\"30\" r=\"8\" fill=\"#0284C7\"/><text x=\"184\" y=\"34\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">y_i = 9 m</text><circle cx=\"170\" cy=\"96\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"184\" y=\"100\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">y_f = 4 m</text><line x1=\"170\" y1=\"42\" x2=\"170\" y2=\"82\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/></svg>",
+    "keywords": [
+      "from rest",
+      "conservative force"
+    ],
+    "explanation": "بحفظ الطاقة الميكانيكية ($v_i = 0$) واختصار الكتلة:\n$$v_f = \\sqrt{2 g (y_i - y_f)} = \\sqrt{2(10)(9 - 4)} = \\sqrt{100.0} = 10.00\\text{ m/s}$$",
+    "whyWrong": [
+      "هذه السرعة عند سطح الأرض ($y=0$) وليس عند ارتفاع $4\\text{ m}$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج استخدام الارتفاع $4\\text{ m}$ بدل مسافة السقوط $(9 - 4)\\text{ m}$!",
+      "هذا ناتج نسيان عامل $2$ داخل الجذر ($\\sqrt{g\\Delta y}$)!"
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_28",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A ball is dropped from rest from a height of $y_i = 12\\text{ m}$. Neglecting air resistance, what is its speed when it reaches $y_f = 2\\text{ m}$ above the ground? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$15.34\\text{ m/s}$",
+      "$6.26\\text{ m/s}$",
+      "$14.00\\text{ m/s}$",
+      "$9.90\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "conservative force"
+    ],
+    "explanation": "بحفظ الطاقة الميكانيكية ($v_i = 0$) واختصار الكتلة:\n$$v_f = \\sqrt{2 g (y_i - y_f)} = \\sqrt{2(9.8)(12 - 2)} = \\sqrt{196.0} = 14.00\\text{ m/s}$$",
+    "whyWrong": [
+      "هذه السرعة عند سطح الأرض ($y=0$) وليس عند ارتفاع $2\\text{ m}$!",
+      "هذا ناتج استخدام الارتفاع $2\\text{ m}$ بدل مسافة السقوط $(12 - 2)\\text{ m}$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان عامل $2$ داخل الجذر ($\\sqrt{g\\Delta y}$)!"
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_29",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A simple pendulum of mass $m = 3.0\\text{ kg}$ is released from rest from a height $y_i = 1.25\\text{ m}$ above its lowest point as shown. Neglecting friction, find its speed at the lowest point. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.5\\text{ m/s}$",
+      "$25.0\\text{ m/s}$",
+      "$8.7\\text{ m/s}$",
+      "$5.0\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 175\" width=\"320\" height=\"175\"><rect width=\"320\" height=\"175\" fill=\"#FFFFFF\"/><rect x=\"105\" y=\"14\" width=\"110\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"26\" r=\"3.5\" fill=\"#111827\"/><path d=\"M 75,92 A 106,106 0 0 0 245,92\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"160\" y1=\"26\" x2=\"236\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"236\" cy=\"96\" r=\"10\" fill=\"#0284C7\" stroke=\"#111827\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"132\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\" stroke-dasharray=\"3,2\"/><line x1=\"160\" y1=\"132\" x2=\"275\" y2=\"132\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"258\" y1=\"96\" x2=\"258\" y2=\"132\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"266\" y=\"118\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">y_i = 1.25 m</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Lowest point (y = 0)</text></svg>",
+    "keywords": [
+      "from rest",
+      "frictionless"
+    ],
+    "explanation": "شغل الشد في الخيط صفر دائمًا، وبحفظ الطاقة تُختصر الكتلة $m$:\n$$v_f = \\sqrt{2 g y_i} = \\sqrt{2 \\times 10 \\times 1.25} = 5.0\\text{ m/s}$$",
+    "whyWrong": [
+      "هذا ناتج نسيان عامل $2$ داخل الجذر التربيعي!",
+      "هذا مربع السرعة $v_f^2$ مع نسيان أخذ الجذر التربيعي!",
+      "خطأ ضرب الكتلة $m$ داخل الجذر؛ سرعة البندول لا تعتمد على الكتلة!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_30",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A simple pendulum of mass $m = 1.5\\text{ kg}$ is released from rest from a height $y_i = 0.45\\text{ m}$ above its lowest point. Neglecting friction, find its speed at the lowest point. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.0\\text{ m/s}$",
+      "$2.1\\text{ m/s}$",
+      "$9.0\\text{ m/s}$",
+      "$3.7\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "frictionless"
+    ],
+    "explanation": "شغل الشد في الخيط صفر دائمًا، وبحفظ الطاقة تُختصر الكتلة $m$:\n$$v_f = \\sqrt{2 g y_i} = \\sqrt{2 \\times 10 \\times 0.45} = 3.0\\text{ m/s}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان عامل $2$ داخل الجذر التربيعي!",
+      "هذا مربع السرعة $v_f^2$ مع نسيان أخذ الجذر التربيعي!",
+      "خطأ ضرب الكتلة $m$ داخل الجذر؛ سرعة البندول لا تعتمد على الكتلة!"
+    ],
+    "lessonSlideRef": "ch6_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_31",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4\\text{ kg}$ block slides from rest down a rough ramp of vertical height $3\\text{ m}$ as shown. If friction does $-48\\text{ J}$ of work on the block, what is its speed at the bottom? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$6.0\\text{ m/s}$",
+      "$7.7\\text{ m/s}$",
+      "$9.2\\text{ m/s}$",
+      "$4.2\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">4 kg</text></g><text x=\"200\" y=\"178\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">h = 3 m, W_f = -48 J</text></svg>",
+    "keywords": [
+      "from rest",
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "1) شغل الجاذبية عند النزول: $W_g = +mgh = 120\\text{ J}$.\n2) الشغل الكلي: $W_{\\text{tot}} = 120 + (-48) = 72\\text{ J}$.\n3) من $\\frac{1}{2}mv_f^2 = W_{\\text{tot}}$: $$v_f = \\sqrt{\\frac{2(72)}{4}} = 6.0\\text{ m/s}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج تجاهل شغل الاحتكاك السالب $W_f$!",
+      "هذا ناتج إضافة قيمة الاحتكاك بالموجب بدل طرحها!",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في قانون الطاقة الحركية!"
+    ],
+    "lessonSlideRef": "ch6_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_32",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5\\text{ kg}$ block slides from rest down a rough ramp of vertical height $4\\text{ m}$. If friction does $-75\\text{ J}$ of work on the block, what is its speed at the bottom? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$8.9\\text{ m/s}$",
+      "$7.1\\text{ m/s}$",
+      "$10.5\\text{ m/s}$",
+      "$5.0\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "1) شغل الجاذبية عند النزول: $W_g = +mgh = 200\\text{ J}$.\n2) الشغل الكلي: $W_{\\text{tot}} = 200 + (-75) = 125\\text{ J}$.\n3) من $\\frac{1}{2}mv_f^2 = W_{\\text{tot}}$: $$v_f = \\sqrt{\\frac{2(125)}{5}} = 7.1\\text{ m/s}$$",
+    "whyWrong": [
+      "هذا ناتج تجاهل شغل الاحتكاك السالب $W_f$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج إضافة قيمة الاحتكاك بالموجب بدل طرحها!",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في قانون الطاقة الحركية!"
+    ],
+    "lessonSlideRef": "ch6_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_33",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $2\\text{ kg}$ block starts from rest at the top of a frictionless ramp of height $h = 1.8\\text{ m}$ and slides onto a rough horizontal floor ($\\mu_k = 0.30$) as shown. How far does it travel on the rough floor before stopping? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.5\\text{ m}$",
+      "$3.0\\text{ m}$",
+      "$6.0\\text{ m}$",
+      "$12.0\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 35,34 Q 75,118 145,120 L 350,120\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"35\" y1=\"120\" x2=\"145\" y2=\"120\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"35\" y1=\"34\" x2=\"35\" y2=\"120\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"44\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">h = 1.8 m</text><circle cx=\"48\" cy=\"48\" r=\"8\" fill=\"#0284C7\"/><rect x=\"275\" y=\"98\" width=\"32\" height=\"22\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"155\" y1=\"138\" x2=\"291\" y2=\"138\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"223\" y=\"150\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">flat rough floor: mu_k = 0.30</text></svg>",
+    "keywords": [
+      "from rest",
+      "frictionless",
+      "stop"
+    ],
+    "explanation": "كل طاقة الوضع الابتدائية $mgh$ تستهلكها قوة الاحتكاك الحركي $\\mu_k mg d$ حتى يتوقف الجسم:\n$$mgh = \\mu_k mg d \\implies d = \\frac{h}{\\mu_k} = \\frac{1.8}{0.30} = 6.0\\text{ m}$$",
+    "whyWrong": [
+      "هذا ناتج ضرب $h \\times \\mu_k$ بدل قسمة $h / \\mu_k$!",
+      "نصف المسافة الصحيحة ناتج عن خلط عامل $\\frac{1}{2}$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "ضعف المسافة الصحيحة."
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_34",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5\\text{ kg}$ block starts from rest at the top of a frictionless ramp of height $h = 2.5\\text{ m}$ and slides onto a rough horizontal floor ($\\mu_k = 0.25$). How far does it travel on the rough floor before stopping? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.6\\text{ m}$",
+      "$5.0\\text{ m}$",
+      "$20.0\\text{ m}$",
+      "$10.0\\text{ m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "frictionless",
+      "stop"
+    ],
+    "explanation": "كل طاقة الوضع الابتدائية $mgh$ تستهلكها قوة الاحتكاك الحركي $\\mu_k mg d$ حتى يتوقف الجسم:\n$$mgh = \\mu_k mg d \\implies d = \\frac{h}{\\mu_k} = \\frac{2.5}{0.25} = 10.0\\text{ m}$$",
+    "whyWrong": [
+      "هذا ناتج ضرب $h \\times \\mu_k$ بدل قسمة $h / \\mu_k$!",
+      "نصف المسافة الصحيحة ناتج عن خلط عامل $\\frac{1}{2}$.",
+      "ضعف المسافة الصحيحة.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_35",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $80\\text{ kg}$ load is lifted vertically by $6.0\\text{ m}$ at constant speed in $12.0\\text{ s}$. What is the average power output? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$400.0\\text{ W}$",
+      "$40.0\\text{ W}$",
+      "$4800.0\\text{ W}$",
+      "$800.0\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "constant speed"
+    ],
+    "explanation": "الشغل المبذول $W = mgh = 80 \\times 10 \\times 6.0 = 4800\\text{ J}$، والزمن $\\Delta t = 12\\text{ s}$. إذن:\n$$P_{\\text{avg}} = \\frac{W}{\\Delta t} = \\frac{4800}{12} = 400.0\\text{ W}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان ضرب الكتلة في $g = 10$!",
+      "هذا الشغل بالجول ($mgh$) مع نسيان القسمة على الزمن!",
+      "قيمة مضاعفة عن القدرة الحقيقية."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_36",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $120\\text{ kg}$ load is lifted vertically by $25.0\\text{ m}$ at constant speed in $2.0\\text{ min}$. What is the average power output? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$15000.0\\text{ W}$",
+      "$250.0\\text{ W}$",
+      "$25.0\\text{ W}$",
+      "$30000.0\\text{ W}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "constant speed"
+    ],
+    "explanation": "الشغل المبذول $W = mgh = 120 \\times 10 \\times 25.0 = 30000\\text{ J}$، والزمن $\\Delta t = 120\\text{ s}$. إذن:\n$$P_{\\text{avg}} = \\frac{W}{\\Delta t} = \\frac{30000}{120} = 250.0\\text{ W}$$",
+    "whyWrong": [
+      "فخ الزمن! تم القسمة على الدقائق مباشرة دون تحويلها إلى ثوانٍ ($\\times 60$)!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج نسيان ضرب الكتلة في $g = 10$!",
+      "هذا الشغل بالجول وليس القدرة بالواط."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_37",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A water pump delivers $8.952 \\times 10^4\\text{ J}$ of work in $60\\text{ s}$. What is its power output in horsepower ($\\text{hp}$)? ($1\\text{ hp} = 746\\text{ W}$)",
+    "options": [
+      "$1113032\\text{ hp}$",
+      "$0.50\\text{ hp}$",
+      "$2.00\\text{ hp}$",
+      "$4.00\\text{ hp}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "work done"
+    ],
+    "explanation": "1) نحسب القدرة بالواط: $P = \\frac{89520}{60} = 1492\\text{ W}$.\n2) نحوّل إلى حصان بالقسمة على $746$: $$P_{\\text{hp}} = \\frac{1492}{746} = 2.00\\text{ hp}$$",
+    "whyWrong": [
+      "فخ التحويل! لتحويل الواط إلى حصان **نقسم** على $746$ ولا نضرب!",
+      "قيمة خاطئة تقل كثيرًا عن $1492 / 746$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "ضعف القدرة الصحيحة بالحصان."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_38",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A crane engine delivers a steady power of $2.5\\text{ hp}$ ($1\\text{ hp} = 746\\text{ W}$). How long does it take to lift a $932.5\\text{ kg}$ beam vertically by $4.0\\text{ m}$ at constant speed? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$14920.0\\text{ s}$",
+      "$10.0\\text{ s}$",
+      "$40.0\\text{ s}$",
+      "$20.0\\text{ s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "constant speed"
+    ],
+    "explanation": "1) نحوّل القدرة إلى واط: $P = 2.5 \\times 746 = 1865\\text{ W}$.\n2) الشغل اللازم: $W = mgh = 932.5 \\times 10 \\times 4.0 = 37300\\text{ J}$.\n3) الزمن: $$\\Delta t = \\frac{W}{P} = \\frac{37300}{1865} = 20.0\\text{ s}$$",
+    "whyWrong": [
+      "فخ الوحدات! تم نسيان تحويل $2.5\\text{ hp}$ إلى واط بالضرب في $746$!",
+      "نصف الزمن الصحيح.",
+      "ضعف الزمن الصحيح.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_39",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A car engine exerts a forward driving force of $450\\text{ N}$ to keep the car moving at a constant speed of $12.0\\text{ m/s}$ on a level road. What is the power delivered by the engine?",
+    "options": [
+      "$5400\\text{ W}$",
+      "$37.5\\text{ W}$",
+      "$2700\\text{ W}$",
+      "$10800\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "constant speed"
+    ],
+    "explanation": "عند سرعة ثابتة في نفس اتجاه القوة ($\\theta = 0^\\circ$):\n$$P = F v \\cos 0^\\circ = 450 \\times 12.0 = 5400\\text{ W}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج قسمة القوة على السرعة بدل ضربهما!",
+      "نصف القدرة الحقيقية.",
+      "ضعف القدرة الحقيقية."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch6_40",
+    "chapter": 6,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A truck travels at a constant velocity of $72\\text{ km/hr}$ against a total resistive force of $600\\text{ N}$. What power must the engine deliver to maintain this speed?",
+    "options": [
+      "$43200\\text{ W}$",
+      "$12000\\text{ W}$",
+      "$6000\\text{ W}$",
+      "$30\\text{ W}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "constant velocity"
+    ],
+    "explanation": "1) نحوّل السرعة إلى $\\text{m/s}$: $v = 72 / 3.6 = 20.0\\text{ m/s}$.\n2) القدرة: $$P = F v = 600 \\times 20.0 = 12000\\text{ W}$$",
+    "whyWrong": [
+      "فخ الوحدات! تم ضرب القوة في $72\\text{ km/hr}$ دون تحويلها إلى $\\text{m/s}$ بالقسمة على $3.6$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "نصف القدرة الصحيحة.",
+      "هذا ناتج قسمة القوة على السرعة بدل ضربهما!"
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  }
+]

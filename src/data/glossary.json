@@ -1,0 +1,345 @@
+[
+  {
+    "termEn": "at rest",
+    "meaningAr": "ساكن (لا يتحرك)",
+    "chapter": "ch4",
+    "equationTrigger": "$v = 0,\\; a = 0 \\implies f_s = F_{\\text{app}}$",
+    "examTipAr": "إذا بقي الجسم ساكنًا فالاحتكاك السكوني يساوي القوة المطبقة فقط وليس بالضرورة $\\mu_s N$."
+  },
+  {
+    "termEn": "constant velocity",
+    "meaningAr": "سرعة ثابتة",
+    "chapter": "all",
+    "equationTrigger": "$a = 0,\\; F_{\\text{net}} = 0,\\; W_{\\text{net}} = 0$",
+    "examTipAr": "أشهر كلمة مفتاحية في امتحان التكنو: تعني فورًا أن التسارع صفر ومجموع القوى صفر والشغل المحصّل صفر."
+  },
+  {
+    "termEn": "constant speed",
+    "meaningAr": "سرعة مقدارها ثابت",
+    "chapter": "all",
+    "equationTrigger": "$\\Delta K = 0,\\; W_{\\text{net}} = 0$",
+    "examTipAr": "في خط مستقيم تعني $F_{\\text{net}} = 0$ وفي مبرهنة الشغل والطاقة تعني $\\Delta K = 0$."
+  },
+  {
+    "termEn": "on the verge of motion",
+    "meaningAr": "على وشك الحركة (لحظة بدء الانزلاق)",
+    "chapter": "ch4",
+    "equationTrigger": "$F_{\\text{app}} = f_{s,\\max} = \\mu_s N$",
+    "examTipAr": "هذه اللحظة الوحيدة التي نساوي فيها القوة المطبقة بأقصى احتكاك سكوني $\\mu_s N$."
+  },
+  {
+    "termEn": "starts slipping",
+    "meaningAr": "يبدأ بالانزلاق",
+    "chapter": "ch4",
+    "equationTrigger": "$f_s = f_{s,\\max} = \\mu_s N,\\; \\tan\\theta = \\mu_s$",
+    "examTipAr": "على سطح مائل وحده دون قوة خارجية، الزاوية التي يبدأ عندها الانزلاق تحقق $\\tan\\theta = \\mu_s$."
+  },
+  {
+    "termEn": "rough surface",
+    "meaningAr": "سطح خشن (يوجد احتكاك)",
+    "chapter": "ch4",
+    "equationTrigger": "$f_k = \\mu_k N \\quad \\text{or} \\quad f_s \\le \\mu_s N$",
+    "examTipAr": "تذكّر دائمًا رسم قوة الاحتكاك بعكس اتجاه الحركة أو عكس اتجاه ميل الحركة."
+  },
+  {
+    "termEn": "smooth",
+    "meaningAr": "أملس (بدون احتكاك)",
+    "chapter": "all",
+    "equationTrigger": "$f_k = 0,\\; \\mu = 0$",
+    "examTipAr": "كلمة smooth أو frictionless تلغي الاحتكاك فورًا وتفتح باب حفظ الطاقة الميكانيكية."
+  },
+  {
+    "termEn": "frictionless",
+    "meaningAr": "عديم الاحتكاك",
+    "chapter": "all",
+    "equationTrigger": "$f_k = 0 \\implies E_f = E_i$",
+    "examTipAr": "لا توجد طاقة ضائعة بالاحتكاك، إذن $U_f + K_f = U_i + K_i$."
+  },
+  {
+    "termEn": "incline",
+    "meaningAr": "سطح مائل",
+    "chapter": "ch4",
+    "equationTrigger": "$F_{\\parallel} = mg\\sin\\theta,\\; N = mg\\cos\\theta$",
+    "examTipAr": "احفظها دائمًا: الموازي للسطح يأخذ $\\sin\\theta$ والعمودي على السطح يأخذ $\\cos\\theta$."
+  },
+  {
+    "termEn": "coefficient of kinetic friction",
+    "meaningAr": "معامل الاحتكاك الحركي",
+    "chapter": "ch4",
+    "equationTrigger": "$\\mu_k = \\frac{f_k}{N}$",
+    "examTipAr": "ليس له وحدة قياس ودائمًا أصغر من معامل الاحتكاك السكوني ($\\mu_k < \\mu_s$)."
+  },
+  {
+    "termEn": "coefficient of static friction",
+    "meaningAr": "معامل الاحتكاك السكوني",
+    "chapter": "ch4",
+    "equationTrigger": "$\\mu_s = \\frac{f_{s,\\max}}{N}$",
+    "examTipAr": "يُحسب فقط من أقصى احتكاك سكوني لحظة بدء الحركة، وليس له وحدة."
+  },
+  {
+    "termEn": "tension",
+    "meaningAr": "قوة الشد في الحبل",
+    "chapter": "ch4",
+    "equationTrigger": "$T \\text{ cancels in system equation}$",
+    "examTipAr": "لإيجاد التسارع نجمع الكتلتين فيلغي الشد نفسه، ثم نعزل كتلة واحدة لإيجاد $T$."
+  },
+  {
+    "termEn": "negligible mass",
+    "meaningAr": "مهمل الكتلة",
+    "chapter": "all",
+    "equationTrigger": "$m = 0 \\implies mg = 0$",
+    "examTipAr": "سواء لحبل أو قضيب (massless)، يعني لا نضيف وزن الحبل أو القضيب إلى المعادلات."
+  },
+  {
+    "termEn": "work done",
+    "meaningAr": "الشغل المبذول",
+    "chapter": "ch6",
+    "equationTrigger": "$W = F \\Delta x \\cos\\theta$",
+    "examTipAr": "الشغل كمية قياسية (Joule) قد تكون موجبة أو سالبة أو صفرًا حسب الزاوية $\\theta$."
+  },
+  {
+    "termEn": "net work",
+    "meaningAr": "الشغل المحصّل (الكلي)",
+    "chapter": "ch6",
+    "equationTrigger": "$W_{\\text{net}} = W_{\\text{tot}} = \\Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$",
+    "examTipAr": "إذا طُلب الشغل اللازم لإيقاف جسم أو تغيير سرعته استخدم مبرهنة الشغل والطاقة مباشرة."
+  },
+  {
+    "termEn": "kinetic energy",
+    "meaningAr": "الطاقة الحركية",
+    "chapter": "ch6",
+    "equationTrigger": "$K = \\frac{1}{2}mv^2$",
+    "examTipAr": "انتبه لوحدة السرعة: إذا كانت بـ $\\text{km/h}$ اقسم على $3.6$ فورًا لتتحول إلى $\\text{m/s}$."
+  },
+  {
+    "termEn": "potential energy",
+    "meaningAr": "طاقة الوضع الجاذبية",
+    "chapter": "ch6",
+    "equationTrigger": "$U = mgy,\\; W_g = -\\Delta U = -mg(y_f - y_i)$",
+    "examTipAr": "عند الصعود شغل الجاذبية سالب، وعند السقوط شغل الجاذبية موجب."
+  },
+  {
+    "termEn": "from rest",
+    "meaningAr": "من السكون (السرعة الابتدائية صفر)",
+    "chapter": "ch6",
+    "equationTrigger": "$v_i = 0 \\implies K_i = 0$",
+    "examTipAr": "تحذف حد الطاقة الحركية الابتدائية فورًا من معادلة الطاقة."
+  },
+  {
+    "termEn": "stop",
+    "meaningAr": "يتوقف (السرعة النهائية صفر)",
+    "chapter": "ch6",
+    "equationTrigger": "$v_f = 0 \\implies W_{\\text{net}} = -\\frac{1}{2}mv_i^2$",
+    "examTipAr": "الشغل اللازم لإيقاف جسم متحرك دائمًا سالب الإشارة!"
+  },
+  {
+    "termEn": "maximum height",
+    "meaningAr": "أقصى ارتفاع",
+    "chapter": "ch6",
+    "equationTrigger": "$v_f = 0 \\implies mgh = K_i$",
+    "examTipAr": "عند أقصى ارتفاع يتوقف الجسم لحظيًا فتتحول كل طاقته الحركية إلى طاقة وضع."
+  },
+  {
+    "termEn": "conservative force",
+    "meaningAr": "قوة محافظة (لا تعتمد على المسار)",
+    "chapter": "ch6",
+    "equationTrigger": "$W_g = -mg(y_f - y_i)$",
+    "examTipAr": "الجاذبية قوة محافظة تعتمد فقط على البداية والنهاية، أما الاحتكاك فغير محافظ ويعتمد على المسار."
+  },
+  {
+    "termEn": "average power",
+    "meaningAr": "القدرة المتوسطة",
+    "chapter": "ch6",
+    "equationTrigger": "$P_{\\text{avg}} = \\frac{W}{\\Delta t} = F v_{\\text{avg}} \\cos\\theta$",
+    "examTipAr": "حوّل الزمن من دقائق إلى ثوانٍ بالضرب في $60$، وتذكّر $1\\text{ hp} = 746\\text{ W}$."
+  },
+  {
+    "termEn": "pivot",
+    "meaningAr": "محور الدوران (نقطة الارتكاز)",
+    "chapter": "ch8",
+    "equationTrigger": "$r = 0 \\implies \\tau = 0$",
+    "examTipAr": "أي قوة تؤثر مباشرة عند نقطة الارتكاز (pivot / hinge / fulcrum) عزمها يساوي صفرًا فورًا."
+  },
+  {
+    "termEn": "torque",
+    "meaningAr": "عزم الدوران",
+    "chapter": "ch8",
+    "equationTrigger": "$|\\tau| = r F \\sin\\theta = r F_{\\perp}$",
+    "examTipAr": "وحدته $\\text{N}\\cdot\\text{m}$، وفقط المركبة العمودية على الذراع $F_\\perp$ تُحدث دورانًا."
+  },
+  {
+    "termEn": "counterclockwise",
+    "meaningAr": "عكس عقارب الساعة",
+    "chapter": "ch8",
+    "equationTrigger": "$\\tau > 0 \\; (\\text{out of page } \\odot)$",
+    "examTipAr": "إشارة العزم عكس عقارب الساعة موجبة دائمًا واتجاهه خارج من الصفحة."
+  },
+  {
+    "termEn": "clockwise",
+    "meaningAr": "مع عقارب الساعة",
+    "chapter": "ch8",
+    "equationTrigger": "$\\tau < 0 \\; (\\text{into page } \\otimes)$",
+    "examTipAr": "إشارة العزم مع عقارب الساعة سالبة دائمًا واتجاهه داخل إلى الصفحة."
+  },
+  {
+    "termEn": "massless",
+    "meaningAr": "مهمل الكتلة (بلا وزن)",
+    "chapter": "ch8",
+    "equationTrigger": "$m_{\\text{rod}} = 0 \\implies \\tau_{\\text{weight}} = 0$",
+    "examTipAr": "إذا لم يُذكر أن القضيب massless، نضع وزنه $mg$ في منتصفه بالضبط."
+  },
+  {
+    "termEn": "rigid object",
+    "meaningAr": "جسم جاسئ (صلب لا يتغير شكله)",
+    "chapter": "ch8",
+    "equationTrigger": "$\\text{Fixed distances between all particles}$",
+    "examTipAr": "في الحركة الدورانية نعامل الجسم كجسم جاسئ لا كنقطة مادية."
+  },
+  {
+    "termEn": "static equilibrium",
+    "meaningAr": "اتزان سكوني كامل",
+    "chapter": "ch9",
+    "equationTrigger": "$\\vec{F}_{\\text{net}} = 0 \\; \\text{and} \\; \\vec{\\tau}_{\\text{net}} = 0$",
+    "examTipAr": "لا يكفي أن تكون محصلة القوى صفرًا؛ يجب أن تكون محصلة العزوم صفرًا أيضًا حول أي نقطة."
+  },
+  {
+    "termEn": "stress",
+    "meaningAr": "الإجهاد (القوة على المساحة)",
+    "chapter": "ch9",
+    "equationTrigger": "$\\sigma = \\frac{F}{A} \\; (\\text{N/m}^2 = \\text{Pa})$",
+    "examTipAr": "وحدة الإجهاد هي $\\text{N/m}^2$ وهي نفس وحدة الضغط ومعامل يونغ."
+  },
+  {
+    "termEn": "strain",
+    "meaningAr": "الانفعال (نسبة التغير في الطول)",
+    "chapter": "ch9",
+    "equationTrigger": "$\\epsilon = \\frac{\\Delta l}{l_0} \\; (\\text{unitless})$",
+    "examTipAr": "الانفعال ليس له وحدة قياس (dimensionless) ويمكن أن يُعطى كنسبة مئوية مثل $3\\% = 0.03$."
+  },
+  {
+    "termEn": "young's modulus",
+    "meaningAr": "معامل يونغ للمرونة",
+    "chapter": "ch9",
+    "equationTrigger": "$Y = \\frac{\\sigma}{\\epsilon} = \\frac{F l_0}{A \\Delta l}$",
+    "examTipAr": "يُعرّف في المنطقة الخطية (linear region) فقط ووحدته $\\text{N/m}^2$."
+  },
+  {
+    "termEn": "brittle",
+    "meaningAr": "مادة هشّة (تنكسر بسرعة بعد أقصى إجهاد)",
+    "chapter": "ch9",
+    "equationTrigger": "$C \\text{ and } D \\text{ are close together}$",
+    "examTipAr": "في منحنى الإجهاد والانفعال، إذا كانت النقطتان $C$ و$D$ قريبتين من بعضهما فالمادة هشّة مثل الزجاج."
+  },
+  {
+    "termEn": "ductile",
+    "meaningAr": "مادة مرنة / قابلة للسحب",
+    "chapter": "ch9",
+    "equationTrigger": "$C \\text{ and } D \\text{ are far apart}$",
+    "examTipAr": "إذا كانت النقطتان $C$ و$D$ بعيدتين عن بعضهما فالمادة ductile وتتحمل تشوهًا لدنًا قبل الكسر."
+  },
+  {
+    "termEn": "homogenous",
+    "meaningAr": "متجانس (معامل يونغ للشد يساوي الضغط)",
+    "chapter": "ch9",
+    "equationTrigger": "$Y_{\\text{tension}} = Y_{\\text{compression}}$",
+    "examTipAr": "أما inhomogeneous فيعني أن معامل يونغ للشد يختلف عن معامل يونغ للضغط."
+  },
+  {
+    "termEn": "fracture",
+    "meaningAr": "الكسر (نقطة انكسار المادة)",
+    "chapter": "ch9",
+    "equationTrigger": "$F_{\\text{fracture}} = \\sigma_{\\text{fracture}} A_{\\min}$",
+    "examTipAr": "في مسائل العظام نستخدم أصغر مساحة مقطع عرضي $A_{\\min}$ لأنها أضعف نقطة."
+  },
+  {
+    "termEn": "specific gravity",
+    "meaningAr": "الوزن النوعي (الكثافة النسبية للماء)",
+    "chapter": "ch10",
+    "equationTrigger": "$SG = \\frac{\\rho_{\\text{obj}}}{\\rho_{\\text{water}}} \\implies \\rho_{\\text{obj}} = SG \\times 1000$",
+    "examTipAr": "ليس له وحدة؛ اضربه في $1000$ لتحصل على الكثافة بـ $\\text{kg/m}^3$ فورًا."
+  },
+  {
+    "termEn": "gauge pressure",
+    "meaningAr": "ضغط المقياس (فوق الضغط الجوي)",
+    "chapter": "ch10",
+    "equationTrigger": "$P_G = P - P_{\\text{atm}} = P - 1.013 \\times 10^5\\text{ Pa}$",
+    "examTipAr": "عداد الإطارات يقيس $P_G$، ولإيجاد الضغط الكلي (absolute) نجمع الضغط الجوي."
+  },
+  {
+    "termEn": "buoyant force",
+    "meaningAr": "قوة الطفو للأعلى",
+    "chapter": "ch10",
+    "equationTrigger": "$F_B = \\rho_f V_{df} g$",
+    "examTipAr": "تساوي وزن المائع المزاح دائمًا؛ وللأجسام الطافية تساوي وزن الجسم $F_B = mg$."
+  },
+  {
+    "termEn": "apparent weight",
+    "meaningAr": "الوزن الظاهري داخل السائل",
+    "chapter": "ch10",
+    "equationTrigger": "$w' = w - F_B,\\quad \\rho_{\\text{obj}} = \\frac{w}{w - w'}\\rho_f$",
+    "examTipAr": "قراءة الميزان أو الشد في الحبل بعد الغمر أقل من الوزن الحقيقي بمقدار قوة الطفو $F_B$."
+  },
+  {
+    "termEn": "above water",
+    "meaningAr": "فوق سطح الماء (الجزء الطافي الظاهر)",
+    "chapter": "ch10",
+    "equationTrigger": "$\\frac{V_s}{V_{\\text{obj}}} = 1 - \\text{fraction above} = \\frac{\\rho_{\\text{obj}}}{\\rho_f}$",
+    "examTipAr": "فخ شهير جدًا! اطرح نسبة الجزء الظاهر فوق الماء من $100\\%$ أولًا لتحصل على الجزء المغمور (submerged)."
+  },
+  {
+    "termEn": "submerged",
+    "meaningAr": "مغمور داخل السائل",
+    "chapter": "ch10",
+    "equationTrigger": "$\\frac{V_s}{V_{\\text{obj}}} = \\frac{\\rho_{\\text{obj}}}{\\rho_f}$",
+    "examTipAr": "إذا أعطاك نسبة الجزء المغمور مباشرة فاضربها فورًا في كثافة السائل دون طرح من 1."
+  },
+  {
+    "termEn": "incompressible",
+    "meaningAr": "غير قابل للانضغاط (الكثافة ثابتة)",
+    "chapter": "ch10",
+    "equationTrigger": "$\\rho_1 = \\rho_2 \\implies A_1 v_1 = A_2 v_2$",
+    "examTipAr": "هذا الشرط هو الذي يسمح بتبسيط معادلة الاستمرارية وبرنولي."
+  },
+  {
+    "termEn": "transverse wave",
+    "meaningAr": "موجة مستعرضة (اهتزاز عمودي على الانتشار)",
+    "chapter": "ch11",
+    "equationTrigger": "$v = \\sqrt{\\frac{T}{\\mu}}$",
+    "examTipAr": "جزيئات الوسط تهتز عموديًا على اتجاه انتشار الموجة مثل موجات الحبل والضوء."
+  },
+  {
+    "termEn": "longitudinal wave",
+    "meaningAr": "موجة طولية (اهتزاز بموازاة الانتشار)",
+    "chapter": "ch11",
+    "equationTrigger": "$v_{\\text{solid}} = \\sqrt{\\frac{Y}{\\rho}},\\quad v_{\\text{fluid}} = \\sqrt{\\frac{B}{\\rho}}$",
+    "examTipAr": "جزيئات الوسط تهتز بنفس اتجاه انتشار الموجة مثل موجات الصوت."
+  },
+  {
+    "termEn": "crest",
+    "meaningAr": "قمة الموجة (أعلى نقطة)",
+    "chapter": "ch11",
+    "equationTrigger": "$\\lambda = \\text{distance between two successive crests}$",
+    "examTipAr": "المسافة بين قمتين متتاليتين هي طول موجي واحد $\\lambda$، والزمن بينهما هو زمن دوري واحد $T$."
+  },
+  {
+    "termEn": "trough",
+    "meaningAr": "قاع الموجة (أخفض نقطة)",
+    "chapter": "ch11",
+    "equationTrigger": "$\\lambda = \\text{distance between two successive troughs}$",
+    "examTipAr": "المسافة بين قمة وقاع متتاليين تساوي نصف طول موجي ($\\lambda/2$)."
+  },
+  {
+    "termEn": "reflection",
+    "meaningAr": "انعكاس / صدى الموجة (ذهاب وإياب)",
+    "chapter": "ch11",
+    "equationTrigger": "$d_{\\text{total}} = 2d \\implies t = \\frac{2d}{v}$",
+    "examTipAr": "عند سماع الصدى أو الانعكاس (echo / reflection) لا تنسَ ضرب المسافة في $2$ (ذهاب + إياب)!"
+  },
+  {
+    "termEn": "spherical wave",
+    "meaningAr": "موجة كروية (تنتشر في 3 أبعاد)",
+    "chapter": "ch11",
+    "equationTrigger": "$I = \\frac{P}{4\\pi r^2},\\quad \\frac{I_2}{I_1} = \\frac{r_1^2}{r_2^2},\\quad \\frac{A_2}{A_1} = \\frac{r_1}{r_2}$",
+    "examTipAr": "الشدة تتناسب عكسيًا مع مربع البعد ($1/r^2$)، أما السعة فتتناسب عكسيًا مع البعد فقط ($1/r$)."
+  }
+]

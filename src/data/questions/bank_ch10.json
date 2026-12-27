@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "bank_ch10_01",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid copper block has a volume of $400\\text{ cm}^3$ and a specific gravity of $8.90$. What is its mass in kilograms? ($\\rho_{\\text{water}} = 1000\\text{ kg/m}^3$)",
+    "options": [
+      "$3.56\\text{ kg}$",
+      "$3560.0\\text{ kg}$",
+      "$0.0036\\text{ kg}$",
+      "$1.78\\text{ kg}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "density",
+      "specific gravity"
+    ],
+    "explanation": "1) الكثافة $\\rho = \\text{SG} \\times 1000 = 8900\\text{ kg/m}^3$.\n2) الحجم $V = 400\\text{ cm}^3 = 400 \\times 10^{-6} = 4.0 \\times 10^{-4}\\text{ m}^3$.\n3) $m = \\rho V = 8900 \\times 4.0\\times 10^{-4} = 3.56\\text{ kg}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "هذه الكتلة بالغرام وليست بالكيلوغرام!",
+      "نسيت ضرب الوزن النوعي (SG) في كثافة الماء $1000\\text{ kg/m}^3$.",
+      "قيمة غير صحيحة لا تطابق $m = \\rho V$."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_02",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid gold sphere ($\\rho = 1.93 \\times 10^4\\text{ kg/m}^3$) has a mass of $19.3\\text{ kg}$. What is the radius of the sphere in centimeters?",
+    "options": [
+      "$12.41\\text{ cm}$",
+      "$6.20\\text{ cm}$",
+      "$0.0620\\text{ cm}$",
+      "$6.83\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "density",
+      "radius"
+    ],
+    "explanation": "1) الحجم $V = m / \\rho = 19.3 / 19300 = 1.0 \\times 10^{-3}\\text{ m}^3$.\n2) من حجم الكرة $V = \\frac{4}{3}\\pi r^3$:\n$$r = \\left(\\frac{3V}{4\\pi}\\right)^{1/3} = 0.0620\\text{ m} = 6.20\\text{ cm}$$",
+    "whyWrong": [
+      "هذا هو القطر $2r$ وليس نصف القطر $r$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "هذه القيمة بالمتر وليست بالسنتيمتر.",
+      "أخطأت في قانون حجم الكرة $\\frac{4}{3}\\pi r^3$."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_03",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid metal cylinder of radius $5.0\\text{ cm}$ and height $20.0\\text{ cm}$ has a mass of $4.24\\text{ kg}$. What is its specific gravity? ($\\rho_{\\text{water}} = 1000\\text{ kg/m}^3$)",
+    "options": [
+      "$2699.3$",
+      "$0.67$",
+      "$2.70$",
+      "$4.05$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "specific gravity",
+      "density"
+    ],
+    "explanation": "1) حجم الأسطوانة $V = \\pi r^2 h = \\pi (0.05)^2 (0.20) = 1.5708e-03\\text{ m}^3$.\n2) الكثافة $\\rho = m / V = 2699.3\\text{ kg/m}^3$.\n3) الوزن النوعي $\\text{SG} = \\rho / 1000 = 2.70$.",
+    "whyWrong": [
+      "هذه هي الكثافة بوحدة $\\text{kg/m}^3$ وليس الوزن النوعي (بدون وحدات بعد القسمة على $1000$).",
+      "خطأ في تعويض نصف القطر في $\\pi r^2 h$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قيمة غير صحيحة لا تطابق $m / (1000 \\pi r^2 h)$."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_04",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid sphere of radius $R$ has density $2500\\text{ kg/m}^3$. If the sphere is compressed without losing any mass so its new radius becomes $R/2$, what is its new density?",
+    "options": [
+      "$5000\\text{ kg/m}^3$",
+      "$10000\\text{ kg/m}^3$",
+      "$312.5\\text{ kg/m}^3$",
+      "$20000\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "density",
+      "radius",
+      "compression"
+    ],
+    "explanation": "بما أن الكتلة $m$ ثابتة وحجم الكرة $V = \\frac{4}{3}\\pi R^3$:\nعندما يصبح نصف القطر $R/2$، يقل الحجم ليصبح $V' = (1/2)^3 V = V/8$، فتتضاعف الكثافة 8 مرات:\n$$\\rho' = 8 \\rho = 8 \\times 2500 = 20000\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ التكنو! الحجم يتناسب مع $R^3$ وليس $R$، فنصف القطر $R/2$ يضغط الحجم 8 مرات لا مرتين!",
+      "أخطأت باعتبار الحجم يتناسب مع $R^2$ (السطح) بدلاً من $R^3$!",
+      "تقليص الحجم مع ثبات الكتلة **يزيد** الكثافة ولا يقللها!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_05",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A spherical star of density $800\\text{ kg/m}^3$ collapses without losing mass until its radius is reduced to $1/3$ of its original value. What is its new average density?",
+    "options": [
+      "$21600\\text{ kg/m}^3$",
+      "$2400\\text{ kg/m}^3$",
+      "$7200\\text{ kg/m}^3$",
+      "$29.6\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "density",
+      "radius"
+    ],
+    "explanation": "مع ثبات الكتلة $m$، تتناسب الكثافة عكسياً مع $R^3$ ($\\rho \\propto 1/R^3$):\n$$\\rho' = \\rho \\times 3^3 = 800 \\times 27 = 21600\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! ضربت في $3$ بدل $3^3 = 27$ لأن الحجم تكعيبي في نصف القطر.",
+      "ضربت في $3^2 = 9$ بدل $3^3 = 27$.",
+      "عكست التناسب؛ الانضغاط يزيد الكثافة!"
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_06",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $75\\text{ kg}$ person stands on **both** feet on a flat floor. If the contact area of **each** shoe sole is $250\\text{ cm}^2$, what pressure does the person exert on the floor? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.00 \\times 10^{4}\\text{ Pa}$",
+      "$1.50 \\times 10^{4}\\text{ Pa}$",
+      "$1.50 \\times 10^{3}\\text{ Pa}$",
+      "$1.50 \\times 10^{0}\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "pressure",
+      "cross-sectional area"
+    ],
+    "explanation": "1) الوزن $F = mg = 75 \\times 10 = 750\\text{ N}$.\n2) يقف على **القدمين** معاً ← المساحة الكلية $A = 2 \\times 250\\text{ cm}^2 = 500\\text{ cm}^2 = 5.0 \\times 10^{-2}\\text{ m}^2$.\n3) $P = F/A = 750 / 0.05 = 1.50 \\times 10^4\\text{ Pa}$.",
+    "whyWrong": [
+      "فخ القدمين! السؤال يقول إنه يقف على **كلتا قدميه** ومساحة كل حذاء $250\\text{ cm}^2$، أي المساحة الكلية $500\\text{ cm}^2$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "نسيت ضرب الكتلة في $g = 10$ لحساب الوزن $F = mg$.",
+      "نسيت تحويل $\\text{cm}^2$ إلى $\\text{m}^2$ ($\\times 10^{-4}$)."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_07",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An $80\\text{ kg}$ man's **two feet together** have a total area of $400\\text{ cm}^2$. What pressure does he exert on the floor when standing on **one foot** only? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$1.96 \\times 10^{4}\\text{ Pa}$",
+      "$4.00 \\times 10^{3}\\text{ Pa}$",
+      "$3.92 \\times 10^{4}\\text{ Pa}$",
+      "$7.84 \\times 10^{4}\\text{ Pa}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "pressure",
+      "weight"
+    ],
+    "explanation": "1) القوة $F = mg = 80 \\times 9.8 = 784\\text{ N}$.\n2) مساحة **قدم واحدة** هي نصف مساحة القدمين: $A = 200\\text{ cm}^2 = 2.0 \\times 10^{-2}\\text{ m}^2$.\n3) $P = 784 / 0.02 = 3.92 \\times 10^4\\text{ Pa}$.",
+    "whyWrong": [
+      "فخ! المساحة $400\\text{ cm}^2$ للقدمين معاً، وعند الوقوف على **قدم واحدة** تصبح المساحة النصف ($200\\text{ cm}^2$)!",
+      "نسيت ضرب الكتلة في $g = 9.8\\text{ m/s}^2$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قيمة مضاعفة عن الضغط الصحيح على قدم واحدة."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_08",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A tire pressure gauge reads $2.2\\text{ atm}$. What is the **absolute** pressure inside the tire in Pascals? ($1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$)",
+    "options": [
+      "$2.22 \\times 10^{5}\\text{ Pa}$",
+      "$1.21 \\times 10^{5}\\text{ Pa}$",
+      "$6.46 \\times 10^{5}\\text{ Pa}$",
+      "$3.23 \\times 10^{5}\\text{ Pa}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure",
+      "absolute pressure",
+      "atmospheric pressure"
+    ],
+    "explanation": "الضغط المطلق يساوي ضغط المقياس مضافاً إليه الضغط الجوي ($1\\text{ atm}$):\n$$P_{\\text{abs}} = P_{\\text{gauge}} + P_{\\text{atm}} = 2.2 + 1.0 = 3.2\\text{ atm} = 3.2 \\times 1.01 \\times 10^5 = 3.23 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "فخ! هذه قيمة **ضغط المقياس** فقط، والضغط المطلق يساوي $P_{\\text{gauge}} + P_{\\text{atm}}$!",
+      "طرحت الضغط الجوي بدلاً من إضافته!",
+      "قيمة مضاعفة عن الضغط المطلق.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_09",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "The absolute pressure inside a scuba tank is $4.545 \\times 10^5\\text{ Pa}$. What is the **gauge pressure** in $\\text{atm}$? ($1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$)",
+    "options": [
+      "$3.50\\text{ atm}$",
+      "$4.50\\text{ atm}$",
+      "$5.50\\text{ atm}$",
+      "$1.00\\text{ atm}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure",
+      "absolute pressure"
+    ],
+    "explanation": "1) نحوّل الضغط المطلق إلى $\\text{atm}$: $P_{\\text{abs}} = 4.545\\times 10^5 / 1.01\\times 10^5 = 4.50\\text{ atm}$.\n2) ضغط المقياس هو الزيادة فوق الضغط الجوي:\n$$P_{\\text{gauge}} = 4.50 - 1.00 = 3.50\\text{ atm}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! هذا هو **الضغط المطلق** بوحدة $\\text{atm}$، ولإيجاد ضغط المقياس نطرح $1\\text{ atm}$!",
+      "جمعت $1\\text{ atm}$ بدل طرحه ($P_{\\text{gauge}} = P_{\\text{abs}} - P_{\\text{atm}}$).",
+      "قيمة خاطئة لا تطابق الضغط المعطى."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_10",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A water pipe gauge reads $240\\text{ kPa}$ above atmospheric pressure. What is the **absolute** pressure of the water? ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$)",
+    "options": [
+      "$2.40 \\times 10^{5}\\text{ Pa}$",
+      "$3.41 \\times 10^{5}\\text{ Pa}$",
+      "$1.39 \\times 10^{5}\\text{ Pa}$",
+      "$1.01 \\times 10^{5}\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure",
+      "absolute pressure"
+    ],
+    "explanation": "1) ضغط المقياس بالباسكال: $P_{\\text{gauge}} = 240\\text{ kPa} = 2.40 \\times 10^5\\text{ Pa}$.\n2) الضغط المطلق:\n$$P_{\\text{abs}} = P_{\\text{gauge}} + P_{\\text{atm}} = 2.40\\times 10^5 + 1.01\\times 10^5 = 3.41 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "أهملت إضافة الضغط الجوي ($1.01 \\times 10^5\\text{ Pa}$).",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "طرحت الضغط الجوي بدل إضافته.",
+      "نسيت تحويل $\\text{kPa}$ إلى $\\text{Pa}$ ($\\times 10^3$)."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_11",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A diver in seawater ($\\rho = 1025\\text{ kg/m}^3$) experiences an absolute pressure of $3.06 \\times 10^5\\text{ Pa}$. At what depth below the surface is the diver? ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$29.9\\text{ m}$",
+      "$200.0\\text{ m}$",
+      "$20.0\\text{ m}$",
+      "$10.0\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "depth",
+      "absolute pressure",
+      "atmospheric pressure"
+    ],
+    "explanation": "نطرح الضغط الجوي أولاً لإيجاد ضغط عمود الماء $\\rho g h = P - P_{\\text{atm}}$:\n$$h = \\frac{3.06 \\times 10^5 - 1.01 \\times 10^5}{1025 \\times 10} = \\frac{2.05 \\times 10^5}{10250} = 20.0\\text{ m}$$",
+    "whyWrong": [
+      "فخ! نسيت طرح الضغط الجوي $P_{\\text{atm}}$ عند حساب عمق الماء من الضغط المطلق!",
+      "نسيت القسمة على تسارع الجاذبية $g = 10$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قيمة خاطئة لا تحقق $P = P_0 + \\rho g h$."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_12",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What is the **gauge** pressure at the bottom of an $8.0\\text{ m}$ deep tank filled with oil of specific gravity $0.85$? ($g = 9.8\\text{ m/s}^2$, $\\rho_{\\text{water}} = 1000\\text{ kg/m}^3$)",
+    "options": [
+      "$1.68 \\times 10^{5}\\text{ Pa}$",
+      "$7.84 \\times 10^{4}\\text{ Pa}$",
+      "$6.80 \\times 10^{3}\\text{ Pa}$",
+      "$6.66 \\times 10^{4}\\text{ Pa}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure",
+      "specific gravity",
+      "depth"
+    ],
+    "explanation": "1) كثافة الزيت $\\rho = 0.85 \\times 1000 = 850\\text{ kg/m}^3$.\n2) **ضغط المقياس** هو ضغط عمود السائل فقط بدون $P_{\\text{atm}}$:\n$$P_{\\text{gauge}} = \\rho g h = 850 \\times 9.8 \\times 8.0 = 6.66 \\times 10^4\\text{ Pa}$$",
+    "whyWrong": [
+      "فخ! السؤال يطلب **ضغط المقياس (gauge)** لا الضغط المطلق، لذا لا نضيف $P_{\\text{atm}}$!",
+      "استخدمت كثافة الماء $1000$ بدل كثافة الزيت $850\\text{ kg/m}^3$.",
+      "نسيت الضرب في $g = 9.8\\text{ m/s}^2$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_13",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What is the **absolute** pressure $35\\text{ m}$ below the surface of a freshwater lake ($\\rho = 1000\\text{ kg/m}^3$)? ($P_{\\text{atm}} = 1.013 \\times 10^5\\text{ Pa}$, $g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$4.44 \\times 10^{5}\\text{ Pa}$",
+      "$3.43 \\times 10^{5}\\text{ Pa}$",
+      "$4.44 \\times 10^{4}\\text{ Pa}$",
+      "$1.36 \\times 10^{5}\\text{ Pa}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "absolute pressure",
+      "depth",
+      "atmospheric pressure"
+    ],
+    "explanation": "الضغط المطلق = الضغط الجوي + ضغط عمود الماء:\n$$P = 1.013\\times 10^5 + (1000)(9.8)(35) = 1.013\\times 10^5 + 3.43\\times 10^5 = 4.44 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! هذا ضغط الماء فقط (gauge) ونسيتَ إضافة الضغط الجوي $P_{\\text{atm}}$!",
+      "خطأ في القوى العشرية أثناء الجمع.",
+      "نسيت ضرب عمود الماء في $g = 9.8$."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_14",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the open U-tube manometer shown, the absolute gas pressure is $1.170 \\times 10^5\\text{ Pa}$ and the height difference is $h = 20\\text{ cm}$. Find the density of the manometer fluid. ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$80.0\\text{ kg/m}^3$",
+      "$8000\\text{ kg/m}^3$",
+      "$58500\\text{ kg/m}^3$",
+      "$109000\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><circle cx=\"85\" cy=\"70\" r=\"32\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"85\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">Gas</text><path d=\"M 117,62 L 150,62 L 150,145 Q 150,165 170,165 L 220,165 Q 240,165 240,145 L 240,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 117,80 L 134,80 L 134,150 Q 134,179 164,179 L 226,179 Q 256,179 256,150 L 256,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 136,118 L 148,118 L 148,146 Q 148,167 169,167 L 221,167 Q 242,167 242,146 L 242,56 L 254,56 L 254,149 Q 254,177 225,177 L 165,177 Q 136,177 136,149 Z\" fill=\"#BAE6FD\"/><line x1=\"132\" y1=\"118\" x2=\"278\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"272\" y1=\"56\" x2=\"272\" y2=\"118\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"272,56 268,64 276,64\" fill=\"#0284C7\"/><polygon points=\"272,118 268,110 276,110\" fill=\"#0284C7\"/><text x=\"312\" y=\"92\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">h = 20 cm</text><text x=\"248\" y=\"18\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Open (Patm)</text></svg>",
+    "keywords": [
+      "manometer",
+      "U-tube",
+      "absolute pressure",
+      "density"
+    ],
+    "explanation": "1) نحوّل فرق الارتفاع إلى المتر: $h = 20\\text{ cm} = 0.20\\text{ m}$.\n2) لأن الفرع الأيمن مفتوح، فإن $P_{\\text{gas}} = P_{\\text{atm}} + \\rho g h$:\n$$\\rho = \\frac{P_{\\text{gas}} - P_{\\text{atm}}}{g h} = \\frac{117000 - 101000}{10 \\times 0.20} = 8000\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ الوحدات! نسيت تحويل الارتفاع من $\\text{cm}$ إلى $\\text{m}$ بالقسمة على $100$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ الضغط الجوي! استخدمت $P_{\\text{gas}}$ مباشرة دون طرح $P_{\\text{atm}}$ المفتوح على الفرع الآخر!",
+      "جمعت الضغط الجوي بدل طرحه من ضغط الغاز."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_15",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the open U-tube manometer shown, the absolute gas pressure is $1.282 \\times 10^5\\text{ Pa}$ and the height difference is $h = 20\\text{ cm}$. Find the density of the manometer fluid. ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$136.0\\text{ kg/m}^3$",
+      "$64100\\text{ kg/m}^3$",
+      "$13600\\text{ kg/m}^3$",
+      "$114600\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><circle cx=\"85\" cy=\"70\" r=\"32\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"85\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">Gas</text><path d=\"M 117,62 L 150,62 L 150,145 Q 150,165 170,165 L 220,165 Q 240,165 240,145 L 240,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 117,80 L 134,80 L 134,150 Q 134,179 164,179 L 226,179 Q 256,179 256,150 L 256,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 136,118 L 148,118 L 148,146 Q 148,167 169,167 L 221,167 Q 242,167 242,146 L 242,56 L 254,56 L 254,149 Q 254,177 225,177 L 165,177 Q 136,177 136,149 Z\" fill=\"#BAE6FD\"/><line x1=\"132\" y1=\"118\" x2=\"278\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"272\" y1=\"56\" x2=\"272\" y2=\"118\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"272,56 268,64 276,64\" fill=\"#0284C7\"/><polygon points=\"272,118 268,110 276,110\" fill=\"#0284C7\"/><text x=\"312\" y=\"92\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">h = 20 cm</text><text x=\"248\" y=\"18\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Open (Patm)</text></svg>",
+    "keywords": [
+      "manometer",
+      "U-tube",
+      "absolute pressure",
+      "density"
+    ],
+    "explanation": "1) نحوّل فرق الارتفاع إلى المتر: $h = 20\\text{ cm} = 0.20\\text{ m}$.\n2) لأن الفرع الأيمن مفتوح، فإن $P_{\\text{gas}} = P_{\\text{atm}} + \\rho g h$:\n$$\\rho = \\frac{P_{\\text{gas}} - P_{\\text{atm}}}{g h} = \\frac{128200 - 101000}{10 \\times 0.20} = 13600\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ الوحدات! نسيت تحويل الارتفاع من $\\text{cm}$ إلى $\\text{m}$ بالقسمة على $100$!",
+      "فخ الضغط الجوي! استخدمت $P_{\\text{gas}}$ مباشرة دون طرح $P_{\\text{atm}}$ المفتوح على الفرع الآخر!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "جمعت الضغط الجوي بدل طرحه من ضغط الغاز."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_16",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An open U-tube manometer contains mercury ($\\rho = 13600\\text{ kg/m}^3$) with height difference $h = 25\\text{ cm}$ higher in the open arm as shown. What is the **absolute** gas pressure? ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.40 \\times 10^{4}\\text{ Pa}$",
+      "$3.50 \\times 10^{6}\\text{ Pa}$",
+      "$6.70 \\times 10^{4}\\text{ Pa}$",
+      "$1.35 \\times 10^{5}\\text{ Pa}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><circle cx=\"85\" cy=\"70\" r=\"32\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"85\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">Gas (P=?)</text><path d=\"M 117,62 L 150,62 L 150,145 Q 150,165 170,165 L 220,165 Q 240,165 240,145 L 240,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 117,80 L 134,80 L 134,150 Q 134,179 164,179 L 226,179 Q 256,179 256,150 L 256,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 136,118 L 148,118 L 148,146 Q 148,167 169,167 L 221,167 Q 242,167 242,146 L 242,56 L 254,56 L 254,149 Q 254,177 225,177 L 165,177 Q 136,177 136,149 Z\" fill=\"#BAE6FD\"/><line x1=\"132\" y1=\"118\" x2=\"278\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"272\" y1=\"56\" x2=\"272\" y2=\"118\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"272,56 268,64 276,64\" fill=\"#0284C7\"/><polygon points=\"272,118 268,110 276,110\" fill=\"#0284C7\"/><text x=\"312\" y=\"92\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">h = 25 cm</text><text x=\"248\" y=\"18\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Open (Patm)</text></svg>",
+    "keywords": [
+      "manometer",
+      "U-tube",
+      "absolute pressure"
+    ],
+    "explanation": "نحوّل $h = 25\\text{ cm} = 0.25\\text{ m}$. الضغط المطلق للغاز أعلى من الجوي بمقدار $\\rho g h$:\n$$P_{\\text{gas}} = 1.01\\times 10^5 + (13600)(10)(0.25) = 1.01\\times 10^5 + 3.40\\times 10^4 = 1.35 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "فخ! هذا ضغط عمود الزئبق (ضغط المقياس) فقط؛ السؤال يطلب **الضغط المطلق** للغاز!",
+      "نسيت تحويل الارتفاع $25\\text{ cm}$ إلى $0.25\\text{ m}$.",
+      "طرحت $\\rho g h$ بدل إضافتها مع أن الزئبق أعلى في الفرع المفتوح!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_17",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the open U-tube manometer shown, the fluid density is $1200\\text{ kg/m}^3$ and the absolute gas pressure is $1.25 \\times 10^5\\text{ Pa}$. What is the height difference $h$ in centimeters? ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$200.0\\text{ cm}$",
+      "$2.00\\text{ cm}$",
+      "$1041.7\\text{ cm}$",
+      "$100.0\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><circle cx=\"85\" cy=\"70\" r=\"32\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"85\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">1.25e5 Pa</text><path d=\"M 117,62 L 150,62 L 150,145 Q 150,165 170,165 L 220,165 Q 240,165 240,145 L 240,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 117,80 L 134,80 L 134,150 Q 134,179 164,179 L 226,179 Q 256,179 256,150 L 256,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 136,118 L 148,118 L 148,146 Q 148,167 169,167 L 221,167 Q 242,167 242,146 L 242,56 L 254,56 L 254,149 Q 254,177 225,177 L 165,177 Q 136,177 136,149 Z\" fill=\"#BAE6FD\"/><line x1=\"132\" y1=\"118\" x2=\"278\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"272\" y1=\"56\" x2=\"272\" y2=\"118\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"272,56 268,64 276,64\" fill=\"#0284C7\"/><polygon points=\"272,118 268,110 276,110\" fill=\"#0284C7\"/><text x=\"312\" y=\"92\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">h = ?</text><text x=\"248\" y=\"18\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Open (Patm)</text></svg>",
+    "keywords": [
+      "manometer",
+      "U-tube",
+      "height"
+    ],
+    "explanation": "$$h = \\frac{P_{\\text{gas}} - P_{\\text{atm}}}{\\rho g} = \\frac{1.25\\times 10^5 - 1.01\\times 10^5}{1200 \\times 10} = 2.00\\text{ m} = 200.0\\text{ cm}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "هذه القيمة بالمتر وليست بالسنتيمتر كما يطلب السؤال!",
+      "نسيت طرح الضغط الجوي $P_{\\text{atm}}$ من $P_{\\text{gas}}$!",
+      "قيمة غير صحيحة لا تحقق $\\rho g h = P_{\\text{gas}} - P_{\\text{atm}}$."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_18",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An airplane cabin window has dimensions $0.40\\text{ m} \\times 0.50\\text{ m}$. If the inside pressure is $1.00\\text{ atm}$ and the outside pressure at cruising altitude is $0.25\\text{ atm}$, what is the net **outward** force on the window? ($1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$)",
+    "options": [
+      "$2.02 \\times 10^{4}\\text{ N}$",
+      "$1.52 \\times 10^{4}\\text{ N}$",
+      "$2.52 \\times 10^{4}\\text{ N}$",
+      "$7.58 \\times 10^{4}\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "pressure",
+      "force",
+      "atmospheric pressure"
+    ],
+    "explanation": "1) المساحة $A = 0.40 \\times 0.50 = 0.20\\text{ m}^2$.\n2) فرق الضغط $\\Delta P = P_{\\text{in}} - P_{\\text{out}} = (1.00 - 0.25)\\text{ atm} = 0.75 \\times 1.01\\times 10^5 = 7.575\\times 10^4\\text{ Pa}$.\n3) $F = A \\Delta P = 0.20 \\times 7.575\\times 10^4 = 1.52 \\times 10^4\\text{ N}$.",
+    "whyWrong": [
+      "فخ التكنو! نسيتَ أن الضغط الخارجي $P_{\\text{out}} = 0.25\\text{ atm}$ يدفع للداخل؛ القوة المحصّلة تعتمد على فرق الضغط $(P_{\\text{in}} - P_{\\text{out}})$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "جمعت الضغطين الخارجي والداخلي بدل طرحهما.",
+      "حسبت فرق الضغط بالباسكال ولم تضربه في مساحة النافذة $A$."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_19",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A pressurized chamber filled with gas at an absolute pressure of $6.0\\text{ atm}$ is surrounded by outside air at $1.0\\text{ atm}$. What is the net outward force on one rectangular wall measuring $2.0\\text{ m} \\times 1.5\\text{ m}$? ($1\\text{ atm} = 1.01 \\times 10^5\\text{ Pa}$)",
+    "options": [
+      "$1.82 \\times 10^{6}\\text{ N}$",
+      "$2.12 \\times 10^{6}\\text{ N}$",
+      "$1.51 \\times 10^{6}\\text{ N}$",
+      "$5.05 \\times 10^{5}\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "pressure",
+      "force",
+      "atmospheric pressure"
+    ],
+    "explanation": "القوة الصافية على الجدار تنتج من فرق الضغط بين الداخل والخارج:\n$$F = A (P_{\\text{in}} - P_{\\text{out}}) = (2.0 \\times 1.5)(6.0 - 1.0)(1.01\\times 10^5) = 3.0 \\times 5.05\\times 10^5 = 1.52 \\times 10^6\\text{ N}$$",
+    "whyWrong": [
+      "فخ! أهملت الضغط الجوي الخارجي ($1\\text{ atm}$) المعاكس للضغط الداخلي!",
+      "جمعت الضغط الخارجي بدل طرحه من الضغط الداخلي.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "نسيت ضرب فرق الضغط في مساحة الجدار $A = 3.0\\text{ m}^2$."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_20",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A piece of metal with volume $V = 1.2 \\times 10^{-4}\\text{ m}^3$ and density $\\rho = 2700\\text{ kg/m}^3$ is suspended by a string and completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$) as shown. What is the tension $T$ in the string? ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$3.24\\text{ N}$",
+      "$1.20\\text{ N}$",
+      "$4.44\\text{ N}$",
+      "$2.04\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">T = ?</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">2700 kg/m3</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000 kg/m3)</text></svg>",
+    "keywords": [
+      "Archimedes",
+      "buoyant force",
+      "tension",
+      "submerged"
+    ],
+    "explanation": "1) الوزن الحقيقي: $mg = \\rho_{\\text{obj}} V g = 3.24\\text{ N}$.\n2) قوة الطفو: $F_B = \\rho_w V g = 1.20\\text{ N}$.\n3) الشد $T = mg - F_B = 3.24 - 1.20 = 2.04\\text{ N}$.",
+    "whyWrong": [
+      "فخ! حسبت الوزن في الهواء ($mg$) ونسيتَ طرح قوة الطفو ($F_B = \\rho_{\\text{water}} V g$)!",
+      "هذه هي قوة الطفو $F_B$ وحدها وليست قوة الشد $T = mg - F_B$!",
+      "جمعت قوة الطفو مع الوزن بدل طرحها (الطفو يرفع للأعلى ويقلل الشد).",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_21",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A piece of metal with volume $V = 2.0 \\times 10^{-4}\\text{ m}^3$ and density $\\rho = 7800\\text{ kg/m}^3$ is suspended by a string and completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$) as shown. What is the tension $T$ in the string? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$13.33\\text{ N}$",
+      "$15.29\\text{ N}$",
+      "$1.96\\text{ N}$",
+      "$17.25\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">T = ?</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">7800 kg/m3</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000 kg/m3)</text></svg>",
+    "keywords": [
+      "Archimedes",
+      "buoyant force",
+      "tension",
+      "submerged"
+    ],
+    "explanation": "1) الوزن الحقيقي: $mg = \\rho_{\\text{obj}} V g = 15.29\\text{ N}$.\n2) قوة الطفو: $F_B = \\rho_w V g = 1.96\\text{ N}$.\n3) الشد $T = mg - F_B = 15.29 - 1.96 = 13.33\\text{ N}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! حسبت الوزن في الهواء ($mg$) ونسيتَ طرح قوة الطفو ($F_B = \\rho_{\\text{water}} V g$)!",
+      "هذه هي قوة الطفو $F_B$ وحدها وليست قوة الشد $T = mg - F_B$!",
+      "جمعت قوة الطفو مع الوزن بدل طرحها (الطفو يرفع للأعلى ويقلل الشد)."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_22",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid metal block of volume $6.0 \\times 10^{-5}\\text{ m}^3$ is completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$) while hanging from a string of tension $T = 4.2\\text{ N}$ as shown. What is the density of the metal? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$7000\\text{ kg/m}^3$",
+      "$8000\\text{ kg/m}^3$",
+      "$6000\\text{ kg/m}^3$",
+      "$80000\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">T = 4.2 N</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">V=6e-5 m3</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000 kg/m3)</text></svg>",
+    "keywords": [
+      "buoyant force",
+      "tension",
+      "submerged",
+      "density"
+    ],
+    "explanation": "من اتزان الجسم المغمور $mg = T + F_B$:\n$$\\rho V g = T + \\rho_w V g \\implies \\rho = \\frac{T}{Vg} + \\rho_w = \\frac{4.2}{(6.0\\times 10^{-5})(10)} + 1000 = 7000 + 1000 = 8000\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ التكنو! نسيتَ إضافة كثافة الماء ($1000\\text{ kg/m}^3$) من قوة الطفو $mg = T + F_B$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "طرحت كثافة الماء بدلاً من إضافتها.",
+      "خطأ في تعويض $g = 10\\text{ m/s}^2$."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_23",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A crown weighs $50.0\\text{ N}$ in air and has an apparent weight of $35.0\\text{ N}$ when completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$). What is the density of the crown?",
+    "options": [
+      "$2333\\text{ kg/m}^3$",
+      "$1429\\text{ kg/m}^3$",
+      "$3333\\text{ kg/m}^3$",
+      "$300\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">w' = 35 N</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">w_air = 50 N</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000 kg/m3)</text></svg>",
+    "keywords": [
+      "apparent weight",
+      "Archimedes",
+      "density"
+    ],
+    "explanation": "الفرق $w - w' = 50.0 - 35.0 = 15.0\\text{ N}$ يساوي قوة الطفو $F_B$. وبقسمة $w / F_B$:\n$$\\rho_{\\text{obj}} = \\frac{w}{w - w'} \\rho_w = \\frac{50.0}{15.0} \\times 1000 = 3333\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ! وضعت الوزن الظاهري $w' = 35\\text{ N}$ في البسط بدلاً من الوزن الحقيقي $w = 50\\text{ N}$!",
+      "قسمت $w / w'$ بدل $w / (w - w')$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قلبت النسبة؛ كثافة المعدن الغارق يجب أن تكون أكبر من $1000\\text{ kg/m}^3$!"
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_24",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A statue has a true mass of $12.0\\text{ kg}$ in air and an apparent mass of $9.6\\text{ kg}$ when fully submerged in oil ($\\rho_{\\text{oil}} = 800\\text{ kg/m}^3$). What is the density of the statue?",
+    "options": [
+      "$5000\\text{ kg/m}^3$",
+      "$3200\\text{ kg/m}^3$",
+      "$1000\\text{ kg/m}^3$",
+      "$4000\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">m' = 9.6 kg</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">m = 12.0 kg</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Oil (800 kg/m3)</text></svg>",
+    "keywords": [
+      "apparent weight",
+      "Archimedes",
+      "density"
+    ],
+    "explanation": "تختصر $g$ من قانون الوزن الظاهري فتبقى النسبة نفسها بالكتل:\n$$\\rho_{\\text{obj}} = \\frac{m}{m - m'} \\rho_{\\text{oil}} = \\frac{12.0}{12.0 - 9.6} \\times 800 = 5.0 \\times 800 = 4000\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ السائل! ضربت في كثافة الماء ($1000$) مع أن التجربة داخل **زيت** كثافته $800\\text{ kg/m}^3$!",
+      "وضعت الكتلة الظاهرية $m'$ في البسط بدل الكتلة الحقيقية $m$.",
+      "قسمت على $m'$ بدل $(m - m')$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_25",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $10.0\\text{ kg}$ block of density $2500\\text{ kg/m}^3$ is completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$). What is its apparent weight in water? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$60.0\\text{ N}$",
+      "$40.0\\text{ N}$",
+      "$100.0\\text{ N}$",
+      "$140.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">w' = ?</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">10 kg</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000 kg/m3)</text></svg>",
+    "keywords": [
+      "apparent weight",
+      "buoyant force",
+      "submerged"
+    ],
+    "explanation": "1) الوزن الحقيقي $w = mg = 100\\text{ N}$، والحجم $V = m/\\rho = 10/2500 = 4.0\\times 10^{-3}\\text{ m}^3$.\n2) قوة الطفو $F_B = \\rho_w V g = 1000(4.0\\times 10^{-3})(10) = 40.0\\text{ N}$.\n3) الوزن الظاهري $w' = w - F_B = 100 - 40 = 60.0\\text{ N}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! هذه هي قوة الطفو $F_B = 40.0\\text{ N}$، أما الوزن الظاهري فهو $w' = w - F_B$!",
+      "هذا هو الوزن الحقيقي في الهواء قبل الغمر في الماء.",
+      "جمعت قوة الطفو مع الوزن بدل طرحها."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_26",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A wooden block floats in water ($\\rho = 1000\\text{ kg/m}^3$) with $35\\%$ of its volume **above** the liquid surface as shown. What is the density of the block?",
+    "options": [
+      "$350.0\\text{ kg/m}^3$",
+      "$650.0\\text{ kg/m}^3$",
+      "$1538.5\\text{ kg/m}^3$",
+      "$325.0\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">35% above</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">65% sub</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">water (1000)</text></svg>",
+    "keywords": [
+      "above water",
+      "submerged",
+      "buoyant force"
+    ],
+    "explanation": "الجزء فوق السطح $= 35\\%$ ← إذن الجزء **المغمور** هو المكمل إلى $100\\%$ أي $65\\% = 0.65$:\n$$\\rho_{\\text{obj}} = \\left(\\frac{V_{\\text{sub}}}{V}\\right) \\rho_f = 0.65 \\times 1000 = 650.0\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ التكنو الأشهر! استخدمت نسبة الجزء **فوق الماء** ($35\\%$) مباشرة بدل النسبة **المغمورة** ($100\\% - 35\\% = 65\\%$)!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قلبت القانون؛ الجسم الطافي كثافته أصغر من كثافة السائل لا أكبر!",
+      "قيمة خاطئة لا تحقق $V_{\\text{sub}}/V = \\rho_{\\text{obj}}/\\rho_f$."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_27",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A wooden block floats in seawater ($\\rho = 1025\\text{ kg/m}^3$) with $20\\%$ of its volume **above** the liquid surface as shown. What is the density of the block?",
+    "options": [
+      "$205.0\\text{ kg/m}^3$",
+      "$1281.2\\text{ kg/m}^3$",
+      "$820.0\\text{ kg/m}^3$",
+      "$410.0\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">20% above</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">80% sub</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">seawater (1025)</text></svg>",
+    "keywords": [
+      "above water",
+      "submerged",
+      "buoyant force"
+    ],
+    "explanation": "الجزء فوق السطح $= 20\\%$ ← إذن الجزء **المغمور** هو المكمل إلى $100\\%$ أي $80\\% = 0.80$:\n$$\\rho_{\\text{obj}} = \\left(\\frac{V_{\\text{sub}}}{V}\\right) \\rho_f = 0.80 \\times 1025 = 820.0\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "فخ التكنو الأشهر! استخدمت نسبة الجزء **فوق الماء** ($20\\%$) مباشرة بدل النسبة **المغمورة** ($100\\% - 20\\% = 80\\%$)!",
+      "قلبت القانون؛ الجسم الطافي كثافته أصغر من كثافة السائل لا أكبر!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قيمة خاطئة لا تحقق $V_{\\text{sub}}/V = \\rho_{\\text{obj}}/\\rho_f$."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_28",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An oak block of density $780\\text{ kg/m}^3$ floats in freshwater ($\\rho_w = 1000\\text{ kg/m}^3$) as shown. What percentage of the block's volume stays **above** the water?",
+    "options": [
+      "$78.0\\%$",
+      "$12.8\\%$",
+      "$11.0\\%$",
+      "$22.0\\%$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">rho = 780 kg/m3</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">% above = ?</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000 kg/m3)</text></svg>",
+    "keywords": [
+      "above water",
+      "submerged",
+      "density"
+    ],
+    "explanation": "1) نسبة الجزء المغمور = $\\rho_{\\text{obj}}/\\rho_w = 780/1000 = 78.0\\%$.\n2) إذن نسبة الجزء **فوق الماء** = $100\\% - 78.0\\% = 22.0\\%$.",
+    "whyWrong": [
+      "فخ! $78\\%$ هي نسبة الجزء **المغمور** تحت الماء، والسؤال يسأل عن النسبة **فوق الماء**!",
+      "نسبة غير صحيحة ناتجة عن قلب الكثافات.",
+      "نصف النسبة الصحيحة.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_29",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An iceberg ($\\rho_{\\text{ice}} = 920\\text{ kg/m}^3$) floats in seawater ($\\rho_{\\text{sea}} = 1025\\text{ kg/m}^3$) as shown. What percentage of the iceberg's total volume is visible **above** the water?",
+    "options": [
+      "$10.2\\%$",
+      "$89.8\\%$",
+      "$8.0\\%$",
+      "$20.5\\%$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Ice (920 kg/m3)</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">% above = ?</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Seawater (1025)</text></svg>",
+    "keywords": [
+      "above water",
+      "submerged",
+      "Archimedes"
+    ],
+    "explanation": "1) الجزء المغمور: $V_{\\text{sub}}/V = 920 / 1025 = 89.8\\%$.\n2) الجزء الظاهر فوق الماء = $100\\% - 89.8\\% = 10.2\\%$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! هذه هي النسبة المغمورة تحت سطح البحر وليست النسبة البارزة فوق السطح!",
+      "استخدمت كثافة الماء العذب $1000$ بدل ماء البحر $1025\\text{ kg/m}^3$.",
+      "نسبة مضاعفة غير صحيحة."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_30",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A flat wooden raft of volume $0.50\\text{ m}^3$ and density $600\\text{ kg/m}^3$ floats in water ($\\rho_w = 1000\\text{ kg/m}^3$) as shown. What is the maximum extra mass that can be placed on the raft before it completely submerges?",
+    "options": [
+      "$500.0\\text{ kg}$",
+      "$200.0\\text{ kg}$",
+      "$300.0\\text{ kg}$",
+      "$100.0\\text{ kg}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Raft (V=0.5 m3)</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">m_extra = ?</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000)</text></svg>",
+    "keywords": [
+      "buoyant force",
+      "submerged",
+      "Archimedes"
+    ],
+    "explanation": "عند الغمر الكامل تكون قوة الطفو العظمى تعادل كتلة الماء المزاح $m_{\\text{max}} = \\rho_w V = 1000 \\times 0.50 = 500\\text{ kg}$. وبما أن كتلة الطوافة $m_{\\text{raft}} = 600 \\times 0.50 = 300\\text{ kg}$:\n$$M_{\\text{extra}} = 500 - 300 = 200.0\\text{ kg}$$",
+    "whyWrong": [
+      "فخ! حسبت كتلة الماء المزاح الكلية ($500\\text{ kg}$) ونسيتَ طرح كتلة الطوافة نفسها ($300\\text{ kg}$)!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "هذه كتلة الطوافة نفسها وليست الحمولة الإضافية الممكن وضعها فوقها.",
+      "نصف الحمولة القصوى الممكنة."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_31",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A garden hose fills a $180\\text{ L}$ barrel in $1.5\\text{ min}$. What is the volume flow rate $Q$ in $\\text{m}^3\\text{/s}$? ($1\\text{ m}^3 = 1000\\text{ L}$)",
+    "options": [
+      "$2.00 \\times 10^{0}\\text{ m}^3\\text{/s}$",
+      "$1.20 \\times 10^{-1}\\text{ m}^3\\text{/s}$",
+      "$2.00 \\times 10^{-3}\\text{ m}^3\\text{/s}$",
+      "$1.00 \\times 10^{-3}\\text{ m}^3\\text{/s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "flow rate",
+      "volume"
+    ],
+    "explanation": "1) الحجم: $\\Delta V = 180\\text{ L} = 0.180\\text{ m}^3$.\n2) الزمن بالثواني: $\\Delta t = 1.5 \\times 60 = 90\\text{ s}$.\n3) $$Q = \\frac{\\Delta V}{\\Delta t} = \\frac{0.180}{90} = 2.00 \\times 10^{-3}\\text{ m}^3\\text{/s}$$",
+    "whyWrong": [
+      "فخ اللتر! نسيتَ تحويل $180\\text{ L}$ إلى $\\text{m}^3$ بالقسمة على $1000$ ($\\times 10^{-3}$)!",
+      "فخ الزمن! قسمت على $1.5\\text{ min}$ دون تحويل الدقائق إلى ثوانٍ ($90\\text{ s}$)!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قيمة غير صحيحة لا تطابق $\\Delta V / \\Delta t$."
+    ],
+    "lessonSlideRef": "ch10_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_32",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water flows at $3.0\\text{ m/s}$ through a pipe of **diameter** $4.0\\text{ cm}$. How many seconds does it take to fill a $377\\text{ L}$ tank?",
+    "options": [
+      "$25.0\\text{ s}$",
+      "$100002.4\\text{ s}$",
+      "$200.0\\text{ s}$",
+      "$100.0\\text{ s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "flow rate",
+      "diameter"
+    ],
+    "explanation": "1) نصف القطر $r = 2.0\\text{ cm} = 0.02\\text{ m}$ ← $Q = \\pi r^2 v = \\pi (0.02)^2 (3.0) = 3.7699e-03\\text{ m}^3\\text{/s}$.\n2) الحجم $\\Delta V = 0.377\\text{ m}^3$ ← $\\Delta t = \\Delta V / Q = 100.0\\text{ s}$.",
+    "whyWrong": [
+      "فخ القطر! عوضت القطر $4.0\\text{ cm}$ مكان نصف القطر $r = 2.0\\text{ cm}$ فخرج الزمن ربع القيمة!",
+      "نسيت تحويل اللترات إلى أمتار مكعبة ($1\\text{ m}^3 = 1000\\text{ L}$)!",
+      "قيمة مضاعفة عن الزمن الصحيح.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_33",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Oil flows at a volume flow rate of $6.28 \\times 10^{-3}\\text{ m}^3\\text{/s}$ through a pipe of **radius** $r = 2.0\\text{ cm}$. What is the flow speed in the pipe?",
+    "options": [
+      "$5.00\\text{ m/s}$",
+      "$19.99\\text{ m/s}$",
+      "$0.050\\text{ m/s}$",
+      "$2.50\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "flow rate",
+      "radius"
+    ],
+    "explanation": "بما أن $Q = A v = (\\pi r^2) v$:\n$$v = \\frac{6.28 \\times 10^{-3}}{\\pi (0.02)^2} = 5.00\\text{ m/s}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "قسمت نصف القطر على 2 وكأن $2.0\\text{ cm}$ هي القطر!",
+      "خطأ في تحويل مساحة المقطع من $\\text{cm}^2$ إلى $\\text{m}^2$.",
+      "قيمة غير صحيحة لا تطابق $v = Q / (\\pi r^2)$."
+    ],
+    "lessonSlideRef": "ch10_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_34",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water flows at $v_1 = 1.5\\text{ m/s}$ in a horizontal pipe of radius $r_1 = 6.0\\text{ cm}$ that narrows down to $r_2 = 2.0\\text{ cm}$ as shown. What is the speed $v_2$ in the narrow section?",
+    "options": [
+      "$4.50\\text{ m/s}$",
+      "$13.50\\text{ m/s}$",
+      "$0.17\\text{ m/s}$",
+      "$27.00\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 1.5 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r1 = 6.0 cm</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2 = ?</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r2 = 2.0 cm</text></svg>",
+    "keywords": [
+      "continuity equation",
+      "radius",
+      "incompressible"
+    ],
+    "explanation": "من معادلة الاستمرارية $A_1 v_1 = A_2 v_2 \\implies r_1^2 v_1 = r_2^2 v_2$:\n$$v_2 = v_1 \\left(\\frac{r_1}{r_2}\\right)^2 = 1.5 \\left(\\frac{6.0}{2.0}\\right)^2 = 1.5 \\times 9 = 13.50\\text{ m/s}$$",
+    "whyWrong": [
+      "فخ الاستمرارية الأشهر! نسيتَ تربيع نسبة الأنصاف أقطار $(r_1/r_2)^2$ لأن $A = \\pi r^2$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "عكست النسبة؛ عندما يضيق الأنبوب **تزداد** السرعة ولا تقل!",
+      "قيمة مضاعفة عن السرعة الصحيحة."
+    ],
+    "lessonSlideRef": "ch10_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_35",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An incompressible fluid enters a pipe of radius $r_1 = 9.0\\text{ cm}$ at $v_1 = 2.0\\text{ m/s}$ and exits through a narrower nozzle at $v_2 = 18.0\\text{ m/s}$ as shown. What is the radius $r_2$ of the nozzle?",
+    "options": [
+      "$1.00\\text{ cm}$",
+      "$6.00\\text{ cm}$",
+      "$3.00\\text{ cm}$",
+      "$27.00\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 2.0 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r1 = 9.0 cm</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2 = 18 m/s</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r2 = ?</text></svg>",
+    "keywords": [
+      "continuity equation",
+      "incompressible",
+      "radius"
+    ],
+    "explanation": "من $r_1^2 v_1 = r_2^2 v_2$ نجد $r_2 = r_1 \\sqrt{\\frac{v_1}{v_2}}$:\n$$r_2 = 9.0 \\sqrt{\\frac{2.0}{18.0}} = 9.0 \\times \\frac{1}{3} = 3.00\\text{ cm}$$",
+    "whyWrong": [
+      "فخ! نسيتَ أخذ الجذر التربيعي لنسبة السرعتين $\\sqrt{v_1/v_2}$ لأن $r^2 v = \\text{const}$!",
+      "هذا هو القطر $2r_2$ وليس نصف القطر $r_2$!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "عكست الاتجاه؛ السرعة الأكبر تعني نصف قطر **أصغر**."
+    ],
+    "lessonSlideRef": "ch10_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_36",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water flows at $4.0\\text{ m/s}$ in a main pipe of radius $6.0\\text{ cm}$, which splits into $3$ identical smaller pipes, each of radius $2.0\\text{ cm}$. What is the water speed in each smaller pipe?",
+    "options": [
+      "$36.0\\text{ m/s}$",
+      "$4.0\\text{ m/s}$",
+      "$6.0\\text{ m/s}$",
+      "$12.0\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "continuity equation",
+      "flow rate"
+    ],
+    "explanation": "معدل التدفق الكلي يساوي مجموع تدفقات الفروع الثلاثة ($A_1 v_1 = 3 A_2 v_2$):\n$$v_2 = \\frac{r_1^2 v_1}{3 r_2^2} = \\frac{36 \\times 4.0}{3 \\times 4} = 12.0\\text{ m/s}$$",
+    "whyWrong": [
+      "فخ التفرع! نسيتَ القسمة على عدد الأنابيب الثلاثة ($3 A_2 v_2 = A_1 v_1$)!",
+      "نسيت تربيع أنصاف الأقطار في المساحة $\\pi r^2$!",
+      "قيمة غير صحيحة لا تحقق حفظ التدفق $A_1 v_1 = 3 A_2 v_2$.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_37",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water ($\\rho = 1000\\text{ kg/m}^3$) flows horizontally at $v_1 = 2.0\\text{ m/s}$ and pressure $P_1 = 2.40 \\times 10^5\\text{ Pa}$ before entering a narrow section where its speed is $v_2 = 6.0\\text{ m/s}$ as shown. What is the pressure $P_2$ in the narrow section?",
+    "options": [
+      "$2.24 \\times 10^{5}\\text{ Pa}$",
+      "$2.56 \\times 10^{5}\\text{ Pa}$",
+      "$2.32 \\times 10^{5}\\text{ Pa}$",
+      "$2.38 \\times 10^{5}\\text{ Pa}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 2 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">P1=2.4e5 Pa</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2 = 6 m/s</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">P2 = ?</text></svg>",
+    "keywords": [
+      "Bernoulli",
+      "pressure",
+      "incompressible"
+    ],
+    "explanation": "في الأنبوب الأفقي ($y_1 = y_2$) تعطينا معادلة برنولي:\n$$P_2 = P_1 - \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 2.40\\times 10^5 - 0.5(1000)(36 - 4) = 2.40\\times 10^5 - 1.60\\times 10^4 = 2.24 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ برنولي! عندما **تزداد** السرعة، **يقل** الضغط ولا يزداد ($P + \\frac{1}{2}\\rho v^2 = \\text{const}$)!",
+      "فخ رياضي! عوضت $(v_2 - v_1)^2$ بدلاً من $(v_2^2 - v_1^2)$!",
+      "خطأ في تعويض الكثافة أو $\\frac{1}{2}$."
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_38",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Oil ($\\rho = 800\\text{ kg/m}^3$) flows through a horizontal narrowing pipe as shown. Its speed increases from $v_1 = 3.0\\text{ m/s}$ to $v_2 = 9.0\\text{ m/s}$. What is the pressure drop $P_1 - P_2$?",
+    "options": [
+      "$3.60 \\times 10^{4}\\text{ Pa}$",
+      "$2.88 \\times 10^{4}\\text{ Pa}$",
+      "$1.44 \\times 10^{4}\\text{ Pa}$",
+      "$5.76 \\times 10^{4}\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 3 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Wide</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2 = 9 m/s</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">Narrow</text></svg>",
+    "keywords": [
+      "Bernoulli",
+      "pressure"
+    ],
+    "explanation": "فرق الضغط في الأنبوب الأفقي:\n$$P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 0.5(800)(9.0^2 - 3.0^2) = 400(81 - 9) = 2.88 \\times 10^4\\text{ Pa}$$",
+    "whyWrong": [
+      "استخدمت كثافة الماء ($1000$) بدل كثافة الزيت ($800\\text{ kg/m}^3$)!",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "فخ! عوضت $(v_2 - v_1)^2$ بدل $(v_2^2 - v_1^2)$!",
+      "نسيت معامل $\\frac{1}{2}$ في معادلة برنولي."
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_39",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water ($\\rho = 1000\\text{ kg/m}^3$) flows at $v_1 = 2.0\\text{ m/s}$ and $P_1 = 1.80 \\times 10^5\\text{ Pa}$ in a horizontal pipe of radius $r_1 = 4.0\\text{ cm}$ that narrows to $r_2 = 2.0\\text{ cm}$ as shown. Find the pressure $P_2$ in the narrow section.",
+    "options": [
+      "$1.74 \\times 10^{5}\\text{ Pa}$",
+      "$2.10 \\times 10^{5}\\text{ Pa}$",
+      "$1.50 \\times 10^{5}\\text{ Pa}$",
+      "$1.62 \\times 10^{5}\\text{ Pa}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 2 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r1=4cm, P1=1.8e5</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r2=2cm, P2=?</text></svg>",
+    "keywords": [
+      "continuity equation",
+      "Bernoulli",
+      "pressure"
+    ],
+    "explanation": "1) من الاستمرارية: $v_2 = v_1(r_1/r_2)^2 = 2.0(4/2)^2 = 8.0\\text{ m/s}$.\n2) من برنولي:\n$$P_2 = 1.80\\times 10^5 - 0.5(1000)(8.0^2 - 2.0^2) = 1.80\\times 10^5 - 3.00\\times 10^4 = 1.50 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "فخ! حسبت $v_2 = 4.0\\text{ m/s}$ بنسيان تربيع نسبة الأنصاف أقطار في الاستمرارية!",
+      "أخطأت في الإشارة: زيادة السرعة في المقطع الضيق تسبب **نقصان** الضغط لا زيادته.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع.",
+      "عوضت $(v_2 - v_1)^2$ بدل $(v_2^2 - v_1^2)$."
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch10_40",
+    "chapter": 10,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water ($\\rho = 1000\\text{ kg/m}^3$) flows through a horizontal pipe whose radius decreases from $r_1 = 4.0\\text{ cm}$ to $r_2 = 2.0\\text{ cm}$ as shown. If the pressure drops from $P_1 = 1.80 \\times 10^5\\text{ Pa}$ to $P_2 = 1.50 \\times 10^5\\text{ Pa}$, what is the water speed $v_1$ in the wide section?",
+    "options": [
+      "$8.00\\text{ m/s}$",
+      "$4.47\\text{ m/s}$",
+      "$4.00\\text{ m/s}$",
+      "$2.00\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = ?</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r1=4cm, P1=1.8e5</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r2=2cm, P2=1.5e5</text></svg>",
+    "keywords": [
+      "continuity equation",
+      "Bernoulli",
+      "pressure"
+    ],
+    "explanation": "1) من الاستمرارية: $v_2 = (4/2)^2 v_1 = 4 v_1$.\n2) نعوّض في برنولي:\n$$P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) \\implies 3.0\\times 10^4 = 500(16 v_1^2 - v_1^2) = 7500 v_1^2 \\implies v_1^2 = 4 \\implies v_1 = 2.00\\text{ m/s}$$",
+    "whyWrong": [
+      "فخ! هذه هي السرعة $v_2$ في المقطع الضيق ($4 v_1$)، بينما السؤال يطلب $v_1$ في المقطع الواسع!",
+      "نسيت تربيع نسبة الأنصاف أقطار عند الربط بين $v_2$ و $v_1$ ($v_2 = 4 v_1$ لا $2 v_1$).",
+      "قيمة غير صحيحة لا تحقق معادلتي الاستمرارية وبرنولي معاً.",
+      "الإجابة الصحيحة وفق قوانين ميكانيكا الموائع."
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  }
+]

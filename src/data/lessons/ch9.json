@@ -1,0 +1,242 @@
+{
+  "chapter": "ch9",
+  "titleAr": "الفصل 9: الاتزان السكوني والمرونة والكسر",
+  "titleEn": "Chapter 9: Static Equilibrium, Elasticity and Fracture",
+  "slides": [
+    {
+      "id": "ch9_s1",
+      "titleAr": "شروط الاتزان السكوني (الانتقالي والدوراني)",
+      "titleEn": "Conditions for Static Equilibrium",
+      "intuition": "كي يبقى جسر أو لوح ثابتًا تمامًا في مكانه (static equilibrium)، لا يكفي ألا ينزلق يمينًا أو يسارًا! تخيّل قرصًا تدفعه بيدك اليمنى للأعلى من طرفه الأيمن، وبيدك اليسرى للأسفل بنفس القوة من طرفه الأيسر: محصلة القوى صفر ($F_{\\text{net}} = 0$) فلن يتحرك مركزه، لكنه سيدور فورًا! إذن الاتزان السكوني الكامل يشترط أمرين معًا: لا انزلاق ($\\vec{F}_{\\text{net}} = 0$) ولا دوران ($\\vec{\\tau}_{\\text{net}} = 0$).",
+      "imagePath": "./assets/images/ch9/ch9_p01_couple_disk.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\vec{F}_{\\text{net}} = 0 \\implies F_{\\text{net},x} = 0,\\; F_{\\text{net},y} = 0$$",
+          "meaning": "الشرط الأول: الاتزان الانتقالي (Translational equilibrium) — القوى للأعلى تساوي القوى للأسفل، واليمين يساوي اليسار."
+        },
+        {
+          "formula": "$$\\vec{\\tau}_{\\text{net}} = 0 \\quad (\\text{at any point})$$",
+          "meaning": "الشرط الثاني: الاتزان الدوراني (Rotational equilibrium) — مجموع العزوم عكس العقارب يساوي مجموع العزوم مع العقارب."
+        }
+      ],
+      "doctorTrap": "سؤال نظري مفضل في التكنو: إذا أثّرت قوتان متساويتان مقدارًا ومتعاكستان اتجاهًا على طرفي قرص، فإن القرص يكون في **اتزان انتقالي فقط** ($\\vec{F}_{\\text{net}} = 0$) وليس في اتزان دوراني ($\\vec{\\tau}_{\\text{net}} \\ne 0$).",
+      "workedMiniExample": {
+        "promptEn": "Two opposite $12\\text{ N}$ tangential forces act at the top (rightward) and bottom (leftward) of a disk of diameter $0.50\\text{ m}$. Find $F_{\\text{net}}$ and $\\tau_{\\text{net}}$ about the center.",
+        "stepsAr": "1) محصلة القوى الأفقية: $F_{\\text{net}} = +12 - 12 = 0\\text{ N}$ (اتزان انتقالي).\n2) كل قوة تبعد $r = 0.25\\text{ m}$ عن المركز وتدير مع عقارب الساعة (سالب): $$\\tau_{\\text{net}} = -(0.25 \\times 12) - (0.25 \\times 12) = -6.0\\text{ N}\\cdot\\text{m} \\ne 0$$ إذن القرص ليس في اتزان سكوني."
+      },
+      "keywords": ["static equilibrium", "torque", "clockwise"],
+      "relatedBankTags": ["ch9_equilibrium_conditions"]
+    },
+    {
+      "id": "ch9_s2",
+      "titleAr": "اتزان الأرجوحة واللوح المرتكز (Seesaw & Beam Balance)",
+      "titleEn": "Balanced Board & Seesaw Equilibrium",
+      "intuition": "فكّر في أرجوحة الأطفال (seesaw): إذا جلس طفل ثقيل على طرف، كيف يوازنه طفل أخف على الطرف الآخر؟ يجلس الطفل الأخف **أبعد** عن نقطة الارتكاز! لأن التوازن يتحقق عندما يتساوى حاصل ضرب «الوزن × المسافة عن المحور» في الجهتين: $w_1 x_1 = w_2 x_2$، وقوة نقطة الارتكاز للأعلى تحمل مجموع الوزنين معًا.",
+      "imagePath": "./assets/images/ch9/ch9_p02_balanced_board_fbd.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\tau_{\\text{net}} = 0 \\implies w_1 x_1 = w_2 x_2 \\quad (\\text{or } m_1 x_1 = m_2 x_2)$$",
+          "meaning": "عزم اليسار الموجب ($+w_1 x_1$) يساوي عزم اليمين السالب ($-w_2 x_2$) للوح مهمل الكتلة (massless)."
+        },
+        {
+          "formula": "$$F_{\\text{net},y} = 0 \\implies N = w_1 + w_2$$",
+          "meaning": "القوة العمودية التي يؤثر بها المحور (pivot) للأعلى تساوي مجموع الأوزان الكلية."
+        }
+      ],
+      "doctorTrap": "انتبه جدًا للرسم في أسئلة السنوات (مثل صفحة 3 في ملف السنوات: $M, m, a, b$)! اقرأ من أين يبدأ السهم $b$: هل هو المسافة من المحور إلى الكتلة $m$ أم **طول اللوح كاملًا** من $M$ إلى $m$؟ إذا كان $b$ هو الطول الكلي، فذراع الكتلة $m$ عن المحور هو $(b - a)$ وليس $b$!",
+      "workedMiniExample": {
+        "promptEn": "Weights $w_1 = 300\\text{ N}$ (at $x_1 = 1.2\\text{ m}$ left) and $w_2 = 450\\text{ N}$ are balanced on a massless board pivoted at the center. Find $x_2$ and the pivot force $N$.",
+        "stepsAr": "1) من اتزان العزوم: $w_1 x_1 = w_2 x_2 \\implies 300(1.2) = 450 x_2 \\implies x_2 = \\frac{360}{450} = 0.80\\text{ m}$.\n2) من اتزان القوى الرأسية: $$N = w_1 + w_2 = 300 + 450 = 750\\text{ N}$$"
+      },
+      "keywords": ["static equilibrium", "pivot", "massless"],
+      "relatedBankTags": ["ch9_seesaw", "ch9_past_beam"],
+      "checkQuestionId": "lesson_ch9_check_01"
+    },
+    {
+      "id": "ch9_s3",
+      "titleAr": "الإجهاد والانفعال وتحويل وحدات المساحة (Stress & Strain)",
+      "titleEn": "Stress, Strain & Area Unit Conversions",
+      "intuition": "في الواقع لا يوجد جسم صلب تمامًا؛ أي سلك معدني يتمدد قليلًا عند شده (tension / tensile stress) وينضغط قليلًا عند ضغطه (compression stress). نقيس شدة الحمل بـ **الإجهاد** $\\sigma$ (كم نيوتن يتحمله كل متر مربع من المقطع)، ونقيس مقدار التغير النسبي في الطول بـ **الانفعال** $\\epsilon$.",
+      "imagePath": "./assets/images/ch9/ch9_p05_bar_tension_dimensions.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\sigma = \\frac{F}{A} \\quad [\\text{N/m}^2 = \\text{Pa}]$$",
+          "meaning": "الإجهاد (stress): القوة العمودية $F$ مقسومة على مساحة المقطع العرضي $A$ بوحدة $\\text{m}^2$."
+        },
+        {
+          "formula": "$$\\epsilon = \\frac{\\Delta l}{l_0} \\quad [\\text{dimensionless}]$$",
+          "meaning": "الانفعال (strain): التغير في الطول $\\Delta l$ مقسومًا على الطول الأصلي $l_0$ بنفس الوحدة (لا يحتاج تحويلًا إذا تطابقت وحدتاهما)."
+        }
+      ],
+      "doctorTrap": "سؤال مضمون في السنوات (صفحة 1): «The unit of stress is?» الجواب هو $\\text{N/m}^2$ (أو باسكال). واحذر عند تحويل المساحة: $1\\text{ cm}^2 = (0.01\\text{ m})^2 = 10^{-4}\\text{ m}^2$ وليس $10^{-2}\\text{ m}^2$!",
+      "workedMiniExample": {
+        "promptEn": "A rectangular bar of cross-section $2\\text{ cm} \\times 2\\text{ cm}$ and length $50\\text{ cm}$ stretches by $0.05\\text{ cm}$ under a tension force of $8000\\text{ N}$. Find stress and strain.",
+        "stepsAr": "1) نحول المساحة إلى $\\text{m}^2$: $A = 0.02 \\times 0.02 = 4.0 \\times 10^{-4}\\text{ m}^2$.\n2) الإجهاد: $$\\sigma = \\frac{8000}{4.0 \\times 10^{-4}} = 2.0 \\times 10^7\\text{ N/m}^2$$\n3) الانفعال (بما أن كلاهما بالـ $\\text{cm}$ نقسم مباشرة): $$\\epsilon = \\frac{0.05}{50} = 1.0 \\times 10^{-3}$$"
+      },
+      "keywords": ["stress", "strain"],
+      "relatedBankTags": ["ch9_stress_strain"]
+    },
+    {
+      "id": "ch9_s4",
+      "titleAr": "منحنى الإجهاد والانفعال: النقاط A وB وC وD (الهشّة مقابل المرنة)",
+      "titleEn": "Stress-Strain Curve: Regions A, B, C, D & Brittle vs Ductile",
+      "intuition": "هذا الرسم البياني هو «تاريخ حياة المادة تحت الشد»! من الصفر حتى **A** (الحد الخطي) تتمدد المادة كزنبرك مثالي وتعود لأصلها تمامًا. بين **A وB** (الحد المرن) تنحني العلاقة لكنها ما زالت تعود لأصلها لو أزلنا القوة. بمجرد عبور **B** تدخل المنطقة اللدنة (plastic region) فلا تعود لشكلها الأصلي أبدًا! وتبلغ أقصى إجهاد عند **C** (Ultimate tension strength) ثم تنكسر عند **D** (Fracture point).",
+      "imagePath": "./assets/images/ch9/ch9_p06_stress_strain_curve.png",
+      "formulaBoard": [
+        {
+          "formula": "$$0 \\to A: \\text{Linear Elastic} \\quad | \\quad A \\to B: \\text{Nonlinear Elastic} \\quad | \\quad B \\to D: \\text{Plastic}$$",
+          "meaning": "النقطة $A$: نهاية المنطقة الخطية (قانون هوك)؛ $B$: الحد المرن؛ $C$: أقصى إجهاد قبل الكسر؛ $D$: نقطة الكسر."
+        },
+        {
+          "formula": "$$C \\text{ close to } D \\implies \\text{Brittle} \\qquad | \\qquad C \\text{ far from } D \\implies \\text{Ductile}$$",
+          "meaning": "احفظ المقارنة جيدًا لأسئلة الحفظ: قريبتان = مادة هشّة (brittle)، بعيدتان = مادة قابلة للسحب (ductile)."
+        }
+      ],
+      "doctorTrap": "لا تخلط بين النقطة **C** والنقطة **D**! النقطة $C$ هي أعلى قمة في المنحنى (maximum stress we can apply before it breaks)، وبعدها يمكن زيادة الانفعال حتى مع **تقليل** القوة حتى تنكسر المادة فعليًا عند $D$.",
+      "workedMiniExample": {
+        "promptEn": "Identify the region where Hooke's law applies, and state how to tell if a material is brittle from the graph.",
+        "stepsAr": "1) قانون هوك ومعامل يونغ يُطبّقان فقط في المنطقة الخطية المرنة بين $0$ والنقطة $A$.\n2) نعرف أن المادة هشّة (brittle) إذا كانت نقطتا أقصى إجهاد $C$ والكسر $D$ قريبتين جدًا من بعضهما."
+      },
+      "keywords": ["stress", "strain", "brittle", "ductile", "fracture"],
+      "relatedBankTags": ["ch9_curve_theory"],
+      "checkQuestionId": "lesson_ch9_check_02"
+    },
+    {
+      "id": "ch9_s5",
+      "titleAr": "معامل يونغ وقانون هوك ($Y$ و $k = AY/l_0$)",
+      "titleEn": "Young's Modulus, Homogenous Materials & Hooke's Law",
+      "intuition": "معامل يونغ $Y$ يقيس «صلابة المادة ومقاومتها للتمدد» في المنطقة الخطية (بين $0$ و$A$): كلما كان $Y$ أكبر (مثل الفولاذ) احتجنا قوة هائلة لتمديد السلك مليمترًا واحدًا! ويمكن معاملة أي قضيب في هذه المنطقة كزنبرك يخضع لقانون هوك $F = k\\Delta l$ بثابت زنبرك مكافئ $k = AY/l_0$.",
+      "imagePath": "./assets/images/ch9/ch9_p07_hookes_law_spring.png",
+      "formulaBoard": [
+        {
+          "formula": "$$Y = \\frac{\\sigma}{\\epsilon} = \\frac{F l_0}{A \\Delta l} \\implies F = \\frac{A Y}{l_0}\\Delta l$$",
+          "meaning": "معامل يونغ وحدته $\\text{N/m}^2$، ويعتمد على نوع المادة فقط (وليس على طول السلك أو سمكه)."
+        },
+        {
+          "formula": "$$F = k \\Delta l \\quad \\text{where} \\quad k = \\frac{A Y}{l_0} \\; [\\text{N/m}]$$",
+          "meaning": "قانون هوك (Hooke's law): قوة الزنبرك $F_s$ دائمًا بعكس اتجاه الإزاحة $\\Delta l$."
+        }
+      ],
+      "doctorTrap": "سؤال نظري من سلايد 7: متى تُسمّى المادة متجانسة (**homogenous**)? عندما يتساوى معامل يونغ للشد والضغط ($Y_{\\text{tension}} = Y_{\\text{compression}}$). وإذا اختلفا تُسمّى **inhomogeneous**.",
+      "workedMiniExample": {
+        "promptEn": "A steel rod has cross-sectional area $A = 2.0 \\times 10^{-4}\\text{ m}^2$, length $l_0 = 2.0\\text{ m}$, and $Y = 2.0 \\times 10^{11}\\text{ N/m}^2$. Find its equivalent spring constant $k$.",
+        "stepsAr": "نعوض مباشرة في علاقة ثابت الزنبرك:\n$$k = \\frac{A Y}{l_0} = \\frac{2.0 \\times 10^{-4} \\times 2.0 \\times 10^{11}}{2.0} = 2.0 \\times 10^7\\text{ N/m}$$"
+      },
+      "keywords": ["young's modulus", "homogenous", "stress", "strain"],
+      "relatedBankTags": ["ch9_youngs_modulus", "ch9_hookes_law"]
+    },
+    {
+      "id": "ch9_s6",
+      "titleAr": "تمدد السلك الأسطواني: فخ القطر مقابل نصف القطر ($d \\to r$)",
+      "titleEn": "Cylindrical Wire Problems: Diameter-to-Radius & mm-to-m Traps",
+      "intuition": "معظم مسائل معامل يونغ في امتحان التكنو تتحدث عن سلك أسطواني (wire) مقطعه العرضي **دائرة** مساحتها $A = \\pi r^2$. وتأتي الصعوبة فقط من التحويلات السريعة: القطر إلى نصف قطر، والمليمتر إلى متر، والنسبة المئوية للاستطالة إلى كسر عشري.",
+      "imagePath": "./assets/images/ch9/ch9_p08_wire_diameter_length.png",
+      "formulaBoard": [
+        {
+          "formula": "$$A = \\pi r^2 = \\pi\\left(\\frac{d}{2}\\right)^2 \\implies F = \\frac{\\pi r^2 Y \\Delta l}{l_0}$$",
+          "meaning": "تذكّر دائمًا: $1\\text{ mm} = 10^{-3}\\text{ m}$، $1\\text{ cm} = 10^{-2}\\text{ m}$، وإذا أُعطي التمدد بنسبة مئوية مثل $3\\%$ فإن $\\frac{\\Delta l}{l_0} = 0.03$."
+        }
+      ],
+      "doctorTrap": "أخطر فخين في أسئلة السلك: (1) يعطيك القطر (`diameter`) فتنسى قسمته على $2$ قبل التربيع (وهذا يضرب المساحة في $4$ بالخطأ!)؛ (2) يعطيك التمدد بالمليمتر (`1 mm = 0.001 m`) فتنسى تحويله إلى متر!",
+      "workedMiniExample": {
+        "promptEn": "A $2.0\\text{ m}$ wire of diameter $d = 4.0\\text{ mm}$ ($Y = 2.0 \\times 10^{11}\\text{ N/m}^2$) stretches by $\\Delta l = 1.0\\text{ mm}$. Find the tension force $F$.",
+        "stepsAr": "1) نقسم القطر على 2 ونحول للمتر: $r = 2.0\\text{ mm} = 2.0 \\times 10^{-3}\\text{ m}$.\n2) المساحة: $A = \\pi r^2 = \\pi (2.0 \\times 10^{-3})^2 \\approx 1.257 \\times 10^{-5}\\text{ m}^2$.\n3) القوة مع $\\Delta l = 1.0 \\times 10^{-3}\\text{ m}$: $$F = \\frac{A Y \\Delta l}{l_0} = \\frac{1.257 \\times 10^{-5} \\times 2.0 \\times 10^{11} \\times 10^{-3}}{2.0} \\approx 1257\\text{ N}$$"
+      },
+      "keywords": ["young's modulus", "tension"],
+      "relatedBankTags": ["ch9_wire_youngs", "ch9_past_wire"],
+      "checkQuestionId": "lesson_ch9_check_03"
+    },
+    {
+      "id": "ch9_s7",
+      "titleAr": "الكسر وإجهاد الكسر (مثال عظمة الفخذ الطبية)",
+      "titleEn": "Fracture Stress & Human Femur Example",
+      "intuition": "لماذا يركز الأطباء والمهندسون على أضيق مقطع في العظمة ($A_{\\min}$)? لأن نفس القوة $F$ عندما تتركز على أصغر مساحة تصنع **أكبر إجهاد** ($\\sigma = F/A_{\\min}$)، فيحدث الكسر (fracture) أولًا عند أضيق منطقة في العظمة.",
+      "imagePath": "./assets/images/ch9/ch9_p09_femur_bone_area.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\sigma_{\\text{fracture}} = \\frac{F_{\\text{fracture}}}{A_{\\min}} \\implies F_{\\text{fracture}} = \\sigma_{\\text{fracture}} A_{\\min}$$",
+          "meaning": "قوة الكسر (بوحدة $\\text{N}$) هي إجهاد الكسر مضروبًا في أصغر مساحة مقطع عرضي بوحدة $\\text{m}^2$."
+        }
+      ],
+      "doctorTrap": "لا تحاول استخدام معامل يونغ $Y$ أو الانفعال في أسئلة قوة الكسر! مسألة الكسر مباشرة جدًا من قانون الإجهاد $\\sigma = F/A$ فقط.",
+      "workedMiniExample": {
+        "promptEn": "A bone has minimum cross-sectional area $A_{\\min} = 5.0 \\times 10^{-4}\\text{ m}^2$ and fracture stress $1.6 \\times 10^8\\text{ N/m}^2$. Find the fracture force.",
+        "stepsAr": "نعوض مباشرة في قانون الكسر:\n$$F_{\\text{fracture}} = \\sigma_{\\text{fracture}} A_{\\min} = (1.6 \\times 10^8)(5.0 \\times 10^{-4}) = 8.0 \\times 10^4\\text{ N}$$"
+      },
+      "keywords": ["fracture", "stress"],
+      "relatedBankTags": ["ch9_fracture"]
+    }
+  ],
+  "checkQuestions": [
+    {
+      "id": "lesson_ch9_check_01",
+      "chapter": "ch9",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "gValue": 10,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch9",
+      "stem": "As shown in the diagram below, two masses $m_1 = 30\\text{ kg}$ and $m_2 = 40\\text{ kg}$ are balanced in static equilibrium on a massless seesaw pivoted at its center. If $m_1$ sits at $x_1 = 2.0\\text{ m}$ to the left of the pivot, how far $x_2$ to the right of the pivot must $m_2$ sit? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$1.20\\text{ m}$",
+        "$1.50\\text{ m}$",
+        "$2.00\\text{ m}$",
+        "$2.67\\text{ m}$"
+      ],
+      "correctIndex": 1,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><polygon points=\"190,94 170,132 210,132\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"40\" y=\"84\" width=\"300\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"62\" y=\"52\" width=\"42\" height=\"32\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"83\" y=\"72\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30 kg</text><rect x=\"258\" y=\"46\" width=\"48\" height=\"38\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"282\" y=\"69\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">40 kg</text><line x1=\"83\" y1=\"112\" x2=\"186\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"134\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">x1 = 2.0 m</text><line x1=\"194\" y1=\"112\" x2=\"282\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"2\"/><text x=\"238\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">x2 = ?</text></svg>",
+      "explanationAr": "مفتاح الحل هو الاتزان السكوني (static equilibrium) الذي يعني $\\tau_{\\text{net}} = 0$ حول المحور. الكتلة اليسرى $m_1$ تُدير الأرجوحة عكس عقارب الساعة (موجب $+$) واليمنى $m_2$ تُديرها مع عقارب الساعة (سالب $-$). نساوي العزمين ونختصر $g$: $$m_1 g x_1 = m_2 g x_2 \\implies 30 \\times 2.0 = 40 \\times x_2 \\implies x_2 = \\frac{60}{40} = 1.50\\text{ m}$$ ومنطقيًا لأن الكتلة الثانية أثقل، لا بد أن تجلس أقرب إلى المحور.",
+      "whyWrong": {
+        "0": "قيمة أصغر من اللازم تنتج عن خطأ في القسمة أو افتراض كتلة مختلفة.",
+        "2": "لو جلست الكتلة الأثقل ($40\\text{ kg}$) على نفس المسافة $2.0\\text{ m}$ لرجحت الكفة اليمنى نحو الأسفل.",
+        "3": "هذا ناتج قلب النسبة ($40 \\times 2.0 / 30 = 2.67\\text{ m}$) مما يضع الكتلة الأثقل أبعد، وهذا مستحيل فيزيائيًا."
+      }
+    },
+    {
+      "id": "lesson_ch9_check_02",
+      "chapter": "ch9",
+      "source": "lesson_check",
+      "isNumerical": false,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch9",
+      "stem": "In the stress-strain graph shown, in which region does the material undergo plastic (permanent) deformation and fail to return to its original dimensions when the applied force is removed?",
+      "options": [
+        "Between the origin and point A",
+        "Between point A and point B",
+        "Between point B and point D",
+        "Only at point A"
+      ],
+      "correctIndex": 2,
+      "imagePath": "./assets/images/ch9/ch9_p06_stress_strain_curve.png",
+      "explanationAr": "منحنى الإجهاد والانفعال ينقسم إلى منطقتين رئيسيتين: من الصفر حتى النقطة $B$ (الحد المرن — elastic limit) تعود المادة إلى أبعادها الأصلية بالكامل عند إزالة القوة (تشمل الخطية $0 \\to A$ وغير الخطية المرنة $A \\to B$). أما بعد تجاوز النقطة $B$ وحتى نقطة الكسر $D$ (المنطقة بين $B$ و$D$) فهي **المنطقة اللدنة (plastic region)** حيث يتغير شكل المادة بشكل دائم ولا تعود لأبعادها الأصلية.",
+      "whyWrong": {
+        "0": "المنطقة من الصفر إلى $A$ هي المنطقة الخطية المرنة (linear elastic) وتعود فيها المادة لأصلها تمامًا.",
+        "1": "المنطقة بين $A$ و$B$ غير خطية لكنها ما زالت مرنة (nonlinear elastic) وتعود المادة لأصلها.",
+        "3": "النقطة $A$ هي الحد الخطي (linear limit) فقط، وليس فيها تشوّه دائم."
+      }
+    },
+    {
+      "id": "lesson_ch9_check_03",
+      "chapter": "ch9",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "gValue": 10,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch9",
+      "stem": "When a $100\\text{ kg}$ mass is suspended from a wire of length $2.0\\text{ m}$ and diameter $0.20\\text{ m}$, its length increases by $2.0\\text{ mm}$. What is Young's modulus of the wire? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$7.96 \\times 10^6\\text{ N/m}^2$",
+        "$3.18 \\times 10^7\\text{ N/m}^2$",
+        "$6.37 \\times 10^7\\text{ N/m}^2$",
+        "$3.18 \\times 10^4\\text{ N/m}^2$"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ننتبه للتحويلين الأساسيين قبل التعويض:\n1) القوة هي الوزن: $F = mg = 100 \\times 10 = 1000\\text{ N}$.\n2) أُعطي القطر (`diameter = 0.20 m`) فنقسمه على 2 لإيجاد نصف القطر: $r = 0.10\\text{ m}$، إذن المساحة $A = \\pi r^2 = \\pi (0.10)^2 \\approx 0.031416\\text{ m}^2$.\n3) نحول التمدد من مليمتر إلى متر: $\\Delta l = 2.0\\text{ mm} = 2.0 \\times 10^{-3}\\text{ m}$.\n4) معامل يونغ: $$Y = \\frac{F l_0}{A \\Delta l} = \\frac{1000 \\times 2.0}{0.031416 \\times 0.002} \\approx 3.18 \\times 10^7\\text{ N/m}^2$$",
+      "whyWrong": {
+        "0": "هذا ناتج تعويض القطر $0.20\\text{ m}$ مكان نصف القطر $r$ (مما يكبّر المساحة 4 مرات ويصغّر $Y$ إلى الربع)!",
+        "2": "هذا ناتج خطأ مضاعفة الناتج بمقدار $2$ في البسط أو نصف التمدد.",
+        "3": "هذا ناتج تعويض $\\Delta l = 2.0$ دون تحويل المليمتر إلى متر ($\\times 10^{-3}$)!"
+      }
+    }
+  ]
+}

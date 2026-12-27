@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "bank_ch8_01",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the figure shown, a $70\\text{ N}$ force pulls horizontally right along the axis of a $2.0\\text{ m}$ pivoted rod ($\\theta = 0^\\circ$ from the rod). What is the torque produced about the pivot?",
+    "options": [
+      "$0.0\\text{ N}\\cdot\\text{m}$",
+      "$140.0\\text{ N}\\cdot\\text{m}$",
+      "$35.0\\text{ N}\\cdot\\text{m}$",
+      "$-140.0\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 2.0 m</text><line x1=\"255\" y1=\"115\" x2=\"317\" y2=\"115\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"327,115 315,109 315,121\" fill=\"#0284C7\"/><text x=\"307\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 70 N</text></svg>",
+    "keywords": [
+      "torque",
+      "pivot",
+      "parallel"
+    ],
+    "explanation": "بما أن القوة تسحب بمحاذاة القضيب تماماً، فإن الزاوية مع متجه الموقع $\\theta = 0^\\circ$، وخط عملها يمر بمحور الدوران:\n$$\\tau = r F \\sin 0^\\circ = (2.0)(70)(0) = 0.0\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ! القوة موازية للقضيب (خط عملها يمر بمحور الدوران) فتُنتج عزماً صفرياً لا $r F$.",
+      "نتيجة خاطئة لا علاقة لها بزاوية تطبيق القوة.",
+      "القوة لا تدير القضيب أصلاً لأن $\\sin 180^\\circ = 0$."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_02",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "As shown, a $50\\text{ N}$ upward force is applied directly at the pivot hinge of a $3.0\\text{ m}$ uniform bar. What is the magnitude of the torque about the pivot?",
+    "options": [
+      "$150.0\\text{ N}\\cdot\\text{m}$",
+      "$0.0\\text{ N}\\cdot\\text{m}$",
+      "$75.0\\text{ N}\\cdot\\text{m}$",
+      "$-150.0\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"115\" x2=\"65.0\" y2=\"57.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"65.0,49.0 71.0,61.0 59.0,61.0\" fill=\"#0284C7\"/><rect x=\"65\" y=\"105\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><text x=\"71.0\" y=\"41.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 50 N</text></svg>",
+    "keywords": [
+      "torque",
+      "pivot",
+      "lever arm"
+    ],
+    "explanation": "عندما تؤثر القوة مباشرة عند نقطة الارتكاز (pivot)، فإن بُعدها عن المحور $r = 0$:\n$$\\tau = r F \\sin\\theta = 0 \\times 50 \\times 1 = 0.0\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ! القوة مؤثرة عند نقطة الارتكاز مباشرة أي $r = 0$، فلا نضربها بطول القضيب.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "قيمة خاطئة؛ ذراع القوة عن محور الدوران يساوي صفراً.",
+      "لا يوجد دوران أصلاً عندما تمر القوة بمحور الدوران."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_03",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram shown, a force $F = 80\\text{ N}$ acts at a distance $r = 50\\text{ cm}$ from the pivot at an angle $\\theta = 30^\\circ$ to the rod. Find the magnitude of the torque produced about the pivot.",
+    "options": [
+      "$34.64\\text{ N}\\cdot\\text{m}$",
+      "$2000.0\\text{ N}\\cdot\\text{m}$",
+      "$20.00\\text{ N}\\cdot\\text{m}$",
+      "$40.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 50 cm</text><line x1=\"255\" y1=\"115\" x2=\"305.2\" y2=\"86.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"312.2,82.0 304.8,93.2 298.8,82.8\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30.0°</text><text x=\"318.2\" y=\"74.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 80 N</text></svg>",
+    "keywords": [
+      "torque",
+      "magnitude",
+      "lever arm"
+    ],
+    "explanation": "نحوّل $r = 50\\text{ cm} = 0.50\\text{ m}$ ثم نطبّق:\n$$\\tau = r F \\sin\\theta = (0.50)(80)\\sin 30^\\circ = 20.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الدالة المثلثية! استخدمت $\\cos$ بدلاً من $\\sin$ للزاوية الصحيحة مع القضيب.",
+      "فخ الوحدات! نسيت تحويل المسافة من $\\text{cm}$ إلى $\\text{m}$ بالقسمة على $100$.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "نسيت ضرب المقدار في $\\sin\\theta$."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_04",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram shown, a force $F = 120\\text{ N}$ acts at a distance $r = 60\\text{ cm}$ from the pivot at an angle $\\theta = 53^\\circ$ to the rod. Find the magnitude of the torque produced about the pivot.",
+    "options": [
+      "$43.33\\text{ N}\\cdot\\text{m}$",
+      "$5750.2\\text{ N}\\cdot\\text{m}$",
+      "$72.00\\text{ N}\\cdot\\text{m}$",
+      "$57.50\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 60 cm</text><line x1=\"255\" y1=\"115\" x2=\"289.9\" y2=\"68.7\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"294.7,62.3 292.3,75.5 282.7,68.3\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">53.0°</text><text x=\"300.7\" y=\"54.3\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 120 N</text></svg>",
+    "keywords": [
+      "torque",
+      "magnitude",
+      "lever arm"
+    ],
+    "explanation": "نحوّل $r = 60\\text{ cm} = 0.60\\text{ m}$ ثم نطبّق:\n$$\\tau = r F \\sin\\theta = (0.60)(120)\\sin 53^\\circ = 57.50\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الدالة المثلثية! استخدمت $\\cos$ بدلاً من $\\sin$ للزاوية الصحيحة مع القضيب.",
+      "فخ الوحدات! نسيت تحويل المسافة من $\\text{cm}$ إلى $\\text{m}$ بالقسمة على $100$.",
+      "نسيت ضرب المقدار في $\\sin\\theta$.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_05",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram shown, a force $F = 45\\text{ N}$ acts at a distance $r = 1.8\\text{ m}$ from the pivot at an angle $\\theta = 37^\\circ$ to the rod. Find the magnitude of the torque produced about the pivot.",
+    "options": [
+      "$48.75\\text{ N}\\cdot\\text{m}$",
+      "$64.69\\text{ N}\\cdot\\text{m}$",
+      "$81.00\\text{ N}\\cdot\\text{m}$",
+      "$24.37\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 1.8 m</text><line x1=\"255\" y1=\"115\" x2=\"301.3\" y2=\"149.9\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"307.7,154.7 294.5,152.3 301.7,142.7\" fill=\"#0284C7\"/><text x=\"277\" y=\"135\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">37.0°</text><text x=\"319.7\" y=\"170.7\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 45 N</text></svg>",
+    "keywords": [
+      "torque",
+      "magnitude",
+      "lever arm"
+    ],
+    "explanation": "نطبّق قانون مقدار العزم مباشرة:\n$$\\tau = r F \\sin\\theta = (1.80)(45)\\sin 37^\\circ = 48.75\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ! استخدمت $\\cos\\theta$ بدلاً من $\\sin\\theta$، المركبة العمودية هي $F\\sin\\theta$.",
+      "أهملت الزاوية وحسبت $r F$ وكأن القوة عمودية تماماً.",
+      "قيمة منقوصة لا تطابق $r F \\sin\\theta$."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_06",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A force $F = 100\\text{ N}$ acts on a horizontal rod at a distance $r = 80\\text{ cm}$ from the pivot, making an angle of $30^\\circ$ with the vertical (i.e., $60^\\circ$ with the rod) as shown. What is the magnitude of the torque about the pivot?",
+    "options": [
+      "$40.00\\text{ N}\\cdot\\text{m}$",
+      "$69.28\\text{ N}\\cdot\\text{m}$",
+      "$6928.2\\text{ N}\\cdot\\text{m}$",
+      "$80.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 80 cm</text><line x1=\"255\" y1=\"115\" x2=\"284.0\" y2=\"64.8\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"288.0,57.8 287.2,71.2 276.8,65.2\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">60°</text><text x=\"294.0\" y=\"49.8\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 100 N</text></svg>",
+    "keywords": [
+      "torque",
+      "magnitude",
+      "lever arm"
+    ],
+    "explanation": "1) نحوّل البُعد إلى المتر: $r = 80\\text{ cm} = 0.80\\text{ m}$.\n2) الزاوية مع العمودي $30^\\circ$ تعني أن الزاوية مع القضيب هي $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$.\n3) $$\\tau = r F \\sin 60^\\circ = (0.80)(100)\\sin 60^\\circ = 69.28\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الدالة المثلثية! استخدمت $\\cos$ بدلاً من $\\sin$ للزاوية الصحيحة مع القضيب.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الوحدات! نسيت تحويل المسافة من $\\text{cm}$ إلى $\\text{m}$ بالقسمة على $100$.",
+      "نسيت ضرب المقدار في $\\sin\\theta$."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_07",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Using the standard sign convention (+ counterclockwise, - clockwise), what is the torque about the left pivot produced by the $F = 40\\text{ N}$ force applied at $r = 1.5\\text{ m}$ and $\\theta = 90^\\circ$ as shown?",
+    "options": [
+      "$+60.00\\text{ N}\\cdot\\text{m}$",
+      "$0.00\\text{ N}\\cdot\\text{m}$",
+      "$-60.00\\text{ N}\\cdot\\text{m}$",
+      "$-120.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 1.5 m</text><line x1=\"255\" y1=\"115\" x2=\"255.0\" y2=\"173.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255.0,181.0 249.0,169.0 261.0,169.0\" fill=\"#0284C7\"/><rect x=\"255\" y=\"115\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><text x=\"267.0\" y=\"176.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 40 N</text></svg>",
+    "keywords": [
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) هذه القوة تُدير القضيب حول نقطة الارتكاز اليسرى مع عقارب الساعة (CW) لذا إشارته سالبة ($-$).\n2) المسافة بالمتر $r = 1.50\\text{ m}$:\n$$\\tau = - r F \\sin 90^\\circ = -60.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! الدوران مع عقارب الساعة يعطي عزماً سالباً وليس موجباً.",
+      "القوة عمودية وعند مسافة $r > 0$ لذا العزم لا يساوي صفراً.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "تمت مضاعفة المسافة أو القوة خطأً."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_08",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Using the standard sign convention (+ counterclockwise, - clockwise), what is the torque about the left pivot produced by the $F = 60\\text{ N}$ force applied at $r = 50\\text{ cm}$ and $\\theta = 30^\\circ$ as shown?",
+    "options": [
+      "$+15.00\\text{ N}\\cdot\\text{m}$",
+      "$-25.98\\text{ N}\\cdot\\text{m}$",
+      "$+25.98\\text{ N}\\cdot\\text{m}$",
+      "$-15.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 50 cm</text><line x1=\"255\" y1=\"115\" x2=\"305.2\" y2=\"144.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"312.2,148.0 298.8,147.2 304.8,136.8\" fill=\"#0284C7\"/><text x=\"277\" y=\"135\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30.0°</text><text x=\"324.2\" y=\"164.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 60 N</text></svg>",
+    "keywords": [
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) هذه القوة تُدير القضيب حول نقطة الارتكاز اليسرى مع عقارب الساعة (CW) لذا إشارته سالبة ($-$).\n2) المسافة بالمتر $r = 0.50\\text{ m}$:\n$$\\tau = - r F \\sin 30^\\circ = -15.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! الدوران مع عقارب الساعة يعطي عزماً سالباً وليس موجباً.",
+      "فخ! استخدمت $\\cos\\theta$ بدلاً من $\\sin\\theta$.",
+      "خطأ مزدوج في الدالة المثلثية والإشارة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_09",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Using the standard sign convention (+ counterclockwise, - clockwise), what is the torque about the left pivot produced by the $F = 50\\text{ N}$ force applied at $r = 80\\text{ cm}$ and $\\theta = 53^\\circ$ as shown?",
+    "options": [
+      "$-31.95\\text{ N}\\cdot\\text{m}$",
+      "$+31.95\\text{ N}\\cdot\\text{m}$",
+      "$-24.07\\text{ N}\\cdot\\text{m}$",
+      "$+24.07\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 80 cm</text><line x1=\"255\" y1=\"115\" x2=\"289.9\" y2=\"161.3\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"294.7,167.7 282.7,161.7 292.3,154.5\" fill=\"#0284C7\"/><text x=\"277\" y=\"135\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">53.0°</text><text x=\"306.7\" y=\"176.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 50 N</text></svg>",
+    "keywords": [
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) هذه القوة تُدير القضيب حول نقطة الارتكاز اليسرى مع عقارب الساعة (CW) لذا إشارته سالبة ($-$).\n2) المسافة بالمتر $r = 0.80\\text{ m}$:\n$$\\tau = - r F \\sin 53^\\circ = -31.95\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الإشارة! الدوران مع عقارب الساعة يعطي عزماً سالباً وليس موجباً.",
+      "فخ! استخدمت $\\cos\\theta$ بدلاً من $\\sin\\theta$.",
+      "خطأ مزدوج في الدالة المثلثية والإشارة."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_10",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Using the standard sign convention (+ counterclockwise, - clockwise), what is the torque about the left pivot produced by the $F = 35\\text{ N}$ force applied at $r = 2.0\\text{ m}$ and $\\theta = 90^\\circ$ as shown?",
+    "options": [
+      "$-70.00\\text{ N}\\cdot\\text{m}$",
+      "$+70.00\\text{ N}\\cdot\\text{m}$",
+      "$0.00\\text{ N}\\cdot\\text{m}$",
+      "$+140.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 2.0 m</text><line x1=\"255\" y1=\"115\" x2=\"255.0\" y2=\"57.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255.0,49.0 261.0,61.0 249.0,61.0\" fill=\"#0284C7\"/><rect x=\"255\" y=\"105\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3\"/><text x=\"261.0\" y=\"41.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 35 N</text></svg>",
+    "keywords": [
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) هذه القوة تُدير القضيب حول نقطة الارتكاز اليسرى عكس عقارب الساعة (CCW) لذا إشارته موجبة ($+$).\n2) المسافة بالمتر $r = 2.00\\text{ m}$:\n$$\\tau = + r F \\sin 90^\\circ = +70.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! الدوران عكس عقارب الساعة يعطي عزماً موجباً وليس سالباً.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "القوة عمودية وعند مسافة $r > 0$ لذا العزم لا يساوي صفراً.",
+      "تمت مضاعفة المسافة أو القوة خطأً."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_11",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Using the standard sign convention (+ counterclockwise, - clockwise), what is the torque about the left pivot produced by the $F = 90\\text{ N}$ force applied at $r = 40\\text{ cm}$ and $\\theta = 30^\\circ$ as shown?",
+    "options": [
+      "$-18.00\\text{ N}\\cdot\\text{m}$",
+      "$+31.18\\text{ N}\\cdot\\text{m}$",
+      "$+18.00\\text{ N}\\cdot\\text{m}$",
+      "$-31.18\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 40 cm</text><line x1=\"255\" y1=\"115\" x2=\"305.2\" y2=\"86.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"312.2,82.0 304.8,93.2 298.8,82.8\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30.0°</text><text x=\"318.2\" y=\"74.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 90 N</text></svg>",
+    "keywords": [
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) هذه القوة تُدير القضيب حول نقطة الارتكاز اليسرى عكس عقارب الساعة (CCW) لذا إشارته موجبة ($+$).\n2) المسافة بالمتر $r = 0.40\\text{ m}$:\n$$\\tau = + r F \\sin 30^\\circ = +18.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! الدوران عكس عقارب الساعة يعطي عزماً موجباً وليس سالباً.",
+      "فخ! استخدمت $\\cos\\theta$ بدلاً من $\\sin\\theta$.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ مزدوج في الدالة المثلثية والإشارة."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_12",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Using the standard sign convention (+ counterclockwise, - clockwise), what is the torque about the left pivot produced by the $F = 75\\text{ N}$ force applied at $r = 60\\text{ cm}$ and $\\theta = 37^\\circ$ as shown?",
+    "options": [
+      "$-27.08\\text{ N}\\cdot\\text{m}$",
+      "$+35.94\\text{ N}\\cdot\\text{m}$",
+      "$-35.94\\text{ N}\\cdot\\text{m}$",
+      "$+27.08\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 60 cm</text><line x1=\"255\" y1=\"115\" x2=\"301.3\" y2=\"80.1\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"307.7,75.3 301.7,87.3 294.5,77.7\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">37.0°</text><text x=\"313.7\" y=\"67.3\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 75 N</text></svg>",
+    "keywords": [
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) هذه القوة تُدير القضيب حول نقطة الارتكاز اليسرى عكس عقارب الساعة (CCW) لذا إشارته موجبة ($+$).\n2) المسافة بالمتر $r = 0.60\\text{ m}$:\n$$\\tau = + r F \\sin 37^\\circ = +27.08\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! الدوران عكس عقارب الساعة يعطي عزماً موجباً وليس سالباً.",
+      "فخ! استخدمت $\\cos\\theta$ بدلاً من $\\sin\\theta$.",
+      "خطأ مزدوج في الدالة المثلثية والإشارة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_13",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is pivoted at the $0\\text{ cm}$ mark as shown. Perpendicular forces act on it: $F_1 = 40\\text{ N}$ (up) at $30\\text{ cm}$, $F_2 = 25\\text{ N}$ (down) at $80\\text{ cm}$. Taking counterclockwise as positive, find the net torque about the pivot.",
+    "options": [
+      "$-8.00\\text{ N}\\cdot\\text{m}$",
+      "$+8.00\\text{ N}\\cdot\\text{m}$",
+      "$+32.00\\text{ N}\\cdot\\text{m}$",
+      "$-14.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"42.0,114 32.0,130 52.0,130\" fill=\"#111827\"/><text x=\"42.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0 cm)</text><circle cx=\"142.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"142.8\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">30cm</text><line x1=\"142.8\" y1=\"102\" x2=\"142.8\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"142.8,46 137.3,58 148.3,58\" fill=\"#0284C7\"/><text x=\"142.8\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=40N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">80cm</text><line x1=\"310.8\" y1=\"114\" x2=\"310.8\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,170 305.3,158 316.3,158\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=25N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "counterclockwise",
+      "clockwise"
+    ],
+    "explanation": "نحسب بُعد كل قوة عن محور الارتكاز عند $0\\text{ cm}$ ونحدد إشارتها:\n$\\tau_1$ (عند $30\\text{ cm}$، $r_1 = 0.30\\text{ m}$) $= +12.00\\text{ N}\\cdot\\text{m}$، $\\tau_2$ (عند $80\\text{ cm}$، $r_2 = 0.80\\text{ m}$) $= -20.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -8.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الإشارة! عكست قاعدة (+ عكس العقارب / - مع العقارب).",
+      "جمعت مقادير العزوم دون مراعاة اتجاه الدوران لكل قوة.",
+      "خطأ شائع: تم قياس المسافات من الصفر أو نسيان إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_14",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is pivoted at the $20\\text{ cm}$ mark as shown. Perpendicular forces act on it: $F_1 = 30\\text{ N}$ (down) at $0\\text{ cm}$, $F_2 = 20\\text{ N}$ (down) at $70\\text{ cm}$. Taking counterclockwise as positive, find the net torque about the pivot.",
+    "options": [
+      "$+4.00\\text{ N}\\cdot\\text{m}$",
+      "$-4.00\\text{ N}\\cdot\\text{m}$",
+      "$+16.00\\text{ N}\\cdot\\text{m}$",
+      "$-14.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"109.2,114 99.2,130 119.2,130\" fill=\"#111827\"/><text x=\"109.2\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (20 cm)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0cm</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><circle cx=\"277.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"277.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">70cm</text><line x1=\"277.2\" y1=\"114\" x2=\"277.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"277.2,170 271.7,158 282.7,158\" fill=\"#0284C7\"/><text x=\"277.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=20N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "counterclockwise",
+      "clockwise"
+    ],
+    "explanation": "نحسب بُعد كل قوة عن محور الارتكاز عند $20\\text{ cm}$ ونحدد إشارتها:\n$\\tau_1$ (عند $0\\text{ cm}$، $r_1 = 0.20\\text{ m}$) $= +6.00\\text{ N}\\cdot\\text{m}$، $\\tau_2$ (عند $70\\text{ cm}$، $r_2 = 0.50\\text{ m}$) $= -10.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -4.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! عكست قاعدة (+ عكس العقارب / - مع العقارب).",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "جمعت مقادير العزوم دون مراعاة اتجاه الدوران لكل قوة.",
+      "خطأ شائع: تم قياس المسافات من الصفر أو نسيان إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_15",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is pivoted at the $50\\text{ cm}$ mark as shown. Perpendicular forces act on it: $F_1 = 25\\text{ N}$ (down) at $10\\text{ cm}$, $F_2 = 90\\text{ N}$ (down) at $50\\text{ cm}$, $F_3 = 40\\text{ N}$ (down) at $90\\text{ cm}$. Taking counterclockwise as positive, find the net torque about the pivot.",
+    "options": [
+      "$+6.00\\text{ N}\\cdot\\text{m}$",
+      "$+26.00\\text{ N}\\cdot\\text{m}$",
+      "$-6.00\\text{ N}\\cdot\\text{m}$",
+      "$-78.50\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (50 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=25N</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">50cm</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=90N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=40N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "counterclockwise",
+      "clockwise"
+    ],
+    "explanation": "نحسب بُعد كل قوة عن محور الارتكاز عند $50\\text{ cm}$ ونحدد إشارتها:\n$\\tau_1$ (عند $10\\text{ cm}$، $r_1 = 0.40\\text{ m}$) $= +10.00\\text{ N}\\cdot\\text{m}$، $\\tau_2$ (عند $50\\text{ cm}$، $r_2 = 0.00\\text{ m}$) $= +0.00\\text{ N}\\cdot\\text{m}$، $\\tau_3$ (عند $90\\text{ cm}$، $r_3 = 0.40\\text{ m}$) $= -16.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -6.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! عكست قاعدة (+ عكس العقارب / - مع العقارب).",
+      "جمعت مقادير العزوم دون مراعاة اتجاه الدوران لكل قوة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ شائع: تم قياس المسافات من الصفر أو نسيان إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_16",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is pivoted at the $40\\text{ cm}$ mark as shown. Perpendicular forces act on it: $F_1 = 30\\text{ N}$ (up) at $0\\text{ cm}$, $F_2 = 50\\text{ N}$ (up) at $40\\text{ cm}$, $F_3 = 45\\text{ N}$ (up) at $100\\text{ cm}$. Taking counterclockwise as positive, find the net torque about the pivot.",
+    "options": [
+      "$-15.00\\text{ N}\\cdot\\text{m}$",
+      "$+39.00\\text{ N}\\cdot\\text{m}$",
+      "$+25.00\\text{ N}\\cdot\\text{m}$",
+      "$+15.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"176.4,114 166.4,130 186.4,130\" fill=\"#111827\"/><text x=\"176.4\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (40 cm)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0cm</text><line x1=\"42.0\" y1=\"102\" x2=\"42.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,46 36.5,58 47.5,58\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><circle cx=\"176.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"176.4\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">40cm</text><line x1=\"176.4\" y1=\"102\" x2=\"176.4\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"176.4,46 170.9,58 181.9,58\" fill=\"#0284C7\"/><text x=\"176.4\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=50N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">100cm</text><line x1=\"378.0\" y1=\"102\" x2=\"378.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,46 372.5,58 383.5,58\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=45N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "counterclockwise",
+      "clockwise"
+    ],
+    "explanation": "نحسب بُعد كل قوة عن محور الارتكاز عند $40\\text{ cm}$ ونحدد إشارتها:\n$\\tau_1$ (عند $0\\text{ cm}$، $r_1 = 0.40\\text{ m}$) $= -12.00\\text{ N}\\cdot\\text{m}$، $\\tau_2$ (عند $40\\text{ cm}$، $r_2 = 0.00\\text{ m}$) $= +0.00\\text{ N}\\cdot\\text{m}$، $\\tau_3$ (عند $100\\text{ cm}$، $r_3 = 0.60\\text{ m}$) $= +27.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = +15.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! عكست قاعدة (+ عكس العقارب / - مع العقارب).",
+      "جمعت مقادير العزوم دون مراعاة اتجاه الدوران لكل قوة.",
+      "خطأ شائع: تم قياس المسافات من الصفر أو نسيان إحدى القوى عن نقطة الارتكاز.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_17",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is pivoted at the $30\\text{ cm}$ mark as shown. Perpendicular forces act on it: $F_1 = 50\\text{ N}$ (down) at $10\\text{ cm}$, $F_2 = 30\\text{ N}$ (up) at $60\\text{ cm}$, $F_3 = 40\\text{ N}$ (down) at $90\\text{ cm}$. Taking counterclockwise as positive, find the net torque about the pivot.",
+    "options": [
+      "$-5.00\\text{ N}\\cdot\\text{m}$",
+      "$+5.00\\text{ N}\\cdot\\text{m}$",
+      "$+43.00\\text{ N}\\cdot\\text{m}$",
+      "$-13.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"142.8,114 132.8,130 152.8,130\" fill=\"#111827\"/><text x=\"142.8\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (30 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=50N</text><circle cx=\"243.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"243.6\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">60cm</text><line x1=\"243.6\" y1=\"102\" x2=\"243.6\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"243.6,46 238.1,58 249.1,58\" fill=\"#0284C7\"/><text x=\"243.6\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=30N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=40N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "counterclockwise",
+      "clockwise"
+    ],
+    "explanation": "نحسب بُعد كل قوة عن محور الارتكاز عند $30\\text{ cm}$ ونحدد إشارتها:\n$\\tau_1$ (عند $10\\text{ cm}$، $r_1 = 0.20\\text{ m}$) $= +10.00\\text{ N}\\cdot\\text{m}$، $\\tau_2$ (عند $60\\text{ cm}$، $r_2 = 0.30\\text{ m}$) $= +9.00\\text{ N}\\cdot\\text{m}$، $\\tau_3$ (عند $90\\text{ cm}$، $r_3 = 0.60\\text{ m}$) $= -24.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -5.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الإشارة! عكست قاعدة (+ عكس العقارب / - مع العقارب).",
+      "جمعت مقادير العزوم دون مراعاة اتجاه الدوران لكل قوة.",
+      "خطأ شائع: تم قياس المسافات من الصفر أو نسيان إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_18",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is pivoted at the $60\\text{ cm}$ mark as shown. Perpendicular forces act on it: $F_1 = 25\\text{ N}$ (up) at $20\\text{ cm}$, $F_2 = 80\\text{ N}$ (down) at $60\\text{ cm}$, $F_3 = 35\\text{ N}$ (down) at $100\\text{ cm}$. Taking counterclockwise as positive, find the net torque about the pivot.",
+    "options": [
+      "$+24.00\\text{ N}\\cdot\\text{m}$",
+      "$-24.00\\text{ N}\\cdot\\text{m}$",
+      "$-34.00\\text{ N}\\cdot\\text{m}$",
+      "$-88.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"243.6,114 233.6,130 253.6,130\" fill=\"#111827\"/><text x=\"243.6\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (60 cm)</text><circle cx=\"109.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"109.2\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">20cm</text><line x1=\"109.2\" y1=\"102\" x2=\"109.2\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"109.2,46 103.7,58 114.7,58\" fill=\"#0284C7\"/><text x=\"109.2\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=25N</text><circle cx=\"243.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"243.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">60cm</text><line x1=\"243.6\" y1=\"114\" x2=\"243.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"243.6,170 238.1,158 249.1,158\" fill=\"#0284C7\"/><text x=\"243.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=80N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">100cm</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=35N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "counterclockwise",
+      "clockwise"
+    ],
+    "explanation": "نحسب بُعد كل قوة عن محور الارتكاز عند $60\\text{ cm}$ ونحدد إشارتها:\n$\\tau_1$ (عند $20\\text{ cm}$، $r_1 = 0.40\\text{ m}$) $= -10.00\\text{ N}\\cdot\\text{m}$، $\\tau_2$ (عند $60\\text{ cm}$، $r_2 = 0.00\\text{ m}$) $= +0.00\\text{ N}\\cdot\\text{m}$، $\\tau_3$ (عند $100\\text{ cm}$، $r_3 = 0.40\\text{ m}$) $= -14.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -24.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! عكست قاعدة (+ عكس العقارب / - مع العقارب).",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "جمعت مقادير العزوم دون مراعاة اتجاه الدوران لكل قوة.",
+      "خطأ شائع: تم قياس المسافات من الصفر أو نسيان إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_19",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $2.0\\text{ m}$ horizontal rod ($0 \\le x \\le 2.0\\text{ m}$) is pivoted at $x = 0.0\\text{ m}$ as shown. Forces act on it: $F_1 = 40\\text{ N}$ (upward at $30^\\circ$ to the rod) at $x = 1.0\\text{ m}$, $F_2 = 15\\text{ N}$ (downward perpendicular) at $x = 2.0\\text{ m}$. Find the net torque about the pivot.",
+    "options": [
+      "$+10.00\\text{ N}\\cdot\\text{m}$",
+      "$+4.64\\text{ N}\\cdot\\text{m}$",
+      "$-10.00\\text{ N}\\cdot\\text{m}$",
+      "$-28.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"42.0,114 32.0,130 52.0,130\" fill=\"#111827\"/><text x=\"42.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.0 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"102\" x2=\"238.0\" y2=\"60\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"243.0,52 228.8,63 239.8,64\" fill=\"#0284C7\"/><text x=\"246.4\" y=\"44\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">40N(30°)</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">15N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 2.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "نحسب عزم كل قوة حول المحور $x = 0.0\\text{ m}$ مع أخذ المركبة العمودية $F\\sin\\theta$:\n$\\tau_1 = +20.00\\text{ N}\\cdot\\text{m}$، $\\tau_2 = -30.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -10.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! قلبت إشارة الدوران الكلية (+ عكس العقارب / - مع العقارب).",
+      "فخ الدالة المثلثية! استخدمت $\\cos\\theta$ بدل $\\sin\\theta$ لإحدى القوى المائلة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ في تحديد ذراع القوة عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_20",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $3.0\\text{ m}$ horizontal rod ($0 \\le x \\le 3.0\\text{ m}$) is pivoted at $x = 1.0\\text{ m}$ as shown. Forces act on it: $F_1 = 20\\text{ N}$ (downward perpendicular) at $x = 0.0\\text{ m}$, $F_2 = 50\\text{ N}$ (upward at $37^\\circ$ to the rod) at $x = 2.0\\text{ m}$, $F_3 = 25\\text{ N}$ (downward perpendicular) at $x = 3.0\\text{ m}$. Find the net torque about the pivot.",
+    "options": [
+      "$+12.00\\text{ N}\\cdot\\text{m}$",
+      "$+9.93\\text{ N}\\cdot\\text{m}$",
+      "$+18.09\\text{ N}\\cdot\\text{m}$",
+      "$+0.09\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"154.0,114 144.0,130 164.0,130\" fill=\"#111827\"/><text x=\"154.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (1.0 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">20N</text><circle cx=\"266.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"266.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"266.0\" y1=\"102\" x2=\"294.0\" y2=\"60\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"299.0,52 284.8,63 295.8,64\" fill=\"#0284C7\"/><text x=\"302.4\" y=\"44\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">50N(37°)</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">3.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">25N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 3.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "نحسب عزم كل قوة حول المحور $x = 1.0\\text{ m}$ مع أخذ المركبة العمودية $F\\sin\\theta$:\n$\\tau_1 = +20.00\\text{ N}\\cdot\\text{m}$، $\\tau_2 = +30.09\\text{ N}\\cdot\\text{m}$، $\\tau_3 = -50.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = +0.09\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! قلبت إشارة الدوران الكلية (+ عكس العقارب / - مع العقارب).",
+      "فخ الدالة المثلثية! استخدمت $\\cos\\theta$ بدل $\\sin\\theta$ لإحدى القوى المائلة.",
+      "خطأ في تحديد ذراع القوة عن نقطة الارتكاز.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_21",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $4.0\\text{ m}$ horizontal rod ($0 \\le x \\le 4.0\\text{ m}$) is pivoted at $x = 2.0\\text{ m}$ as shown. Forces act on it: $F_1 = 15\\text{ N}$ (upward perpendicular) at $x = 0.0\\text{ m}$, $F_2 = 50\\text{ N}$ (downward at $53^\\circ$ to the rod) at $x = 1.0\\text{ m}$, $F_3 = 80\\text{ N}$ (downward perpendicular) at $x = 2.0\\text{ m}$, $F_4 = 40\\text{ N}$ (upward at $30^\\circ$ to the rod) at $x = 4.0\\text{ m}$. Find the net torque about the pivot.",
+    "options": [
+      "$+49.93\\text{ N}\\cdot\\text{m}$",
+      "$-49.93\\text{ N}\\cdot\\text{m}$",
+      "$+69.37\\text{ N}\\cdot\\text{m}$",
+      "$+67.93\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (2.0 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"102\" x2=\"42.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,46 36.5,58 47.5,58\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">15N</text><circle cx=\"126.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"126.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"126.0\" y1=\"114\" x2=\"154.0\" y2=\"156\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"159.0,164 144.8,153 155.8,152\" fill=\"#0284C7\"/><text x=\"162.4\" y=\"180\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">50N(53°)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">80N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">4.0m</text><line x1=\"378.0\" y1=\"102\" x2=\"406.0\" y2=\"60\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"411.0,52 396.8,63 407.8,64\" fill=\"#0284C7\"/><text x=\"414.4\" y=\"44\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">40N(30°)</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 4.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "نحسب عزم كل قوة حول المحور $x = 2.0\\text{ m}$ مع أخذ المركبة العمودية $F\\sin\\theta$:\n$\\tau_1 = -30.00\\text{ N}\\cdot\\text{m}$، $\\tau_2 = +39.93\\text{ N}\\cdot\\text{m}$، $\\tau_3 = +0.00\\text{ N}\\cdot\\text{m}$، $\\tau_4 = +40.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = +49.93\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الإشارة! قلبت إشارة الدوران الكلية (+ عكس العقارب / - مع العقارب).",
+      "فخ الدالة المثلثية! استخدمت $\\cos\\theta$ بدل $\\sin\\theta$ لإحدى القوى المائلة.",
+      "خطأ في تحديد ذراع القوة عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_22",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $2.0\\text{ m}$ horizontal rod ($0 \\le x \\le 2.0\\text{ m}$) is pivoted at $x = 0.5\\text{ m}$ as shown. Forces act on it: $F_1 = 30\\text{ N}$ (downward perpendicular) at $x = 0.0\\text{ m}$, $F_2 = 50\\text{ N}$ (upward at $53^\\circ$ to the rod) at $x = 1.5\\text{ m}$, $F_3 = 40\\text{ N}$ (downward at $30^\\circ$ to the rod) at $x = 2.0\\text{ m}$. Find the net torque about the pivot.",
+    "options": [
+      "$-24.93\\text{ N}\\cdot\\text{m}$",
+      "$+24.93\\text{ N}\\cdot\\text{m}$",
+      "$-6.87\\text{ N}\\cdot\\text{m}$",
+      "$+42.93\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"126.0,114 116.0,130 136.0,130\" fill=\"#111827\"/><text x=\"126.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.5 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">30N</text><circle cx=\"294.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"294.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.5m</text><line x1=\"294.0\" y1=\"102\" x2=\"322.0\" y2=\"60\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"327.0,52 312.8,63 323.8,64\" fill=\"#0284C7\"/><text x=\"330.4\" y=\"44\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">50N(53°)</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"406.0\" y2=\"156\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"411.0,164 396.8,153 407.8,152\" fill=\"#0284C7\"/><text x=\"414.4\" y=\"180\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">40N(30°)</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 2.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "نحسب عزم كل قوة حول المحور $x = 0.5\\text{ m}$ مع أخذ المركبة العمودية $F\\sin\\theta$:\n$\\tau_1 = +15.00\\text{ N}\\cdot\\text{m}$، $\\tau_2 = +39.93\\text{ N}\\cdot\\text{m}$، $\\tau_3 = -30.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = +24.93\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! قلبت إشارة الدوران الكلية (+ عكس العقارب / - مع العقارب).",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الدالة المثلثية! استخدمت $\\cos\\theta$ بدل $\\sin\\theta$ لإحدى القوى المائلة.",
+      "خطأ في تحديد ذراع القوة عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_23",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $4.0\\text{ m}$ horizontal rod ($0 \\le x \\le 4.0\\text{ m}$) is pivoted at $x = 0.0\\text{ m}$ as shown. Forces act on it: $F_1 = 60\\text{ N}$ (upward perpendicular) at $x = 0.0\\text{ m}$, $F_2 = 40\\text{ N}$ (downward at $30^\\circ$ to the rod) at $x = 2.0\\text{ m}$, $F_3 = 50\\text{ N}$ (upward at $37^\\circ$ to the rod) at $x = 3.0\\text{ m}$, $F_4 = 20\\text{ N}$ (downward perpendicular) at $x = 4.0\\text{ m}$. Find the net torque about the pivot.",
+    "options": [
+      "$+29.73\\text{ N}\\cdot\\text{m}$",
+      "$-15.73\\text{ N}\\cdot\\text{m}$",
+      "$-29.73\\text{ N}\\cdot\\text{m}$",
+      "$-47.73\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"42.0,114 32.0,130 52.0,130\" fill=\"#111827\"/><text x=\"42.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.0 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"102\" x2=\"42.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,46 36.5,58 47.5,58\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">60N</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"238.0\" y2=\"156\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"243.0,164 228.8,153 239.8,152\" fill=\"#0284C7\"/><text x=\"246.4\" y=\"180\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">40N(30°)</text><circle cx=\"294.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"294.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">3.0m</text><line x1=\"294.0\" y1=\"102\" x2=\"322.0\" y2=\"60\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"327.0,52 312.8,63 323.8,64\" fill=\"#0284C7\"/><text x=\"330.4\" y=\"44\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">50N(37°)</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">4.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">20N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 4.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "نحسب عزم كل قوة حول المحور $x = 0.0\\text{ m}$ مع أخذ المركبة العمودية $F\\sin\\theta$:\n$\\tau_1 = +0.00\\text{ N}\\cdot\\text{m}$، $\\tau_2 = -40.00\\text{ N}\\cdot\\text{m}$، $\\tau_3 = +90.27\\text{ N}\\cdot\\text{m}$، $\\tau_4 = -80.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = -29.73\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! قلبت إشارة الدوران الكلية (+ عكس العقارب / - مع العقارب).",
+      "فخ الدالة المثلثية! استخدمت $\\cos\\theta$ بدل $\\sin\\theta$ لإحدى القوى المائلة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ في تحديد ذراع القوة عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_24",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $3.0\\text{ m}$ horizontal rod ($0 \\le x \\le 3.0\\text{ m}$) is pivoted at $x = 1.5\\text{ m}$ as shown. Forces act on it: $F_1 = 60\\text{ N}$ (downward at $30^\\circ$ to the rod) at $x = 0.5\\text{ m}$, $F_2 = 45\\text{ N}$ (upward perpendicular) at $x = 1.5\\text{ m}$, $F_3 = 25\\text{ N}$ (downward at $53^\\circ$ to the rod) at $x = 2.5\\text{ m}$, $F_4 = 30\\text{ N}$ (upward perpendicular) at $x = 3.0\\text{ m}$. Find the net torque about the pivot.",
+    "options": [
+      "$-55.03\\text{ N}\\cdot\\text{m}$",
+      "$+81.92\\text{ N}\\cdot\\text{m}$",
+      "$+73.03\\text{ N}\\cdot\\text{m}$",
+      "$+55.03\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (1.5 m)</text><circle cx=\"98.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"98.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.5m</text><line x1=\"98.0\" y1=\"114\" x2=\"126.0\" y2=\"156\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"131.0,164 116.8,153 127.8,152\" fill=\"#0284C7\"/><text x=\"134.4\" y=\"180\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">60N(30°)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.5m</text><line x1=\"210.0\" y1=\"102\" x2=\"210.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,46 204.5,58 215.5,58\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">45N</text><circle cx=\"322.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"322.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.5m</text><line x1=\"322.0\" y1=\"114\" x2=\"350.0\" y2=\"156\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"355.0,164 340.8,153 351.8,152\" fill=\"#0284C7\"/><text x=\"358.4\" y=\"180\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">25N(53°)</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">3.0m</text><line x1=\"378.0\" y1=\"102\" x2=\"378.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,46 372.5,58 383.5,58\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">30N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 3.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "نحسب عزم كل قوة حول المحور $x = 1.5\\text{ m}$ مع أخذ المركبة العمودية $F\\sin\\theta$:\n$\\tau_1 = +30.00\\text{ N}\\cdot\\text{m}$، $\\tau_2 = +0.00\\text{ N}\\cdot\\text{m}$، $\\tau_3 = -19.97\\text{ N}\\cdot\\text{m}$، $\\tau_4 = +45.00\\text{ N}\\cdot\\text{m}$\n$$\\tau_{\\text{net}} = +55.03\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ الإشارة! قلبت إشارة الدوران الكلية (+ عكس العقارب / - مع العقارب).",
+      "فخ الدالة المثلثية! استخدمت $\\cos\\theta$ بدل $\\sin\\theta$ لإحدى القوى المائلة.",
+      "خطأ في تحديد ذراع القوة عن نقطة الارتكاز.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_25",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $2.0\\text{ m}$ rod of mass $m = 4\\text{ kg}$ is pivoted at $x = 0.5\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 20\\text{ N}$ downward at $x = 0.0\\text{ m}$, $F_2 = 30\\text{ N}$ upward at $x = 2.0\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$+35.00\\text{ N}\\cdot\\text{m}$",
+      "$+55.00\\text{ N}\\cdot\\text{m}$",
+      "$-35.00\\text{ N}\\cdot\\text{m}$",
+      "$+70.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"126.0,114 116.0,130 136.0,130\" fill=\"#111827\"/><text x=\"126.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.5 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=40N</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=20N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"102\" x2=\"378.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,46 372.5,58 383.5,58\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=30N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 4 kg rod (L=2.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 4 \\times 10.0 = 40.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 1.0\\text{ m}$، أي على بُعد $|1.0 - 0.5| = 0.50\\text{ m}$ من المحور ← $\\tau_W = -20.00\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +55.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = -20.00 + (+55.00) = +35.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_26",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $2.0\\text{ m}$ rod of mass $m = 6\\text{ kg}$ is pivoted at $x = 0.4\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 30\\text{ N}$ upward at $x = 1.6\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$+36.00\\text{ N}\\cdot\\text{m}$",
+      "$+0.00\\text{ N}\\cdot\\text{m}$",
+      "$+15.00\\text{ N}\\cdot\\text{m}$",
+      "$+20.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"109.2,114 99.2,130 119.2,130\" fill=\"#111827\"/><text x=\"109.2\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.4 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=60N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.6m</text><line x1=\"310.8\" y1=\"102\" x2=\"310.8\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,46 305.3,58 316.3,58\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 6 kg rod (L=2.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 6 \\times 10.0 = 60.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 1.0\\text{ m}$، أي على بُعد $|1.0 - 0.4| = 0.60\\text{ m}$ من المحور ← $\\tau_W = -36.00\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +36.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = -36.00 + (+36.00) = +0.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_27",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $1.0\\text{ m}$ rod of mass $m = 5\\text{ kg}$ is pivoted at $x = 0.2\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 40\\text{ N}$ downward at $x = 0.0\\text{ m}$, $F_2 = 10\\text{ N}$ downward at $x = 1.0\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$+0.00\\text{ N}\\cdot\\text{m}$",
+      "$+15.00\\text{ N}\\cdot\\text{m}$",
+      "$-15.00\\text{ N}\\cdot\\text{m}$",
+      "$-35.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"109.2,114 99.2,130 119.2,130\" fill=\"#111827\"/><text x=\"109.2\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.2 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.5m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=50N</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=40N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=10N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 5 kg rod (L=1.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 5 \\times 10.0 = 50.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 0.5\\text{ m}$، أي على بُعد $|0.5 - 0.2| = 0.30\\text{ m}$ من المحور ← $\\tau_W = -15.00\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +0.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = -15.00 + (+0.00) = -15.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_28",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $2.0\\text{ m}$ rod of mass $m = 8\\text{ kg}$ is pivoted at $x = 1.4\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 25\\text{ N}$ upward at $x = 0.2\\text{ m}$, $F_2 = 30\\text{ N}$ downward at $x = 2.0\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$-48.00\\text{ N}\\cdot\\text{m}$",
+      "$+16.00\\text{ N}\\cdot\\text{m}$",
+      "$-36.00\\text{ N}\\cdot\\text{m}$",
+      "$-16.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"277.2,114 267.2,130 287.2,130\" fill=\"#111827\"/><text x=\"277.2\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (1.4 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=80N</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.2m</text><line x1=\"75.6\" y1=\"102\" x2=\"75.6\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,46 70.1,58 81.1,58\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=25N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=30N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 8 kg rod (L=2.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 8 \\times 10.0 = 80.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 1.0\\text{ m}$، أي على بُعد $|1.0 - 1.4| = 0.40\\text{ m}$ من المحور ← $\\tau_W = +32.00\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= -48.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = +32.00 + (-48.00) = -16.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_29",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $2.0\\text{ m}$ rod of mass $m = 3\\text{ kg}$ is pivoted at $x = 0.0\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 25\\text{ N}$ upward at $x = 2.0\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$+20.00\\text{ N}\\cdot\\text{m}$",
+      "$+50.00\\text{ N}\\cdot\\text{m}$",
+      "$-20.00\\text{ N}\\cdot\\text{m}$",
+      "$+40.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"42.0,114 32.0,130 52.0,130\" fill=\"#111827\"/><text x=\"42.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.0 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=30N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"102\" x2=\"378.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,46 372.5,58 383.5,58\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=25N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 3 kg rod (L=2.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 3 \\times 10.0 = 30.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 1.0\\text{ m}$، أي على بُعد $|1.0 - 0.0| = 1.00\\text{ m}$ من المحور ← $\\tau_W = -30.00\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +50.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = -30.00 + (+50.00) = +20.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_30",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $2.0\\text{ m}$ rod of mass $m = 5\\text{ kg}$ is pivoted at $x = 0.6\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 35\\text{ N}$ upward at $x = 1.8\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$+42.00\\text{ N}\\cdot\\text{m}$",
+      "$+22.40\\text{ N}\\cdot\\text{m}$",
+      "$-22.40\\text{ N}\\cdot\\text{m}$",
+      "$+57.40\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"142.8,114 132.8,130 152.8,130\" fill=\"#111827\"/><text x=\"142.8\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.6 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=49N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.8m</text><line x1=\"344.4\" y1=\"102\" x2=\"344.4\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,46 338.9,58 349.9,58\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=35N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 5 kg rod (L=2.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 5 \\times 9.8 = 49.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 1.0\\text{ m}$، أي على بُعد $|1.0 - 0.6| = 0.40\\text{ m}$ من المحور ← $\\tau_W = -19.60\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +42.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = -19.60 + (+42.00) = +22.40\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_31",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $1.0\\text{ m}$ rod of mass $m = 10\\text{ kg}$ is pivoted at $x = 0.3\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 50\\text{ N}$ downward at $x = 0.0\\text{ m}$, $F_2 = 40\\text{ N}$ upward at $x = 0.8\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$+35.00\\text{ N}\\cdot\\text{m}$",
+      "$-15.00\\text{ N}\\cdot\\text{m}$",
+      "$+15.00\\text{ N}\\cdot\\text{m}$",
+      "$+50.00\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"142.8,114 132.8,130 152.8,130\" fill=\"#111827\"/><text x=\"142.8\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.3 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.5m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=100N</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=50N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.8m</text><line x1=\"310.8\" y1=\"102\" x2=\"310.8\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,46 305.3,58 316.3,58\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=40N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 10 kg rod (L=1.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 10 \\times 10.0 = 100.0\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 0.5\\text{ m}$، أي على بُعد $|0.5 - 0.3| = 0.20\\text{ m}$ من المحور ← $\\tau_W = -20.00\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +35.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = -20.00 + (+35.00) = +15.00\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_32",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $2.0\\text{ m}$ rod of mass $m = 4\\text{ kg}$ is pivoted at $x = 1.5\\text{ m}$ from its left end as shown. In addition to its own weight, $F_1 = 15\\text{ N}$ downward at $x = 0.5\\text{ m}$, $F_2 = 20\\text{ N}$ upward at $x = 2.0\\text{ m}$ act(s) on it. Find the net torque about the pivot. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$+25.00\\text{ N}\\cdot\\text{m}$",
+      "$-44.60\\text{ N}\\cdot\\text{m}$",
+      "$+64.60\\text{ N}\\cdot\\text{m}$",
+      "$+44.60\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"294.0,114 284.0,130 304.0,130\" fill=\"#111827\"/><text x=\"294.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (1.5 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=39N</text><circle cx=\"126.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"126.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.5m</text><line x1=\"126.0\" y1=\"114\" x2=\"126.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"126.0,170 120.5,158 131.5,158\" fill=\"#0284C7\"/><text x=\"126.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=15N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"102\" x2=\"378.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,46 372.5,58 383.5,58\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=20N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 4 kg rod (L=2.0 m)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "center of gravity",
+      "pivot"
+    ],
+    "explanation": "1) بما أن القضيب منتظم (**uniform**)، فإن وزنه $W = mg = 4 \\times 9.8 = 39.2\\text{ N}$ يؤثر للأسفل عند منتصفه $x = 1.0\\text{ m}$، أي على بُعد $|1.0 - 1.5| = 0.50\\text{ m}$ من المحور ← $\\tau_W = +19.60\\text{ N}\\cdot\\text{m}$.\n2) عزوم القوى الخارجية $= +25.00\\text{ N}\\cdot\\text{m}$.\n3) $$\\tau_{\\text{net}} = +19.60 + (+25.00) = +44.60\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "فخ التكنو الكلاسيكي! نسيتَ وزن القضيب نفسه الذي يؤثر عند منتصفه ($L/2$) عندما لا يكون المحور في المنتصف!",
+      "عكست إشارة الدوران (+ عكس العقارب / - مع العقارب).",
+      "خطأ في ذراع وزن القضيب أو ذراع إحدى القوى عن نقطة الارتكاز.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_33",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $2.0\\text{ m}$ rod is pivoted at $x = 0.5\\text{ m}$ as shown. Force $F_1 = 60\\text{ N}$ acts downward at $x = 0.0\\text{ m}$, and an unknown perpendicular force $F_2$ acts upward at $x = 1.5\\text{ m}$. If the net torque about the pivot is $+70\\text{ N}\\cdot\\text{m}$, what is the magnitude of $F_2$?",
+    "options": [
+      "$40.0\\text{ N}$",
+      "$100.0\\text{ N}$",
+      "$20.0\\text{ N}$",
+      "$80.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"126.0,114 116.0,130 136.0,130\" fill=\"#111827\"/><text x=\"126.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.5 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=60N</text><circle cx=\"294.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"294.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.5m</text><line x1=\"294.0\" y1=\"102\" x2=\"294.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"294.0,46 288.5,58 299.5,58\" fill=\"#0284C7\"/><text x=\"294.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2 = ?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 2.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "unknown force"
+    ],
+    "explanation": "1) عزم القوة الأولى حول المحور ($r_1 = 0.5\\text{ m}$): $\\tau_1 = +30.0\\text{ N}\\cdot\\text{m}$.\n2) من معادلة العزم المحصّل ($r_2 = 1.0\\text{ m}$):\n$$\\tau_1 + (+1) r_2 F_2 = +70 \\implies +30.0 + (+1.0) F_2 = +70 \\implies F_2 = 40.0\\text{ N}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "فخ الإشارة! أخطأت في إشارة العزم المعلوم أو إشارة عزم القوة المجهولة.",
+      "حسبت العزم المطلوب ولم تقسم على ذراع القوة $r_2$.",
+      "قيمة مضاعفة ناتجة عن خطأ في بُعد النقطة عن محور الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_34",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $1.0\\text{ m}$ rod is pivoted at $x = 0.4\\text{ m}$ as shown. Force $F_1 = 80\\text{ N}$ acts downward at $x = 0.1\\text{ m}$, and an unknown perpendicular force $F_2$ acts downward at $x = 0.9\\text{ m}$. If the net torque about the pivot is $-16\\text{ N}\\cdot\\text{m}$, what is the magnitude of $F_2$?",
+    "options": [
+      "$16.0\\text{ N}$",
+      "$80.0\\text{ N}$",
+      "$40.0\\text{ N}$",
+      "$160.0\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"176.4,114 166.4,130 186.4,130\" fill=\"#111827\"/><text x=\"176.4\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.4 m)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.1m</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=80N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.9m</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2 = ?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 1.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "unknown force"
+    ],
+    "explanation": "1) عزم القوة الأولى حول المحور ($r_1 = 0.3\\text{ m}$): $\\tau_1 = +24.0\\text{ N}\\cdot\\text{m}$.\n2) من معادلة العزم المحصّل ($r_2 = 0.5\\text{ m}$):\n$$\\tau_1 + (-1) r_2 F_2 = -16 \\implies +24.0 + (-0.5) F_2 = -16 \\implies F_2 = 80.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! أخطأت في إشارة العزم المعلوم أو إشارة عزم القوة المجهولة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "حسبت العزم المطلوب ولم تقسم على ذراع القوة $r_2$.",
+      "قيمة مضاعفة ناتجة عن خطأ في بُعد النقطة عن محور الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_35",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $3.0\\text{ m}$ rod is pivoted at $x = 1.0\\text{ m}$ as shown. Force $F_1 = 45\\text{ N}$ acts downward at $x = 0.0\\text{ m}$, and an unknown perpendicular force $F_2$ acts downward at $x = 2.5\\text{ m}$. If the net torque about the pivot is $+0\\text{ N}\\cdot\\text{m}$, what is the magnitude of $F_2$?",
+    "options": [
+      "$22.5\\text{ N}$",
+      "$45.0\\text{ N}$",
+      "$30.0\\text{ N}$",
+      "$60.0\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"154.0,114 144.0,130 164.0,130\" fill=\"#111827\"/><text x=\"154.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (1.0 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0.0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=45N</text><circle cx=\"322.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"322.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.5m</text><line x1=\"322.0\" y1=\"114\" x2=\"322.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"322.0,170 316.5,158 327.5,158\" fill=\"#0284C7\"/><text x=\"322.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2 = ?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 3.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "unknown force"
+    ],
+    "explanation": "1) عزم القوة الأولى حول المحور ($r_1 = 1.0\\text{ m}$): $\\tau_1 = +45.0\\text{ N}\\cdot\\text{m}$.\n2) من معادلة العزم المحصّل ($r_2 = 1.5\\text{ m}$):\n$$\\tau_1 + (-1) r_2 F_2 = +0 \\implies +45.0 + (-1.5) F_2 = +0 \\implies F_2 = 30.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! أخطأت في إشارة العزم المعلوم أو إشارة عزم القوة المجهولة.",
+      "حسبت العزم المطلوب ولم تقسم على ذراع القوة $r_2$.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "قيمة مضاعفة ناتجة عن خطأ في بُعد النقطة عن محور الارتكاز."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_36",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $2.0\\text{ m}$ rod is pivoted at $x = 0.0\\text{ m}$ as shown. Force $F_1 = 30\\text{ N}$ acts upward at $x = 1.0\\text{ m}$, and an unknown perpendicular force $F_2$ acts downward at $x = 2.0\\text{ m}$. If the net torque about the pivot is $-50\\text{ N}\\cdot\\text{m}$, what is the magnitude of $F_2$?",
+    "options": [
+      "$10.0\\text{ N}$",
+      "$80.0\\text{ N}$",
+      "$95.0\\text{ N}$",
+      "$40.0\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"42.0,114 32.0,130 52.0,130\" fill=\"#111827\"/><text x=\"42.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.0 m)</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.0m</text><line x1=\"210.0\" y1=\"102\" x2=\"210.0\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,46 204.5,58 215.5,58\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2 = ?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 2.0 m rod</text></svg>",
+    "keywords": [
+      "net torque",
+      "pivot",
+      "unknown force"
+    ],
+    "explanation": "1) عزم القوة الأولى حول المحور ($r_1 = 1.0\\text{ m}$): $\\tau_1 = +30.0\\text{ N}\\cdot\\text{m}$.\n2) من معادلة العزم المحصّل ($r_2 = 2.0\\text{ m}$):\n$$\\tau_1 + (-1) r_2 F_2 = -50 \\implies +30.0 + (-2.0) F_2 = -50 \\implies F_2 = 40.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! أخطأت في إشارة العزم المعلوم أو إشارة عزم القوة المجهولة.",
+      "حسبت العزم المطلوب ولم تقسم على ذراع القوة $r_2$.",
+      "قيمة مضاعفة ناتجة عن خطأ في بُعد النقطة عن محور الارتكاز.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_37",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "How far from the pivot must a $50\\text{ N}$ force be applied at $\\theta = 30^\\circ$ to the rod (as shown) to produce a torque magnitude of $30\\text{ N}\\cdot\\text{m}$?",
+    "options": [
+      "$1.20\\text{ m}$",
+      "$0.60\\text{ m}$",
+      "$0.69\\text{ m}$",
+      "$2.40\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = ?</text><line x1=\"255\" y1=\"115\" x2=\"305.2\" y2=\"86.0\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"312.2,82.0 304.8,93.2 298.8,82.8\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30°</text><text x=\"318.2\" y=\"74.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 50 N</text></svg>",
+    "keywords": [
+      "torque",
+      "lever arm",
+      "pivot"
+    ],
+    "explanation": "من قانون العزم $\\tau = r F \\sin\\theta$ نعزل المسافة $r$:\n$$r = \\frac{\\tau}{F\\sin 30^\\circ} = \\frac{30}{50 \\times 0.5} = 1.20\\text{ m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "نسيت ضرب $F$ في $\\sin 30^\\circ$ عند حساب ذراع العزم.",
+      "فخ! استخدمت $\\cos 30^\\circ$ بدلاً من $\\sin 30^\\circ$.",
+      "قيمة مضاعفة لا تحقق $\\tau = r F \\sin 30^\\circ$."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_38",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ meter stick is pivoted at the $50\\text{ cm}$ mark as shown. A downward force $F_1 = 30\\text{ N}$ acts at the $10\\text{ cm}$ mark. At what mark $x$ must a downward force $F_2 = 40\\text{ N}$ be applied so that the net torque is zero?",
+    "options": [
+      "$30.0\\text{ cm}$",
+      "$80.0\\text{ cm}$",
+      "$20.0\\text{ cm}$",
+      "$103.3\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (50 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">x = ?</text><line x1=\"310.8\" y1=\"114\" x2=\"310.8\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,170 305.3,158 316.3,158\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=40N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm meter stick</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "pivot",
+      "meter stick"
+    ],
+    "explanation": "لجعل العزم المحصّل صفراً، يجب وضع $F_2$ على يمين محور الارتكاز بحيث تتساوى عزوم الاتجاهين:\n$$F_1 r_1 = F_2 r_2 \\implies 30 \\times (40) = 40 \\times r_2 \\implies r_2 = 30.0\\text{ cm}$$\nإذن القراءة على المسطرة: $x = 50 + 30.0 = 80.0\\text{ cm}$.",
+    "whyWrong": [
+      "فخ التكنو! هذه هي المسافة من نقطة الارتكاز ($30\\text{ cm}$) وليست القراءة على المسطرة ($50 + 30 = 80\\text{ cm}$)!",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "وضعت القوة الثانية على نفس جهة القوة الأولى بدل الجهة المقابلة للموازنة.",
+      "عكست نسبة القوى عند حساب ذراع العزم."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_39",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ meter stick is pivoted at the $40\\text{ cm}$ mark as shown. A downward force $F_1 = 60\\text{ N}$ acts at the $15\\text{ cm}$ mark. At what mark $x$ must a downward force $F_2 = 30\\text{ N}$ be applied so that the net torque is zero?",
+    "options": [
+      "$50.0\\text{ cm}$",
+      "$-10.0\\text{ cm}$",
+      "$90.0\\text{ cm}$",
+      "$52.5\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"176.4,114 166.4,130 186.4,130\" fill=\"#111827\"/><text x=\"176.4\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (40 cm)</text><circle cx=\"92.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"92.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">15cm</text><line x1=\"92.4\" y1=\"114\" x2=\"92.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"92.4,170 86.9,158 97.9,158\" fill=\"#0284C7\"/><text x=\"92.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=60N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">x = ?</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=30N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm meter stick</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "pivot",
+      "meter stick"
+    ],
+    "explanation": "لجعل العزم المحصّل صفراً، يجب وضع $F_2$ على يمين محور الارتكاز بحيث تتساوى عزوم الاتجاهين:\n$$F_1 r_1 = F_2 r_2 \\implies 60 \\times (25) = 30 \\times r_2 \\implies r_2 = 50.0\\text{ cm}$$\nإذن القراءة على المسطرة: $x = 40 + 50.0 = 90.0\\text{ cm}$.",
+    "whyWrong": [
+      "فخ التكنو! هذه هي المسافة من نقطة الارتكاز ($50\\text{ cm}$) وليست القراءة على المسطرة ($40 + 50 = 90\\text{ cm}$)!",
+      "وضعت القوة الثانية على نفس جهة القوة الأولى بدل الجهة المقابلة للموازنة.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية.",
+      "عكست نسبة القوى عند حساب ذراع العزم."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch8_40",
+    "chapter": 8,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $100\\text{ cm}$ meter stick of mass $m = 2\\text{ kg}$ is pivoted at the $30\\text{ cm}$ mark as shown. At what mark $x$ must a downward force $F = 40\\text{ N}$ be applied to keep the net torque zero? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$10.0\\text{ cm}$",
+      "$40.0\\text{ cm}$",
+      "$15.0\\text{ cm}$",
+      "$20.0\\text{ cm}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"142.8,114 132.8,130 152.8,130\" fill=\"#111827\"/><text x=\"142.8\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (30 cm)</text><circle cx=\"109.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"109.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">x = ?</text><line x1=\"109.2\" y1=\"114\" x2=\"109.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"109.2,170 103.7,158 114.7,158\" fill=\"#0284C7\"/><text x=\"109.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F=40N</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">50cm</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=20N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 2 kg meter stick (100 cm)</text></svg>",
+    "keywords": [
+      "uniform",
+      "net torque",
+      "pivot",
+      "meter stick"
+    ],
+    "explanation": "1) وزن المسطرة المنتظمة $W = mg = 2 \\times 10 = 20\\text{ N}$ يؤثر عند منتصفها ($50\\text{ cm}$)، أي على يمين الارتكاز بمسافة $r_W = 50 - 30 = 20\\text{ cm}$.\n2) لموازنتها نضع $F = 40\\text{ N}$ على يسار الارتكاز:\n$$40 r = 20 \\times 20 \\implies r = 10.0\\text{ cm}$$\n3) العلامة على المسطرة هي $x = 30 - 10.0 = 20.0\\text{ cm}$.",
+    "whyWrong": [
+      "فخ! حسبت البُعد عن الارتكاز ($r = 10\\text{ cm}$) وليس العلامة $x$ على المسطرة ($30 - 10 = 20\\text{ cm}$).",
+      "وضعت القوة على يمين الارتكاز مما يزيد الدوران مع العقارب بدلاً من موازنة الوزن!",
+      "خطأ! هذه العلامة تبعد $15\\text{ cm}$ عن الارتكاز وتعطي عزماً أكبر من عزم الوزن.",
+      "الإجابة الصحيحة بناءً على قانون العزم وإشارته الدورانية."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  }
+]

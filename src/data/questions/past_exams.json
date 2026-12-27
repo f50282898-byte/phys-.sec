@@ -1,0 +1,392 @@
+[
+  {
+    "id": "past_01",
+    "chapter": 9,
+    "category": "past_exam",
+    "type": "theory",
+    "stem": "What is the unit of stress?",
+    "options": [
+      "$\\text{m}^2/\\text{N}$",
+      "$\\text{N/m}^2$",
+      "$\\text{m}^2$",
+      "Dimensionless (no unit)"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": ["stress"],
+    "explanation": "الإجهاد (stress) يُعرّف بأنه القوة العمودية المؤثرة مقسومة على مساحة المقطع العرضي: $$\\sigma = \\frac{F}{A}$$ وبما أن القوة $F$ تقاس بالنيوتن ($\\text{N}$) والمساحة $A$ تقاس بالمتر المربع ($\\text{m}^2$)، فإن وحدة الإجهاد هي $\\text{N/m}^2$ (وتكافئ الباسكال $\\text{Pa}$ وهي نفس وحدة الضغط ومعامل يونغ).",
+    "whyWrong": [
+      "هذا مقلوب وحدة الإجهاد ($A/F$)؛ الإجهاد هو قوة على مساحة وليس مساحة على قوة.",
+      "إجابة صحيحة: وحدة الإجهاد هي $\\text{N/m}^2$.",
+      "المتر المربع $\\text{m}^2$ هو وحدة المساحة فقط وليس الإجهاد.",
+      "الكمية التي ليس لها وحدة (dimensionless) هي الانفعال (strain = $\\Delta l / l_0$) وليست الإجهاد."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_02",
+    "chapter": 4,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A force of $30.0\\text{ N}$ is used to slide a $10\\text{ kg}$ block across a floor at a constant velocity as shown. What is the coefficient of kinetic friction? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.40$",
+      "$0.20$",
+      "$0.30$",
+      "$0.10$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/past/past_p02_block_force.png",
+    "svgDiagram": null,
+    "keywords": ["constant velocity", "coefficient of kinetic friction"],
+    "explanation": "كلمة السر في السؤال هي (constant velocity = سرعة ثابتة)، وهي تعني فورًا أن التسارع $a = 0$ ومجموع القوى الأفقية صفر: $F = f_k = \\mu_k N$.\n1) على أرض أفقية دون قوى مائلة: $N = mg = 10 \\times 10 = 100\\text{ N}$.\n2) نعوّض لإيجاد معامل الاحتكاك الحركي: $$\\mu_k = \\frac{F}{N} = \\frac{30.0}{100} = 0.30$$",
+    "whyWrong": [
+      "قيمة أكبر من الصحيح تنتج عن خطأ في قسمة القوة على الوزن.",
+      "هذا ناتج جسم كتلته $15\\text{ kg}$ وليس $10\\text{ kg}$ ($30/150 = 0.20$).",
+      "إجابة صحيحة: $\\mu_k = 30.0 / 100 = 0.30$.",
+      "قيمة أصغر من الصحيح ($10/100 = 0.10$) وتُهمل قيمة القوة $30.0\\text{ N}$."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_03",
+    "chapter": 9,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A ball of mass $M = 3\\text{ kg}$ and another ball of mass $m = 2.1\\text{ kg}$ are placed at opposite ends of a massless beam so that the system is in equilibrium as shown. What is the value of the ratio of the lengths, $b/a$?",
+    "options": [
+      "$1.48$",
+      "$2.43$",
+      "$2.90$",
+      "$1.95$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/past/past_p03_equilibrium_beam.png",
+    "svgDiagram": null,
+    "keywords": ["massless", "static equilibrium"],
+    "explanation": "انتبه جدًا للرسم! المسافة $b$ هي طول اللوح **كاملًا** من $M$ إلى $m$، لذا ذراع الكتلة اليسرى $M$ عن المحور هو $a$، وذراع الكتلة اليمنى $m$ عن المحور هو $(b - a)$.\nنطبّق شرط الاتزان الدوراني ($\\tau_{\\text{net}} = 0$) ونختصر $g$:\n$$M a = m (b - a) \\implies 3 a = 2.1 b - 2.1 a$$\n$$5.1 a = 2.1 b \\implies \\frac{b}{a} = \\frac{5.1}{2.1} = 2.4286 \\approx 2.43$$",
+    "whyWrong": [
+      "هذا قريب من $3 / 2.1 = 1.43$ الناتج عن خطأ اعتبار $b$ ذراع الكتلة $m$ بدل $(b - a)$!",
+      "إجابة صحيحة: $b/a = (M + m)/m = 5.1 / 2.1 = 2.43$.",
+      "قيمة مبالغ فيها لا تحقق معادلة اتزان العزوم $M a = m(b - a)$.",
+      "قيمة غير صحيحة ناتجة عن خطأ جبري في نقل الحد $-2.1a$ للطرف الآخر."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_04",
+    "chapter": 9,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "Three forces act on a rod balanced on a pivot at the $50\\text{ cm}$ mark as shown. Determine the magnitude of the force $F_2$ if $F_1 = 25\\text{ N}$ and $F_3 = 30\\text{ N}$.",
+    "options": [
+      "$50.00\\text{ N}$",
+      "$75.00\\text{ N}$",
+      "$0.00\\text{ N}$",
+      "$25.00\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": "./assets/images/past/past_p04_pivoted_rod.png",
+    "svgDiagram": null,
+    "keywords": ["pivot", "static equilibrium", "torque"],
+    "explanation": "نحسب بُعد كل قوة عن محور الدوران (عند العلامة $50\\text{ cm}$):\n- $F_1 = 25\\text{ N}$ عند $0\\text{ cm}$ تبعد $r_1 = 50\\text{ cm}$ وتدير عكس العقارب ($+$).\n- $F_2$ عند $40\\text{ cm}$ تبعد $r_2 = 50 - 40 = 10\\text{ cm}$ وتدير عكس العقارب ($+$).\n- $F_3 = 30\\text{ N}$ عند $100\\text{ cm}$ تبعد $r_3 = 100 - 50 = 50\\text{ cm}$ وتدير مع العقارب ($-$).\nبما أن القضيب متزن ($\\tau_{\\text{net}} = 0$): $$25(50) + F_2(10) - 30(50) = 0 \\implies 1250 + 10 F_2 = 1500 \\implies F_2 = \\frac{250}{10} = 25.00\\text{ N}$$",
+    "whyWrong": [
+      "ينتج هذا عند خطأ في حساب ذراع إحدى القوى أو طرح خاطئ.",
+      "قيمة خاطئة تزيد العزم الأيسر بكثير عن عزم $F_3$.",
+      "لو كانت $F_2 = 0$ لما توازن القضيب لأن $25 \\times 50 = 1250 < 30 \\times 50 = 1500$.",
+      "إجابة صحيحة: $F_2 = (1500 - 1250)/10 = 25.00\\text{ N}$."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_05",
+    "chapter": 6,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A $0.5\\text{ kg}$ object falls a distance of $2\\text{ m}$. What is the work done by gravity? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$-10.00\\text{ J}$",
+      "$-100.00\\text{ J}$",
+      "$10.00\\text{ J}$",
+      "$100.00\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": ["work done", "potential energy"],
+    "explanation": "كلمة السر هنا هي (falls = يسقط للأسفل)! عندما يسقط الجسم يكون اتجاه الإزاحة للأسفل بنفس اتجاه قوة الجاذبية ($\\theta = 0^\\circ$)، أو نطبق $W_g = -mg(y_f - y_i)$ حيث $y_i = 2\\text{ m}$ و$y_f = 0$:\n$$W_g = -0.5 \\times 10 \\times (0 - 2) = +10.00\\text{ J}$$",
+    "whyWrong": [
+      "إشارة سالبة خاطئة! شغل الجاذبية يكون سالبًا عند الصعود فقط، أما عند السقوط (falls) فهو موجب دائمًا.",
+      "خطآن معًا: إشارة سالبة خاطئة وضرب في $10$ زائدة.",
+      "إجابة صحيحة: $W_g = +mgh = 0.5 \\times 10 \\times 2 = 10.00\\text{ J}$.",
+      "قيمة أكبر بـ 10 مرات ناتجة عن خطأ في التعامل مع الكتلة $0.5\\text{ kg}$ كأنها $5\\text{ kg}$."
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_06",
+    "chapter": 10,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "In the U-tube shown, if the absolute gas pressure is $1.08 \\times 10^5\\text{ Pa}$, find the fluid density in units of $\\text{kg/m}^3$. (Hint: the atmospheric pressure is $1.03 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3333$",
+      "$2667$",
+      "$4000$",
+      "$2000$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/past/past_p06_utube_manometer.png",
+    "svgDiagram": null,
+    "keywords": ["gauge pressure"],
+    "explanation": "من الرسم نرى أن عمود السائل في الطرف المفتوح أعلى من جهة الغاز بمقدار $h = 15\\text{ cm} = 0.15\\text{ m}$. إذن:\n$$P_{\\text{gas}} = P_{\\text{atm}} + \\rho g h \\implies \\rho g h = P_{\\text{gas}} - P_{\\text{atm}}$$\n$$\\rho (10)(0.15) = 1.08 \\times 10^5 - 1.03 \\times 10^5 = 5000\\text{ Pa}$$\n$$\\rho = \\frac{5000}{1.5} = 3333.3 \\approx 3333\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "إجابة صحيحة: $\\rho = 5000 / (10 \\times 0.15) = 3333\\text{ kg/m}^3$.",
+      "قيمة ناتجة عن فرق ضغط خاطئ ($4000 / 1.5 = 2667$).",
+      "قيمة ناتجة عن فرق ضغط خاطئ ($6000 / 1.5 = 4000$).",
+      "قيمة ناتجة عن فرق ضغط خاطئ ($3000 / 1.5 = 2000$)."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_07",
+    "chapter": 10,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "The radius of a horizontal fluid pipe decreases from $0.06\\text{ m}$ to $0.03\\text{ m}$ as shown. If the speed in the wider side is $0.20\\text{ m/s}$, what is the pressure difference between the pipe sides? (The fluid density is $829\\text{ kg/m}^3$)",
+    "options": [
+      "$248.70\\text{ Pa}$",
+      "$165.80\\text{ Pa}$",
+      "$331.60\\text{ Pa}$",
+      "$82.90\\text{ Pa}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/past/past_p07_tapered_pipe.png",
+    "svgDiagram": null,
+    "keywords": ["incompressible"],
+    "explanation": "نحل في خطوتين:\n1) من معادلة الاستمرارية (لا تنسَ التربيع!): $$v_2 = \\left(\\frac{r_1}{r_2}\\right)^2 v_1 = \\left(\\frac{0.06}{0.03}\\right)^2 (0.20) = 4 \\times 0.20 = 0.80\\text{ m/s}$$\n2) من معادلة برنولي لأنبوب أفقي ($y_1 = y_2$): $$\\Delta P = P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = \\frac{1}{2}(829)(0.80^2 - 0.20^2) = 414.5 \\times 0.60 = 248.70\\text{ Pa}$$",
+    "whyWrong": [
+      "إجابة صحيحة: $\\Delta P = 0.5 \\times 829 \\times (0.64 - 0.04) = 248.70\\text{ Pa}$.",
+      "قيمة تساوي ثلثي الجواب الصحيح ناتجة عن خطأ في فرق مربعي السرعتين.",
+      "قيمة أكبر من الصحيح ناتجة عن خطأ في معامل الفرق ($0.80$ بدل $0.60$).",
+      "قيمة تساوي ثلث الجواب الصحيح ($0.5 \\times 829 \\times 0.20$)."
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_08",
+    "chapter": 6,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A boy with a mass of $50\\text{ kg}$ skis down a hill and passes point A with a kinetic energy of $8000\\text{ J}$ as shown. Assuming the surface is smooth (no friction), to what maximum height $h$ will he rise? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$14.00\\text{ m}$",
+      "$16.00\\text{ m}$",
+      "$12.00\\text{ m}$",
+      "$18.00\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/past/past_p08_ski_hill.png",
+    "svgDiagram": null,
+    "keywords": ["kinetic energy", "smooth", "maximum height"],
+    "explanation": "كلمة (smooth = أملس بدون احتكاك) تعني حفظ الطاقة الميكانيكية، وكلمة (maximum height = أقصى ارتفاع) تعني أن المتزلج يتوقف لحظيًا في الأعلى ($K_f = 0$). إذن تتحول كل الطاقة الحركية عند A ($K_A = 8000\\text{ J}$) إلى طاقة وضع:\n$$m g h = K_A \\implies (50)(10) h = 8000 \\implies h = \\frac{8000}{500} = 16.00\\text{ m}$$\n(ملاحظة مهمة: في ملف السنوات المتداول كُتب الحرف C بخط اليد بالخطأ، لكن الحساب الدقيق المؤكّد هو $16.00\\text{ m}$ أي الخيار B!)",
+    "whyWrong": [
+      "هذا يعادل طاقة $7000\\text{ J}$ وليس $8000\\text{ J}$ ($500 \\times 14 = 7000$).",
+      "إجابة صحيحة: $h = 8000 / (50 \\times 10) = 16.00\\text{ m}$.",
+      "هذا يعادل طاقة $6000\\text{ J}$ فقط ($500 \\times 12 = 6000$)، وهو الخطأ المرسوم يدويًا في ملف السنوات!",
+      "هذا يعادل طاقة $9000\\text{ J}$ ($500 \\times 18 = 9000$)."
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_09",
+    "chapter": 4,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "If the shown block is at rest, find the force of static friction when $F = 63\\text{ N}$, $m = 10\\text{ kg}$, and $\\theta = 30^\\circ$. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$8.00\\text{ N}$",
+      "$3.00\\text{ N}$",
+      "$13.00\\text{ N}$",
+      "$18.00\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/past/past_p09_inclined_block.png",
+    "svgDiagram": null,
+    "keywords": ["at rest", "incline"],
+    "explanation": "الجسم ساكن (at rest) على سطح مائل، إذن مجموع القوى بموازاة السطح يساوي صفرًا. نحسب أولًا مركّبة الوزن للأسفل بموازاة السطح:\n$$mg\\sin 30^\\circ = 10 \\times 10 \\times 0.5 = 50.0\\text{ N}$$\nبما أن القوة المطبقة للأعلى $F = 63\\text{ N}$ أكبر من $50.0\\text{ N}$، يعمل الاحتكاك السكوني للأسفل لمنع الانزلاق للأعلى ومقداره:\n$$f_s = F - mg\\sin 30^\\circ = 63 - 50.0 = 13.00\\text{ N}$$",
+    "whyWrong": [
+      "قيمة أقل بـ $5\\text{ N}$ لا تحقق اتزان القوى بموازاة السطح.",
+      "قيمة أقل بـ $10\\text{ N}$ تنتج عن خطأ في حساب $mg\\sin 30^\\circ$.",
+      "إجابة صحيحة: $f_s = 63 - 50 = 13.00\\text{ N}$.",
+      "قيمة أكبر بـ $5\\text{ N}$ من الفرق الحقيقي بين $F$ و$mg\\sin 30^\\circ$."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_10",
+    "chapter": 10,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A box floats in water with $21\\%$ of its volume above water (the density of water is $1000\\text{ kg/m}^3$). The density of the box in $\\text{kg/m}^3$ is:",
+    "options": [
+      "$790.00\\text{ kg/m}^3$",
+      "$210.00\\text{ kg/m}^3$",
+      "$948.00\\text{ kg/m}^3$",
+      "$632.00\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": ["above water", "submerged"],
+    "explanation": "فخ التكنو الكلاسيكي! السؤال يعطيك نسبة الجزء الظاهر **فوق الماء (above water)** وهي $21\\%$، لكن قانون الطفو يحتاج نسبة الجزء **المغمور (submerged)**:\n$$\\frac{V_s}{V_{\\text{obj}}} = 100\\% - 21\\% = 79\\% = 0.79$$\nالآن نضرب في كثافة الماء: $$\\rho_{\\text{box}} = 0.79 \\times 1000 = 790.00\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "إجابة صحيحة: الجزء المغمور $79\\%$ إذن $\\rho = 0.79 \\times 1000 = 790.00\\text{ kg/m}^3$.",
+      "هذا هو الفخ الأشهر: ضرب نسبة الجزء فوق الماء ($0.21 \\times 1000 = 210$) مباشرة دون طرحها من $1$!",
+      "قيمة مبالغ فيها تعادل $1.2 \\times 790$ بدون أساس فيزيائي.",
+      "قيمة أقل من الصحيح تعادل $0.8 \\times 790$."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_11",
+    "chapter": 4,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A force of $30.0\\text{ N}$ is used to slide a $15\\text{ kg}$ block across a floor at a constant velocity as shown. What is the coefficient of kinetic friction? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.27$",
+      "$0.13$",
+      "$0.07$",
+      "$0.20$"
+    ],
+    "correctIndex": 3,
+    "imagePath": "./assets/images/past/past_p12_block_force.png",
+    "svgDiagram": null,
+    "keywords": ["constant velocity", "coefficient of kinetic friction"],
+    "explanation": "كلمة (constant velocity = سرعة ثابتة) تعني $a = 0$ إذن $f_k = F = 30.0\\text{ N}$.\n1) القوة العمودية على الأرض الأفقية: $N = mg = 15 \\times 10 = 150\\text{ N}$.\n2) معامل الاحتكاك الحركي: $$\\mu_k = \\frac{f_k}{N} = \\frac{30.0}{150} = 0.20$$",
+    "whyWrong": [
+      "قيمة أكبر من الصحيح تنتج عن خطأ في قسمة القوة على الوزن.",
+      "قيمة أقل من الصحيح ($20 / 150 = 0.13$).",
+      "قيمة صغيرة جدًا ($10 / 150 = 0.07$) ناتجة عن استخدام قوة خاطئة.",
+      "إجابة صحيحة: $\\mu_k = 30.0 / 150 = 0.20$."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_12",
+    "chapter": 9,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "When a $200\\text{ kg}$ mass is suspended from a wire of length $2\\text{ m}$ and radius of $0.13\\text{ m}$, its length increases by $1\\text{ mm}$. Young's modulus of the wire is: ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$5.54 \\times 10^7\\text{ N/m}^2$",
+      "$9.54 \\times 10^7\\text{ N/m}^2$",
+      "$7.54 \\times 10^7\\text{ N/m}^2$",
+      "$3.54 \\times 10^7\\text{ N/m}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": ["young's modulus"],
+    "explanation": "نجهّز المعطيات بالوحدات الدولية:\n1) القوة: $F = mg = 200 \\times 10 = 2000\\text{ N}$.\n2) مساحة المقطع الدائري (أعطانا نصف القطر جاهزًا $r = 0.13\\text{ m}$): $A = \\pi r^2 = 3.14 \\times (0.13)^2 = 0.05307\\text{ m}^2$.\n3) تحويل التمدد من مليمتر لمتر: $\\Delta l = 1\\text{ mm} = 10^{-3}\\text{ m}$.\n4) معامل يونغ: $$Y = \\frac{F l_0}{A \\Delta l} = \\frac{2000 \\times 2}{0.05307 \\times 10^{-3}} \\approx 7.54 \\times 10^7\\text{ N/m}^2$$",
+    "whyWrong": [
+      "قيمة أقل بـ $2 \\times 10^7$ من الناتج الدقيق لقانون معامل يونغ.",
+      "قيمة أكبر بـ $2 \\times 10^7$ من الناتج الصحيح.",
+      "إجابة صحيحة: $Y = (2000 \\times 2) / (\\pi \\times 0.13^2 \\times 10^{-3}) \\approx 7.54 \\times 10^7\\text{ N/m}^2$.",
+      "قيمة تقارب نصف الجواب الصحيح وتنتج عند نسيان ضرب الطول $l_0 = 2\\text{ m}$ في البسط!"
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_13",
+    "chapter": 10,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "A piece of metal with volume of $8 \\times 10^{-5}\\text{ m}^3$ and a density of $1700\\text{ kg/m}^3$ is suspended from a string in water as shown. What is the tension in the string? (The density of water is $1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.40\\text{ N}$",
+      "$0.56\\text{ N}$",
+      "$0.32\\text{ N}$",
+      "$0.72\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/past/past_p14_suspended_metal.png",
+    "svgDiagram": null,
+    "keywords": ["apparent weight", "buoyant force", "submerged"],
+    "explanation": "الشد في الخيط داخل الماء يساوي الوزن الحقيقي ناقص قوة الطفو ($T = mg - F_B$):\n$$T = (\\rho_{\\text{metal}} - \\rho_{\\text{water}}) V g = (1700 - 1000)(8 \\times 10^{-5})(10)$$\n$$T = 700 \\times 8 \\times 10^{-4} = 0.56\\text{ N}$$",
+    "whyWrong": [
+      "قيمة أقل من الصحيح تعادل فرق كثافة $500\\text{ kg/m}^3$ بدل $700\\text{ kg/m}^3$.",
+      "إجابة صحيحة: $T = (1700 - 1000)(8 \\times 10^{-5})(10) = 0.56\\text{ N}$.",
+      "قيمة أصغر من الصحيح تعادل فرق كثافة $400\\text{ kg/m}^3$.",
+      "قيمة أكبر من الصحيح تعادل فرق كثافة $900\\text{ kg/m}^3$."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_14",
+    "chapter": 10,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "What is the pressure on an object $41\\text{ m}$ below the surface of sea water? ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, density of sea water $= 1025\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$5.52 \\times 10^5\\text{ Pa}$",
+      "$4.70 \\times 10^5\\text{ Pa}$",
+      "$5.21 \\times 10^5\\text{ Pa}$",
+      "$5.93 \\times 10^5\\text{ Pa}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": ["gauge pressure"],
+    "explanation": "الضغط الكلي عند عمق $h = 41\\text{ m}$ تحت سطح البحر يساوي الضغط الجوي مضافًا إليه ضغط عمود ماء البحر:\n$$P = P_{\\text{atm}} + \\rho g h = 1.01 \\times 10^5 + (1025)(10)(41)$$\n$$P = 1.01 \\times 10^5 + 4.2025 \\times 10^5 = 5.2125 \\times 10^5 \\approx 5.21 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "قيمة أكبر من الناتج الصحيح ولا تطابق تعويض $h = 41\\text{ m}$.",
+      "قيمة أقل من الناتج الصحيح (كأن العمق $36\\text{ m}$ بدل $41\\text{ m}$).",
+      "إجابة صحيحة: $P = 1.01 \\times 10^5 + 4.2025 \\times 10^5 = 5.21 \\times 10^5\\text{ Pa}$.",
+      "قيمة مبالغ فيها (كأن العمق $48\\text{ m}$ بدل $41\\text{ m}$)."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "past_15",
+    "chapter": 6,
+    "category": "past_exam",
+    "type": "calculation",
+    "stem": "How much work must be done to stop a $1026\\text{ kg}$ car traveling at $95\\text{ km/hr}$?",
+    "options": [
+      "$-4.60 \\times 10^5\\text{ J}$",
+      "$-1.52 \\times 10^5\\text{ J}$",
+      "$-3.57 \\times 10^5\\text{ J}$",
+      "$-2.55 \\times 10^5\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": ["stop", "kinetic energy", "net work"],
+    "explanation": "1) أول خطوة إلزامية هي تحويل السرعة من $\\text{km/hr}$ إلى $\\text{m/s}$ بالقسمة على $3.6$: $v_i = \\frac{95}{3.6} = 26.39\\text{ m/s}$.\n2) كلمة (stop = تتوقف) تعني $v_f = 0$. نطبق مبرهنة الشغل والطاقة:\n$$W_{\\text{net}} = \\frac{1}{2}m(v_f^2 - v_i^2) = 0 - \\frac{1}{2}(1026)(26.389)^2 = -3.572 \\times 10^5 \\approx -3.57 \\times 10^5\\text{ J}$$",
+    "whyWrong": [
+      "قيمة أكبر مقدارًا من الطاقة الحركية الابتدائية للسيارة.",
+      "قيمة أصغر بكثير من الطاقة الحركية الحقيقية للسيارة.",
+      "إجابة صحيحة: $W = -0.5 \\times 1026 \\times (95/3.6)^2 \\approx -3.57 \\times 10^5\\text{ J}$.",
+      "قيمة أقل مقدارًا من الطاقة الحركية الصحيحة للسيارة."
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  }
+]

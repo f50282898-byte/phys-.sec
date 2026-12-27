@@ -1,0 +1,1176 @@
+[
+  {
+    "id": "bank_ch4_01",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $8.0\\text{ kg}$ block rests on a rough horizontal floor ($\\mu_s = 0.50$, $\\mu_k = 0.30$). If a horizontal force of $28.0\\text{ N}$ is applied as shown, what is the friction force acting on the block? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$28.0\\text{ N}$",
+      "$40.0\\text{ N}$",
+      "$24.0\\text{ N}$",
+      "$80.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">8 kg</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 28.0 N</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_s = 0.50, mu_k = 0.30</text></svg>",
+    "keywords": [
+      "at rest",
+      "rough surface",
+      "coefficient of static friction"
+    ],
+    "explanation": "أول فحص إلزامي: نحسب أقصى احتكاك سكوني $f_{s,\\max} = \\mu_s mg = 0.50 \\times 8.0 \\times 10 = 40.0\\text{ N}$. نقارن مع القوة المطبقة $F = 28.0\\text{ N}$: بما أن $28.0 < 40.0$ فالجسم يبقى ساكنًا (at rest)، إذن قوة الاحتكاك تساوي القوة المطبقة بالضبط: $$f_s = F = 28.0\\text{ N}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا أقصى احتكاك سكوني $f_{s,\\max} = \\mu_s N = 40.0\\text{ N}$؛ الجسم لم يبلغ حد الانزلاق بعد.",
+      "هذا الاحتكاك الحركي $f_k = \\mu_k N = 24.0\\text{ N}$، لكن القوة أقل من $f_{s,\\max}$ فالجسم لا يتحرك أصلًا!",
+      "هذا مقدار القوة العمودية $N = mg = 80.0\\text{ N}$ وليس قوة الاحتكاك."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_02",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $12.0\\text{ kg}$ block rests on a rough horizontal floor ($\\mu_s = 0.45$, $\\mu_k = 0.25$). If a horizontal force of $36.0\\text{ N}$ is applied, what is the friction force acting on the block? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$54.0\\text{ N}$",
+      "$36.0\\text{ N}$",
+      "$30.0\\text{ N}$",
+      "$120.0\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "at rest",
+      "rough surface",
+      "coefficient of static friction"
+    ],
+    "explanation": "أول فحص إلزامي: نحسب أقصى احتكاك سكوني $f_{s,\\max} = \\mu_s mg = 0.45 \\times 12.0 \\times 10 = 54.0\\text{ N}$. نقارن مع القوة المطبقة $F = 36.0\\text{ N}$: بما أن $36.0 < 54.0$ فالجسم يبقى ساكنًا (at rest)، إذن قوة الاحتكاك تساوي القوة المطبقة بالضبط: $$f_s = F = 36.0\\text{ N}$$",
+    "whyWrong": [
+      "هذا أقصى احتكاك سكوني $f_{s,\\max} = \\mu_s N = 54.0\\text{ N}$؛ الجسم لم يبلغ حد الانزلاق بعد.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا الاحتكاك الحركي $f_k = \\mu_k N = 30.0\\text{ N}$، لكن القوة أقل من $f_{s,\\max}$ فالجسم لا يتحرك أصلًا!",
+      "هذا مقدار القوة العمودية $N = mg = 120.0\\text{ N}$ وليس قوة الاحتكاك."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_03",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5.0\\text{ kg}$ block rests on a rough horizontal floor ($\\mu_s = 0.60$, $\\mu_k = 0.35$). If a horizontal force of $19.6\\text{ N}$ is applied as shown, what is the friction force acting on the block? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$29.4\\text{ N}$",
+      "$17.1\\text{ N}$",
+      "$19.6\\text{ N}$",
+      "$49.0\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">5 kg</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 19.6 N</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_s = 0.60, mu_k = 0.35</text></svg>",
+    "keywords": [
+      "at rest",
+      "rough surface",
+      "coefficient of static friction"
+    ],
+    "explanation": "أول فحص إلزامي: نحسب أقصى احتكاك سكوني $f_{s,\\max} = \\mu_s mg = 0.60 \\times 5.0 \\times 9.8 = 29.4\\text{ N}$. نقارن مع القوة المطبقة $F = 19.6\\text{ N}$: بما أن $19.6 < 29.4$ فالجسم يبقى ساكنًا (at rest)، إذن قوة الاحتكاك تساوي القوة المطبقة بالضبط: $$f_s = F = 19.6\\text{ N}$$",
+    "whyWrong": [
+      "هذا أقصى احتكاك سكوني $f_{s,\\max} = \\mu_s N = 29.4\\text{ N}$؛ الجسم لم يبلغ حد الانزلاق بعد.",
+      "هذا الاحتكاك الحركي $f_k = \\mu_k N = 17.1\\text{ N}$، لكن القوة أقل من $f_{s,\\max}$ فالجسم لا يتحرك أصلًا!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا مقدار القوة العمودية $N = mg = 49.0\\text{ N}$ وليس قوة الاحتكاك."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_04",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5.0\\text{ kg}$ block initially at rest on a rough horizontal floor ($\\mu_s = 0.40$, $\\mu_k = 0.25$) is pushed horizontally with $F = 30.0\\text{ N}$. What is the friction force acting on the block? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$30.0\\text{ N}$",
+      "$20.0\\text{ N}$",
+      "$17.5\\text{ N}$",
+      "$12.5\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "نفحص أولًا أقصى احتكاك سكوني: $f_{s,\\max} = \\mu_s mg = 0.40 \\times 5.0 \\times 10 = 20.0\\text{ N}$. وبما أن القوة المطبقة $30.0\\text{ N} > 20.0\\text{ N}$ فإن الجسم يتحرك فورًا، فيصبح الاحتكاك حركيًا: $$f_k = \\mu_k mg = 0.25 \\times 5.0 \\times 10 = 12.5\\text{ N}$$",
+    "whyWrong": [
+      "القوة المطبقة أكبر من $f_{s,\\max}$، إذن الجسم تحرك ولا يساوي الاحتكاك القوة المطبقة!",
+      "هذا أقصى احتكاك سكوني $f_{s,\\max} = 20.0\\text{ N}$، وبما أن الجسم انزلق نستخدم $\\mu_k$ لا $\\mu_s$.",
+      "هذه القوة المحصلة $(F - f_k)$ وليست قوة الاحتكاك نفسها.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_05",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $10.0\\text{ kg}$ crate initially at rest on a rough floor ($\\mu_s = 0.50$, $\\mu_k = 0.30$) is pulled horizontally by $F = 70.0\\text{ N}$. Find the acceleration of the crate. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$4.00\\text{ m/s}^2$",
+      "$2.00\\text{ m/s}^2$",
+      "$7.00\\text{ m/s}^2$",
+      "$10.00\\text{ m/s}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">10 kg</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 70 N</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_s=0.50, mu_k=0.30</text></svg>",
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "أولًا: $f_{s,\\max} = 0.50 \\times 100 = 50.0\\text{ N} < 70.0\\text{ N}$، إذن الجسم ينزلق ونستخدم الاحتكاك الحركي $f_k = 0.30 \\times 100 = 30.0\\text{ N}$.\nثانيًا: $$a = \\frac{F - f_k}{m} = \\frac{70.0 - 30.0}{10.0} = 4.00\\text{ m/s}^2$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج طرح $f_{s,\\max}$ بدل $f_k$! أثناء الحركة نستخدم معامل الاحتكاك الحركي $\\mu_k$.",
+      "هذا ناتج إهمال قوة الاحتكاك الحركي ($F/m$).",
+      "هذا ناتج جمع الاحتكاك مع القوة بدل طرحه!"
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_06",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $75\\text{ N}$ box rests on a flat horizontal surface as shown. It is on the verge of motion when a horizontal force of $27\\text{ N}$ is applied. What is $\\mu_s$?",
+    "options": [
+      "$2.78$",
+      "$0.36$",
+      "$0.18$",
+      "$0.51$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">w = 75 N</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 27 N</text></svg>",
+    "keywords": [
+      "on the verge of motion",
+      "coefficient of static friction"
+    ],
+    "explanation": "عند لحظة بدء الحركة (on the verge of motion) يكون $F = f_{s,\\max} = \\mu_s N$. وبما أن الوزن معطى جاهزًا ($N = w = 75\\text{ N}$):\n$$\\mu_s = \\frac{27}{75} = 0.36$$",
+    "whyWrong": [
+      "هذا مقلوب معامل الاحتكاك ($N / f_{s,\\max}$) بالخطأ!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "قيمة تساوي نصف معامل الاحتكاك السكوني الحقيقي.",
+      "قيمة أكبر من النسبة الصحيحة $F_{\\text{start}} / w$."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_07",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $120\\text{ N}$ box rests on a flat horizontal surface. It is on the verge of motion when a horizontal force of $42\\text{ N}$ is applied. What is $\\mu_s$?",
+    "options": [
+      "$2.86$",
+      "$0.17$",
+      "$0.35$",
+      "$0.50$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "on the verge of motion",
+      "coefficient of static friction"
+    ],
+    "explanation": "عند لحظة بدء الحركة (on the verge of motion) يكون $F = f_{s,\\max} = \\mu_s N$. وبما أن الوزن معطى جاهزًا ($N = w = 120\\text{ N}$):\n$$\\mu_s = \\frac{42}{120} = 0.35$$",
+    "whyWrong": [
+      "هذا مقلوب معامل الاحتكاك ($N / f_{s,\\max}$) بالخطأ!",
+      "قيمة تساوي نصف معامل الاحتكاك السكوني الحقيقي.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "قيمة أكبر من النسبة الصحيحة $F_{\\text{start}} / w$."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_08",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A block rests on an inclined plane as shown with $\\mu_s = 0.40$. At what angle $\\theta$ above the horizontal does the block start slipping?",
+    "options": [
+      "$23.6^\\circ$",
+      "$66.4^\\circ$",
+      "$21.8^\\circ$",
+      "$68.2^\\circ$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">θ°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m</text></g><text x=\"200\" y=\"178\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">starts slipping at mu_s = 0.40</text></svg>",
+    "keywords": [
+      "incline",
+      "starts slipping",
+      "coefficient of static friction"
+    ],
+    "explanation": "عند بدء الانزلاق وحدَه على السطح المائل: $mg\\sin\\theta = \\mu_s mg\\cos\\theta \\implies \\tan\\theta = \\mu_s = 0.40$. إذن:\n$$\\theta = \\tan^{-1}(0.40) = 21.8^\\circ$$",
+    "whyWrong": [
+      "هذا ناتج $\\sin^{-1}(\\mu_s)$ بدل $\\tan^{-1}(\\mu_s)$!",
+      "هذا ناتج $\\cos^{-1}(\\mu_s)$ بدل $\\tan^{-1}(\\mu_s)$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج قلب النسبة $\\tan^{-1}(1/\\mu_s)$ بعد تبديل $\\sin$ و$\\cos$!"
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_09",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ kg}$ block on an incline just starts slipping when the incline angle reaches $\\theta = 26.6^\\circ$. What is the coefficient of static friction $\\mu_s$?",
+    "options": [
+      "$0.45$",
+      "$0.89$",
+      "$2.00$",
+      "$0.50$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "incline",
+      "starts slipping",
+      "coefficient of static friction"
+    ],
+    "explanation": "بتساوي القوة الموازية للوزن مع أقصى احتكاك سكوني تُختصر الكتلة و$g$:\n$$\\mu_s = \\tan\\theta = \\tan(26.6^\\circ) = 0.50$$",
+    "whyWrong": [
+      "هذا ناتج $\\sin\\theta$ بدل $\\tan\\theta$!",
+      "هذا ناتج $\\cos\\theta$ بدل $\\tan\\theta$!",
+      "هذا مقلوب الظل $1/\\tan\\theta$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_10",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A block rests on an inclined plane as shown with $\\mu_s = 0.65$. At what angle $\\theta$ above the horizontal does the block start slipping?",
+    "options": [
+      "$33.0^\\circ$",
+      "$40.5^\\circ$",
+      "$49.5^\\circ$",
+      "$57.0^\\circ$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">θ°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m</text></g><text x=\"200\" y=\"178\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">starts slipping at mu_s = 0.65</text></svg>",
+    "keywords": [
+      "incline",
+      "starts slipping",
+      "coefficient of static friction"
+    ],
+    "explanation": "عند بدء الانزلاق وحدَه على السطح المائل: $mg\\sin\\theta = \\mu_s mg\\cos\\theta \\implies \\tan\\theta = \\mu_s = 0.65$. إذن:\n$$\\theta = \\tan^{-1}(0.65) = 33.0^\\circ$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج $\\sin^{-1}(\\mu_s)$ بدل $\\tan^{-1}(\\mu_s)$!",
+      "هذا ناتج $\\cos^{-1}(\\mu_s)$ بدل $\\tan^{-1}(\\mu_s)$!",
+      "هذا ناتج قلب النسبة $\\tan^{-1}(1/\\mu_s)$ بعد تبديل $\\sin$ و$\\cos$!"
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_11",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram below, a $6\\text{ kg}$ block stays at rest on a $\\theta = 30^\\circ$ rough incline under an upward force $F = 42.0\\text{ N}$ parallel to the incline. Find the magnitude of the static friction force. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$12.00\\text{ N}$",
+      "$72.00\\text{ N}$",
+      "$9.96\\text{ N}$",
+      "$30.00\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">6 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 42.0 N</text></g></svg>",
+    "keywords": [
+      "at rest",
+      "incline"
+    ],
+    "explanation": "بما أن الجسم ساكن (at rest) فإن محصلة القوى بموازاة السطح صفر. نحسب مركّبة الوزن الموازية: $mg\\sin 30^\\circ = 6 \\times 10 \\times \\sin 30^\\circ = 30.00\\text{ N}$. وبما أن الفرق بين $F = 42.0\\text{ N}$ و$mg\\sin 30^\\circ$ يعوّضه الاحتكاك السكوني (للأسفل بموازاة السطح): $$f_s = |42.0 - 30.00| = 12.00\\text{ N}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج جمع $F$ و$mg\\sin\\theta$ بدل طرحهما، رغم أنهما متعاكستان!",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ للمركبة الموازية للسطح!",
+      "هذا مقدار $mg\\sin\\theta$ وحدها دون مقارنتها مع القوة $F$."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_12",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram below, a $12\\text{ kg}$ block stays at rest on a $\\theta = 30^\\circ$ rough incline under an upward force $F = 79.0\\text{ N}$ parallel to the incline. Find the magnitude of the static friction force. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$139.00\\text{ N}$",
+      "$19.00\\text{ N}$",
+      "$24.92\\text{ N}$",
+      "$60.00\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">12 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 79.0 N</text></g></svg>",
+    "keywords": [
+      "at rest",
+      "incline"
+    ],
+    "explanation": "بما أن الجسم ساكن (at rest) فإن محصلة القوى بموازاة السطح صفر. نحسب مركّبة الوزن الموازية: $mg\\sin 30^\\circ = 12 \\times 10 \\times \\sin 30^\\circ = 60.00\\text{ N}$. وبما أن الفرق بين $F = 79.0\\text{ N}$ و$mg\\sin 30^\\circ$ يعوّضه الاحتكاك السكوني (للأسفل بموازاة السطح): $$f_s = |79.0 - 60.00| = 19.00\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج جمع $F$ و$mg\\sin\\theta$ بدل طرحهما، رغم أنهما متعاكستان!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ للمركبة الموازية للسطح!",
+      "هذا مقدار $mg\\sin\\theta$ وحدها دون مقارنتها مع القوة $F$."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_13",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram below, a $10\\text{ kg}$ block stays at rest on a $\\theta = 30^\\circ$ rough incline under an upward force $F = 38.0\\text{ N}$ parallel to the incline. Find the magnitude of the static friction force. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$88.00\\text{ N}$",
+      "$48.60\\text{ N}$",
+      "$12.00\\text{ N}$",
+      "$50.00\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">10 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 38.0 N</text></g></svg>",
+    "keywords": [
+      "at rest",
+      "incline"
+    ],
+    "explanation": "بما أن الجسم ساكن (at rest) فإن محصلة القوى بموازاة السطح صفر. نحسب مركّبة الوزن الموازية: $mg\\sin 30^\\circ = 10 \\times 10 \\times \\sin 30^\\circ = 50.00\\text{ N}$. وبما أن الفرق بين $F = 38.0\\text{ N}$ و$mg\\sin 30^\\circ$ يعوّضه الاحتكاك السكوني (للأعلى بموازاة السطح): $$f_s = |38.0 - 50.00| = 12.00\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج جمع $F$ و$mg\\sin\\theta$ بدل طرحهما، رغم أنهما متعاكستان!",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ للمركبة الموازية للسطح!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا مقدار $mg\\sin\\theta$ وحدها دون مقارنتها مع القوة $F$."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_14",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram below, a $8\\text{ kg}$ block stays at rest on a $\\theta = 37^\\circ$ rough incline under an upward force $F = 65.0\\text{ N}$ parallel to the incline. Find the magnitude of the static friction force. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$113.15\\text{ N}$",
+      "$1.11\\text{ N}$",
+      "$48.15\\text{ N}$",
+      "$16.85\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">37°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">8 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 65.0 N</text></g></svg>",
+    "keywords": [
+      "at rest",
+      "incline"
+    ],
+    "explanation": "بما أن الجسم ساكن (at rest) فإن محصلة القوى بموازاة السطح صفر. نحسب مركّبة الوزن الموازية: $mg\\sin 37^\\circ = 8 \\times 10 \\times \\sin 37^\\circ = 48.15\\text{ N}$. وبما أن الفرق بين $F = 65.0\\text{ N}$ و$mg\\sin 37^\\circ$ يعوّضه الاحتكاك السكوني (للأسفل بموازاة السطح): $$f_s = |65.0 - 48.15| = 16.85\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج جمع $F$ و$mg\\sin\\theta$ بدل طرحهما، رغم أنهما متعاكستان!",
+      "هذا ناتج استخدام $\\cos 37^\\circ$ بدل $\\sin 37^\\circ$ للمركبة الموازية للسطح!",
+      "هذا مقدار $mg\\sin\\theta$ وحدها دون مقارنتها مع القوة $F$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_15",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the diagram below, a $5\\text{ kg}$ block stays at rest on a $\\theta = 30^\\circ$ rough incline under an upward force $F = 36.5\\text{ N}$ parallel to the incline. Find the magnitude of the static friction force. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$12.00\\text{ N}$",
+      "$61.00\\text{ N}$",
+      "$5.94\\text{ N}$",
+      "$24.50\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">5 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 36.5 N</text></g></svg>",
+    "keywords": [
+      "at rest",
+      "incline"
+    ],
+    "explanation": "بما أن الجسم ساكن (at rest) فإن محصلة القوى بموازاة السطح صفر. نحسب مركّبة الوزن الموازية: $mg\\sin 30^\\circ = 5 \\times 9.8 \\times \\sin 30^\\circ = 24.50\\text{ N}$. وبما أن الفرق بين $F = 36.5\\text{ N}$ و$mg\\sin 30^\\circ$ يعوّضه الاحتكاك السكوني (للأسفل بموازاة السطح): $$f_s = |36.5 - 24.50| = 12.00\\text{ N}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج جمع $F$ و$mg\\sin\\theta$ بدل طرحهما، رغم أنهما متعاكستان!",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ للمركبة الموازية للسطح!",
+      "هذا مقدار $mg\\sin\\theta$ وحدها دون مقارنتها مع القوة $F$."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_16",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A horizontal force of $45.0\\text{ N}$ slides a $18\\text{ kg}$ block across a horizontal floor as shown at constant velocity. What is $\\mu_k$? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$2.50$",
+      "$0.25$",
+      "$0.50$",
+      "$0.12$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">18 kg</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 45.0 N</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">constant velocity</text></svg>",
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "سرعة ثابتة (constant velocity) تعني $a = 0$ أي $f_k = F = 45.0\\text{ N}$. والقوة العمودية $N = mg = 18 \\times 10 = 180\\text{ N}$. إذن:\n$$\\mu_k = \\frac{f_k}{N} = \\frac{45.0}{180} = 0.25$$",
+    "whyWrong": [
+      "هذا ناتج نسيان ضرب الكتلة في $g = 10$ عند حساب القوة العمودية!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "قيمة مضاعفة عن معامل الاحتكاك الحقيقي.",
+      "قيمة تساوي نصف معامل الاحتكاك الحقيقي."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_17",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A horizontal force of $62.5\\text{ N}$ slides a $25\\text{ kg}$ block across a horizontal floor at constant velocity. What is $\\mu_k$? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$2.50$",
+      "$0.50$",
+      "$0.25$",
+      "$0.12$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "سرعة ثابتة (constant velocity) تعني $a = 0$ أي $f_k = F = 62.5\\text{ N}$. والقوة العمودية $N = mg = 25 \\times 10 = 250\\text{ N}$. إذن:\n$$\\mu_k = \\frac{f_k}{N} = \\frac{62.5}{250} = 0.25$$",
+    "whyWrong": [
+      "هذا ناتج نسيان ضرب الكتلة في $g = 10$ عند حساب القوة العمودية!",
+      "قيمة مضاعفة عن معامل الاحتكاك الحقيقي.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "قيمة تساوي نصف معامل الاحتكاك الحقيقي."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_18",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the figure shown, a $12\\text{ kg}$ box is pulled at constant velocity across a horizontal floor with $\\mu_k = 0.35$. What horizontal force $F$ is required? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$120.0\\text{ N}$",
+      "$4.2\\text{ N}$",
+      "$63.0\\text{ N}$",
+      "$42.0\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">12 kg</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = ?</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_k = 0.35</text></svg>",
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "بما أن الحركة بسرعة ثابتة ($a = 0$) فإن القوة المطلوبة تساوي الاحتكاك الحركي:\n$$F = f_k = \\mu_k m g = 0.35 \\times 12 \\times 10 = 42.0\\text{ N}$$",
+    "whyWrong": [
+      "هذا وزن الجسم $mg$ وليس قوة السحب اللازمة ضد الاحتكاك.",
+      "هذا ناتج نسيان ضرب الكتلة في $g = 10$!",
+      "قيمة أكبر من الاحتكاك الحركي؛ ستؤدي إلى تسارع لا سرعة ثابتة.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_19",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A horizontal force of $49.0\\text{ N}$ moves a block at constant velocity across a floor where $\\mu_k = 0.25$. Find the mass of the block. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$20.0\\text{ kg}$",
+      "$19.6\\text{ kg}$",
+      "$10.0\\text{ kg}$",
+      "$5.0\\text{ kg}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "من تساوي القوة مع الاحتكاك الحركي ($F = \\mu_k mg$):\n$$m = \\frac{F}{\\mu_k g} = \\frac{49.0}{0.25 \\times 9.8} = 20.0\\text{ kg}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا الناتج لو استخدمت $g = 10$ بدل $g = 9.8$ المعطاة في السؤال!",
+      "نصف الكتلة الحقيقية.",
+      "هذا ناتج نسيان القسمة على معامل الاحتكاك $\\mu_k$!"
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_20",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $6\\text{ kg}$ block moves at constant velocity across a horizontal floor when pulled by $F = 30\\text{ N}$ at $\\theta = 37^\\circ$ above the horizontal as shown. Find $\\mu_k$. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.57$",
+      "$0.40$",
+      "$0.31$",
+      "$0.43$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"72\" width=\"76\" height=\"48\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">6 kg</text><line x1=\"151\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"151\" y1=\"90\" x2=\"245\" y2=\"38\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255,32 241,34 247,44\" fill=\"#0284C7\"/><path d=\"M 196,90 A 45,45 0 0 0 190,68\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">37°</text><text x=\"255\" y=\"25\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 30 N</text></svg>",
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "السحب للأعلى يخفف الضغط على الأرض فتصبح القوة العمودية $N = mg - F\\sin 37^\\circ = 60.0 - 18.05 = 41.95\\text{ N}$. وبما أن السرعة ثابتة: $f_k = F\\cos 37^\\circ = 23.96\\text{ N}$. إذن:\n$$\\mu_k = \\frac{23.96}{41.95} = 0.57$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج افتراض $N = mg$ دون طرح المركبة الرأسية $F\\sin\\theta$!",
+      "هذا ناتج جمع $F\\sin\\theta$ في المقام كأنه دفع للأسفل بدل سحب للأعلى!",
+      "هذا ناتج تبديل $\\sin\\theta$ مكان $\\cos\\theta$ في البسط!"
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_21",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $8\\text{ kg}$ block moves at constant velocity across a horizontal floor when pulled by $F = 50\\text{ N}$ at $\\theta = 53^\\circ$ above the horizontal as shown. Find $\\mu_k$. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.38$",
+      "$0.75$",
+      "$0.25$",
+      "$1.00$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"72\" width=\"76\" height=\"48\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">8 kg</text><line x1=\"151\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"151\" y1=\"90\" x2=\"245\" y2=\"38\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255,32 241,34 247,44\" fill=\"#0284C7\"/><path d=\"M 196,90 A 45,45 0 0 0 190,68\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">53°</text><text x=\"255\" y=\"25\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 50 N</text></svg>",
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "السحب للأعلى يخفف الضغط على الأرض فتصبح القوة العمودية $N = mg - F\\sin 53^\\circ = 80.0 - 39.93 = 40.07\\text{ N}$. وبما أن السرعة ثابتة: $f_k = F\\cos 53^\\circ = 30.09\\text{ N}$. إذن:\n$$\\mu_k = \\frac{30.09}{40.07} = 0.75$$",
+    "whyWrong": [
+      "هذا ناتج افتراض $N = mg$ دون طرح المركبة الرأسية $F\\sin\\theta$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج جمع $F\\sin\\theta$ في المقام كأنه دفع للأسفل بدل سحب للأعلى!",
+      "هذا ناتج تبديل $\\sin\\theta$ مكان $\\cos\\theta$ في البسط!"
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_22",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $10\\text{ kg}$ block moves at constant velocity across a horizontal floor when pulled by $F = 40\\text{ N}$ at $\\theta = 30^\\circ$ above the horizontal. Find $\\mu_k$. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$0.35$",
+      "$0.29$",
+      "$0.44$",
+      "$0.26$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "السحب للأعلى يخفف الضغط على الأرض فتصبح القوة العمودية $N = mg - F\\sin 30^\\circ = 98.0 - 20.00 = 78.00\\text{ N}$. وبما أن السرعة ثابتة: $f_k = F\\cos 30^\\circ = 34.64\\text{ N}$. إذن:\n$$\\mu_k = \\frac{34.64}{78.00} = 0.44$$",
+    "whyWrong": [
+      "هذا ناتج افتراض $N = mg$ دون طرح المركبة الرأسية $F\\sin\\theta$!",
+      "هذا ناتج جمع $F\\sin\\theta$ في المقام كأنه دفع للأسفل بدل سحب للأعلى!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج تبديل $\\sin\\theta$ مكان $\\cos\\theta$ في البسط!"
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_23",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $10\\text{ kg}$ crate is pulled along a rough horizontal floor ($\\mu_k = 0.25$) by $F = 60\\text{ N}$ at $\\theta = 37^\\circ$ above the horizontal as shown. What is its horizontal acceleration? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$2.29\\text{ m/s}^2$",
+      "$4.79\\text{ m/s}^2$",
+      "$1.39\\text{ m/s}^2$",
+      "$3.19\\text{ m/s}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"72\" width=\"76\" height=\"48\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">10 kg</text><line x1=\"151\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"151\" y1=\"90\" x2=\"245\" y2=\"38\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255,32 241,34 247,44\" fill=\"#0284C7\"/><path d=\"M 196,90 A 45,45 0 0 0 190,68\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">37°</text><text x=\"255\" y=\"25\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 60 N</text></svg>",
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "1) $N = mg - F\\sin 37^\\circ = 100 - 36.11 = 63.89\\text{ N}$.\n2) $f_k = \\mu_k N = 0.25 \\times 63.89 = 15.97\\text{ N}$.\n3) قانون نيوتن الثاني أفقيًا: $$a = \\frac{F\\cos 37^\\circ - f_k}{m} = \\frac{47.92 - 15.97}{10} = 3.19\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا ناتج إهمال $F\\sin\\theta$ عند حساب $N$!",
+      "هذا ناتج تجاهل قوة الاحتكاك بالكامل.",
+      "هذا ناتج زيادة $N$ بالجمع بدل إنقاصها بالطرح أثناء السحب للأعلى.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_24",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5\\text{ kg}$ crate is pulled along a rough horizontal floor ($\\mu_k = 0.30$) by $F = 40\\text{ N}$ at $\\theta = 53^\\circ$ above the horizontal as shown. What is its horizontal acceleration? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.73\\text{ m/s}^2$",
+      "$1.81\\text{ m/s}^2$",
+      "$4.81\\text{ m/s}^2$",
+      "$-0.10\\text{ m/s}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"72\" width=\"76\" height=\"48\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"113\" y=\"101\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">5 kg</text><line x1=\"151\" y1=\"90\" x2=\"265\" y2=\"90\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"151\" y1=\"90\" x2=\"245\" y2=\"38\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"255,32 241,34 247,44\" fill=\"#0284C7\"/><path d=\"M 196,90 A 45,45 0 0 0 190,68\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"208\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">53°</text><text x=\"255\" y=\"25\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 40 N</text></svg>",
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "1) $N = mg - F\\sin 53^\\circ = 50 - 31.95 = 18.05\\text{ N}$.\n2) $f_k = \\mu_k N = 0.30 \\times 18.05 = 5.42\\text{ N}$.\n3) قانون نيوتن الثاني أفقيًا: $$a = \\frac{F\\cos 53^\\circ - f_k}{m} = \\frac{24.07 - 5.42}{5} = 3.73\\text{ m/s}^2$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج إهمال $F\\sin\\theta$ عند حساب $N$!",
+      "هذا ناتج تجاهل قوة الاحتكاك بالكامل.",
+      "هذا ناتج زيادة $N$ بالجمع بدل إنقاصها بالطرح أثناء السحب للأعلى."
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_25",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $400\\text{ N}$ crate is pushed at constant velocity by a force $F = 200\\text{ N}$ directed $30^\\circ$ below the horizontal as shown. Find $\\mu_k$.",
+    "options": [
+      "$0.346$",
+      "$0.433$",
+      "$0.577$",
+      "$0.200$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"122\" x2=\"335\" y2=\"122\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"195\" y=\"72\" width=\"76\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"233\" y=\"102\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">w = 400 N</text><line x1=\"95\" y1=\"84\" x2=\"195\" y2=\"84\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"102\" y1=\"36\" x2=\"186\" y2=\"80\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"195,84 182,84 187,74\" fill=\"#0284C7\"/><path d=\"M 142,84 A 45,45 0 0 1 146,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"122\" y=\"76\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30°</text><text x=\"92\" y=\"28\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 200 N</text></svg>",
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "الدفع للأسفل يضغط الصندوق داخل الأرض فتزداد القوة العمودية: $N = mg + F\\sin 30^\\circ = 400 + 100.00 = 500.00\\text{ N}$. وعند سرعة ثابتة: $f_k = F\\cos 30^\\circ = 173.21\\text{ N}$. إذن:\n$$\\mu_k = \\frac{173.21}{500.00} = 0.346$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج افتراض $N = mg$ دون جمع $F\\sin\\theta$!",
+      "هذا ناتج طرح $F\\sin\\theta$ بدل جمعها في المقام (كأنه سحب للأعلى لا دفع للأسفل)!",
+      "هذا ناتج وضع $\\sin\\theta$ في البسط بدل $\\cos\\theta$!"
+    ],
+    "lessonSlideRef": "ch4_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_26",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $20\\text{ kg}$ crate is pushed at constant velocity by a force $F = 100\\text{ N}$ directed $37^\\circ$ below the horizontal. Find $\\mu_k$. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$0.399$",
+      "$0.307$",
+      "$0.571$",
+      "$0.231$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "الدفع للأسفل يضغط الصندوق داخل الأرض فتزداد القوة العمودية: $N = mg + F\\sin 37^\\circ = 200 + 60.18 = 260.18\\text{ N}$. وعند سرعة ثابتة: $f_k = F\\cos 37^\\circ = 79.86\\text{ N}$. إذن:\n$$\\mu_k = \\frac{79.86}{260.18} = 0.307$$",
+    "whyWrong": [
+      "هذا ناتج افتراض $N = mg$ دون جمع $F\\sin\\theta$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج طرح $F\\sin\\theta$ بدل جمعها في المقام (كأنه سحب للأعلى لا دفع للأسفل)!",
+      "هذا ناتج وضع $\\sin\\theta$ في البسط بدل $\\cos\\theta$!"
+    ],
+    "lessonSlideRef": "ch4_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_27",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $10\\text{ kg}$ box on a rough horizontal floor ($\\mu_k = 0.20$) is pushed by $F = 80\\text{ N}$ directed $30^\\circ$ below the horizontal as shown. Find its acceleration. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$4.93\\text{ m/s}^2$",
+      "$5.73\\text{ m/s}^2$",
+      "$4.13\\text{ m/s}^2$",
+      "$6.93\\text{ m/s}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"122\" x2=\"335\" y2=\"122\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"195\" y=\"72\" width=\"76\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"233\" y=\"102\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">10 kg</text><line x1=\"95\" y1=\"84\" x2=\"195\" y2=\"84\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><line x1=\"102\" y1=\"36\" x2=\"186\" y2=\"80\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"195,84 182,84 187,74\" fill=\"#0284C7\"/><path d=\"M 142,84 A 45,45 0 0 1 146,62\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"122\" y=\"76\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30°</text><text x=\"92\" y=\"28\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 80 N</text></svg>",
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "1) القوة العمودية تزيد: $N = mg + F\\sin 30^\\circ = 100 + 40.0 = 140.0\\text{ N}$.\n2) الاحتكاك: $f_k = 0.20 \\times 140.0 = 28.00\\text{ N}$.\n3) التسارع: $$a = \\frac{F\\cos 30^\\circ - f_k}{m} = \\frac{69.28 - 28.00}{10} = 4.13\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا ناتج نسيان إضافة $F\\sin\\theta$ إلى القوة العمودية $N$!",
+      "هذا ناتج طرح $F\\sin\\theta$ بدل جمعها في $N$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج تجاهل الاحتكاك بالكامل."
+    ],
+    "lessonSlideRef": "ch4_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_28",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $600\\text{ N}$ crate is pushed at constant velocity by a force $F = 250\\text{ N}$ directed $37^\\circ$ below the horizontal. Find $\\mu_k$.",
+    "options": [
+      "$0.333$",
+      "$0.444$",
+      "$0.200$",
+      "$0.266$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "الدفع للأسفل يضغط الصندوق داخل الأرض فتزداد القوة العمودية: $N = mg + F\\sin 37^\\circ = 600 + 150.45 = 750.45\\text{ N}$. وعند سرعة ثابتة: $f_k = F\\cos 37^\\circ = 199.66\\text{ N}$. إذن:\n$$\\mu_k = \\frac{199.66}{750.45} = 0.266$$",
+    "whyWrong": [
+      "هذا ناتج افتراض $N = mg$ دون جمع $F\\sin\\theta$!",
+      "هذا ناتج طرح $F\\sin\\theta$ بدل جمعها في المقام (كأنه سحب للأعلى لا دفع للأسفل)!",
+      "هذا ناتج وضع $\\sin\\theta$ في البسط بدل $\\cos\\theta$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_29",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What horizontal force $F$ is required to accelerate a $8.0\\text{ kg}$ block at $2.5\\text{ m/s}^2$ across a rough horizontal floor where $\\mu_k = 0.30$? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$44.00\\text{ N}$",
+      "$20.00\\text{ N}$",
+      "$24.00\\text{ N}$",
+      "$-4.00\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "من قانون نيوتن الثاني: $F - f_k = ma \\implies F = ma + \\mu_k mg$.\n$$F = (8.0)(2.5) + (0.30)(8.0)(10) = 20.00 + 24.00 = 44.00\\text{ N}$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج $ma$ وحدها مع نسيان إضافة قوة الاحتكاك $f_k$!",
+      "هذه قوة الاحتكاك $f_k$ وحدها (تكفي لسرعة ثابتة لا لتسارع).",
+      "لا يصح طرح الاحتكاك؛ القوة الدافعة يجب أن تتغلب على الاحتكاك وتصنع التسارع معًا."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_30",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What horizontal force $F$ is required to accelerate a $6.0\\text{ kg}$ block at $3.0\\text{ m/s}^2$ across a rough horizontal floor where $\\mu_k = 0.25$? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$18.00\\text{ N}$",
+      "$32.70\\text{ N}$",
+      "$14.70\\text{ N}$",
+      "$3.30\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "من قانون نيوتن الثاني: $F - f_k = ma \\implies F = ma + \\mu_k mg$.\n$$F = (6.0)(3.0) + (0.25)(6.0)(9.8) = 18.00 + 14.70 = 32.70\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج $ma$ وحدها مع نسيان إضافة قوة الاحتكاك $f_k$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذه قوة الاحتكاك $f_k$ وحدها (تكفي لسرعة ثابتة لا لتسارع).",
+      "لا يصح طرح الاحتكاك؛ القوة الدافعة يجب أن تتغلب على الاحتكاك وتصنع التسارع معًا."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_31",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5.0\\text{ kg}$ block slides down a $37^\\circ$ rough incline as shown with $\\mu_k = 0.25$. Find the magnitude of its acceleration. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$6.02\\text{ m/s}^2$",
+      "$8.01\\text{ m/s}^2$",
+      "$4.02\\text{ m/s}^2$",
+      "$6.48\\text{ m/s}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">37°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m</text></g><text x=\"200\" y=\"178\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">sliding down, mu_k = 0.25</text></svg>",
+    "keywords": [
+      "incline",
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "عند الانزلاق للأسفل يكون الوزن الموازي للأسفل والاحتكاك للأعلى، وتُختصر الكتلة:\n$$a = g(\\sin 37^\\circ - \\mu_k\\cos 37^\\circ) = 10(0.6018 - 0.25 \\times 0.7986) = 4.02\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا تسارع السطح الأملس $g\\sin\\theta$ مع تجاهل الاحتكاك!",
+      "هذا ناتج جمع الاحتكاك بدل طرحه؛ أثناء النزول الاحتكاك للأعلى فيُطرح.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج تبديل $\\sin$ و$\\cos$ على السطح المائل!"
+    ],
+    "lessonSlideRef": "ch4_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_32",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5.0\\text{ kg}$ block slides down a $30^\\circ$ rough incline with $\\mu_k = 0.15$. Find the magnitude of its acceleration. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$4.90\\text{ m/s}^2$",
+      "$6.17\\text{ m/s}^2$",
+      "$7.75\\text{ m/s}^2$",
+      "$3.63\\text{ m/s}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "incline",
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "عند الانزلاق للأسفل يكون الوزن الموازي للأسفل والاحتكاك للأعلى، وتُختصر الكتلة:\n$$a = g(\\sin 30^\\circ - \\mu_k\\cos 30^\\circ) = 9.8(0.5000 - 0.15 \\times 0.8660) = 3.63\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا تسارع السطح الأملس $g\\sin\\theta$ مع تجاهل الاحتكاك!",
+      "هذا ناتج جمع الاحتكاك بدل طرحه؛ أثناء النزول الاحتكاك للأعلى فيُطرح.",
+      "هذا ناتج تبديل $\\sin$ و$\\cos$ على السطح المائل!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_33",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ kg}$ block is launched up a $30^\\circ$ rough incline as shown where $\\mu_k = 0.20$. What is the magnitude of its deceleration while sliding upward? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$6.73\\text{ m/s}^2$",
+      "$3.27\\text{ m/s}^2$",
+      "$5.00\\text{ m/s}^2$",
+      "$1.73\\text{ m/s}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">4 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v (up)</text></g><text x=\"200\" y=\"178\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">sliding UP, mu_k = 0.20</text></svg>",
+    "keywords": [
+      "incline",
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "انتبه لاتجاه الاحتكاك! لأن الجسم يصعد **للأعلى** على المنحدر، فالاحتكاك الحركي يعاكس الحركة فيتجه **للأسفل** بنفس اتجاه $mg\\sin\\theta$. إذن:\n$$a = g(\\sin 30^\\circ + \\mu_k\\cos 30^\\circ) = 10(0.5000 + 0.20 \\times 0.8660) = 6.73\\text{ m/s}^2$$",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "فخ الاتجاه! عند الصعود للأعلى يكون الاحتكاك للأسفل **مع** $mg\\sin\\theta$ فتُجمع القوتان لا تُطرحان!",
+      "هذا تباطؤ السطح الأملس $g\\sin\\theta$ مع إهمال الاحتكاك.",
+      "هذا أثر الاحتكاك وحده دون مركّبة الوزن $g\\sin\\theta$."
+    ],
+    "lessonSlideRef": "ch4_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_34",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ kg}$ block is launched up a $37^\\circ$ rough incline where $\\mu_k = 0.25$. What is the magnitude of its deceleration while sliding upward? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$4.02\\text{ m/s}^2$",
+      "$8.01\\text{ m/s}^2$",
+      "$6.02\\text{ m/s}^2$",
+      "$2.00\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "incline",
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "انتبه لاتجاه الاحتكاك! لأن الجسم يصعد **للأعلى** على المنحدر، فالاحتكاك الحركي يعاكس الحركة فيتجه **للأسفل** بنفس اتجاه $mg\\sin\\theta$. إذن:\n$$a = g(\\sin 37^\\circ + \\mu_k\\cos 37^\\circ) = 10(0.6018 + 0.25 \\times 0.7986) = 8.01\\text{ m/s}^2$$",
+    "whyWrong": [
+      "فخ الاتجاه! عند الصعود للأعلى يكون الاحتكاك للأسفل **مع** $mg\\sin\\theta$ فتُجمع القوتان لا تُطرحان!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا تباطؤ السطح الأملس $g\\sin\\theta$ مع إهمال الاحتكاك.",
+      "هذا أثر الاحتكاك وحده دون مركّبة الوزن $g\\sin\\theta$."
+    ],
+    "lessonSlideRef": "ch4_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_35",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the figure below, two blocks ($m_1 = 3\\text{ kg}$, $m_2 = 7\\text{ kg}$) connected by a massless rope are pulled by $F = 60\\text{ N}$ on a horizontal surface with $\\mu_k = 0.25$. Find the acceleration of the system. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$6.00\\text{ m/s}^2$",
+      "$4.25\\text{ m/s}^2$",
+      "$3.50\\text{ m/s}^2$",
+      "$5.00\\text{ m/s}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 140\" width=\"380\" height=\"140\"><rect width=\"380\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"20\" y1=\"104\" x2=\"360\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"60\" width=\"60\" height=\"44\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"76\" y=\"87\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">3 kg</text><line x1=\"106\" y1=\"82\" x2=\"174\" y2=\"82\" stroke=\"#111827\" stroke-width=\"2.5\"/><text x=\"140\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">T</text><rect x=\"174\" y=\"54\" width=\"68\" height=\"50\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"208\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">7 kg</text><line x1=\"242\" y1=\"79\" x2=\"320\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"332,79 318,72 318,86\" fill=\"#0284C7\"/><text x=\"290\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 60 N</text><text x=\"190\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_k = 0.25</text></svg>",
+    "keywords": [
+      "tension",
+      "negligible mass",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "الشد $T$ قوة داخلية يلغي نفسه في معادلة النظام الكامل ($M = 3 + 7 = 10\\text{ kg}$):\n1) الاحتكاك الكلي: $f_{\\text{tot}} = 0.25 \\times 10 \\times 10 = 25.0\\text{ N}$.\n2) التسارع: $$a = \\frac{60 - 25.0}{10} = 3.50\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا ناتج إهمال الاحتكاك على الكتلتين.",
+      "هذا ناتج حساب الاحتكاك على الكتلة الثانية فقط ونسيان احتكاك $m_1$!",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج القسمة على $m_2$ وحدها بدل مجموع الكتلتين $(m_1 + m_2)$!"
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_36",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Two blocks of masses $m_1 = 4\\text{ kg}$ (left) and $m_2 = 8\\text{ kg}$ (right) are connected by a massless rope on a horizontal floor ($\\mu_k = 0.25$) as shown. If $m_2$ is pulled rightward with $F = 60\\text{ N}$, find the tension $T$ in the connecting rope. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$60.0\\text{ N}$",
+      "$10.0\\text{ N}$",
+      "$40.0\\text{ N}$",
+      "$20.0\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 140\" width=\"380\" height=\"140\"><rect width=\"380\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"20\" y1=\"104\" x2=\"360\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"60\" width=\"60\" height=\"44\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"76\" y=\"87\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">4 kg</text><line x1=\"106\" y1=\"82\" x2=\"174\" y2=\"82\" stroke=\"#111827\" stroke-width=\"2.5\"/><text x=\"140\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">T</text><rect x=\"174\" y=\"54\" width=\"68\" height=\"50\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"208\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">8 kg</text><line x1=\"242\" y1=\"79\" x2=\"320\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"332,79 318,72 318,86\" fill=\"#0284C7\"/><text x=\"290\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 60 N</text><text x=\"190\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_k = 0.25</text></svg>",
+    "keywords": [
+      "tension",
+      "negligible mass"
+    ],
+    "explanation": "1) تسارع النظام: $a = \\frac{60 - 0.25(12)(10)}{12} = 2.50\\text{ m/s}^2$.\n2) نعزل الكتلة الخلفية $m_1$: $T - \\mu_k m_1 g = m_1 a \\implies T = 4(2.50 + 2.50) = 20.0\\text{ N}$.",
+    "whyWrong": [
+      "هذه القوة الخارجية الكلية $F$؛ الشد بين الكتلتين أقل من $F$.",
+      "هذا ناتج $m_1 a$ مع نسيان إضافة قوة الاحتكاك على الكتلة الأولى ($f_{1k}$)!",
+      "هذه القوة على $m_2$ بدل $m_1$؛ نعزل الكتلة الخلفية $m_1$ لإيجاد $T = m_1(a + \\mu_k g)$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_37",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Two blocks of masses $m_1 = 3\\text{ kg}$ (left) and $m_2 = 7\\text{ kg}$ (right) are connected by a massless rope on a horizontal floor ($\\mu_k = 0.10$). If $m_2$ is pulled rightward with $F = 40\\text{ N}$, find the tension $T$ in the connecting rope. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$12.0\\text{ N}$",
+      "$40.0\\text{ N}$",
+      "$9.0\\text{ N}$",
+      "$28.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "negligible mass"
+    ],
+    "explanation": "1) تسارع النظام: $a = \\frac{40 - 0.10(10)(10)}{10} = 3.00\\text{ m/s}^2$.\n2) نعزل الكتلة الخلفية $m_1$: $T - \\mu_k m_1 g = m_1 a \\implies T = 3(3.00 + 1.00) = 12.0\\text{ N}$.",
+    "whyWrong": [
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذه القوة الخارجية الكلية $F$؛ الشد بين الكتلتين أقل من $F$.",
+      "هذا ناتج $m_1 a$ مع نسيان إضافة قوة الاحتكاك على الكتلة الأولى ($f_{1k}$)!",
+      "هذه القوة على $m_2$ بدل $m_1$؛ نعزل الكتلة الخلفية $m_1$ لإيجاد $T = m_1(a + \\mu_k g)$."
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_38",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the table-pulley system shown, $m_1 = 8\\text{ kg}$ slides on a rough table ($\\mu_k = 0.25$) connected via a smooth pulley and massless string to a hanging mass $m_2 = 4\\text{ kg}$. Find the acceleration of the system. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.33\\text{ m/s}^2$",
+      "$1.67\\text{ m/s}^2$",
+      "$5.00\\text{ m/s}^2$",
+      "$0.83\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><rect x=\"30\" y=\"70\" width=\"215\" height=\"95\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"75\" y=\"34\" width=\"64\" height=\"36\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"107\" y=\"57\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m1=8kg</text><circle cx=\"253\" cy=\"62\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"253\" cy=\"62\" r=\"3\" fill=\"#0284C7\"/><line x1=\"139\" y1=\"50\" x2=\"253\" y2=\"50\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><line x1=\"265\" y1=\"62\" x2=\"265\" y2=\"122\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"243\" y=\"122\" width=\"44\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"265\" y=\"145\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m2=4kg</text><text x=\"138\" y=\"102\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_k = 0.25</text></svg>",
+    "keywords": [
+      "tension",
+      "smooth",
+      "negligible mass"
+    ],
+    "explanation": "القوة المحركة هي وزن الكتلة المعلّقة $m_2 g = 40\\text{ N}$، والاحتكاك على الطاولة فقط $f_{1k} = 0.25 \\times 8 \\times 10 = 20.0\\text{ N}$. إذن:\n$$a = \\frac{m_2 g - f_{1k}}{m_1 + m_2} = \\frac{40 - 20.0}{12} = 1.67\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا ناتج إهمال احتكاك الطاولة على $m_1$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "هذا ناتج القسمة على $m_2$ وحدها بدل مجموع الكتلتين $(m_1 + m_2)$!",
+      "هذا ناتج فرض احتكاك على الكتلة المعلّقة $m_2$ وهي في الهواء لا تلامس أي سطح!"
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_39",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the table-pulley system shown, $m_1 = 6\\text{ kg}$ on a rough table ($\\mu_k = 0.20$) is connected over a smooth pulley to a hanging mass $m_2 = 4\\text{ kg}$. Find the tension $T$ in the string. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$40.00\\text{ N}$",
+      "$11.20\\text{ N}$",
+      "$28.80\\text{ N}$",
+      "$51.20\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><rect x=\"30\" y=\"70\" width=\"215\" height=\"95\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"75\" y=\"34\" width=\"64\" height=\"36\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"107\" y=\"57\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m1=6kg</text><circle cx=\"253\" cy=\"62\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"253\" cy=\"62\" r=\"3\" fill=\"#0284C7\"/><line x1=\"139\" y1=\"50\" x2=\"253\" y2=\"50\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><line x1=\"265\" y1=\"62\" x2=\"265\" y2=\"122\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"243\" y=\"122\" width=\"44\" height=\"36\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"265\" y=\"145\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m2=4kg</text><text x=\"138\" y=\"102\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_k = 0.20</text></svg>",
+    "keywords": [
+      "tension",
+      "smooth",
+      "negligible mass"
+    ],
+    "explanation": "1) تسارع النظام: $a = \\frac{40 - 12.0}{10} = 2.80\\text{ m/s}^2$.\n2) نعزل الكتلة المعلّقة $m_2$: $$T = m_2(g - a) = 4(10 - 2.80) = 28.80\\text{ N}$$",
+    "whyWrong": [
+      "هذا وزن الكتلة المعلّقة $m_2 g$؛ عندما تتسارع للأسفل يكون الشد أقل من وزنها!",
+      "هذا $m_2 a$ فقط مع نسيان طرحها من $m_2 g$.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق.",
+      "إشارة جمع خاطئة؛ الكتلة $m_2$ تتسارع للأسفل إذن $T = m_2(g - a)$."
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch4_40",
+    "chapter": 4,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $10\\text{ kg}$ block on a horizontal table is connected by a massless string over a smooth pulley to a hanging $4\\text{ kg}$ block. What minimum $\\mu_s$ between the table and the $10\\text{ kg}$ block is needed to keep the system at rest? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$2.50$",
+      "$0.29$",
+      "$0.20$",
+      "$0.40$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "at rest",
+      "tension",
+      "coefficient of static friction"
+    ],
+    "explanation": "ليبقى النظام ساكنًا يجب أن يوازن أقصى احتكاك سكوني على الطاولة الشدَّ الذي يساوي وزن الكتلة المعلّقة:\n$$\\mu_s m_1 g = m_2 g \\implies \\mu_s = \\frac{m_2}{m_1} = \\frac{4}{10} = 0.40$$",
+    "whyWrong": [
+      "هذا مقلوب النسبة ($m_1 / m_2$)؛ معامل الاحتكاك لا يكون $2.50$ هنا.",
+      "هذا ناتج وضع $(m_1 + m_2)$ في المقام بالخطأ.",
+      "معامل احتكاك أصغر لا يكفي لإبقاء النظام ساكنًا.",
+      "إجابة صحيحة: مطابقة تمامًا للخطوات الفيزيائية والحساب الدقيق."
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  }
+]

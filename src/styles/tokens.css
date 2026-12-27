@@ -1,0 +1,50 @@
+:root {
+  /* Strict Editorial Paper Palette */
+  --color-bg: #ffffff;
+  --color-surface: #f8fafc;
+  --color-surface-hover: #f1f5f9;
+  --color-ink: #111827;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #64748b;
+
+  /* Single Brand Accent: Calm Sky Blue */
+  --color-accent: #0284c7;
+  --color-accent-hover: #0369a1;
+  --color-accent-tint: #e0f2fe;
+  --color-accent-soft: #f0f9ff;
+
+  /* Crisp 1px Hairline Borders */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Earned Semantic States Only */
+  --color-correct: #15803d;
+  --color-correct-bg: #f0fdf4;
+  --color-correct-border: #bbf7d0;
+  --color-wrong: #b91c1c;
+  --color-wrong-bg: #fef2f2;
+  --color-wrong-border: #fecaca;
+  --color-warning: #b45309;
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fde68a;
+
+  /* Sharp-Subtle Editorial Corners (never bubbly 16px+) */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Clean Arabic + Latin + Mono Typography */
+  --font-ar: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif;
+  --font-en: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+
+  /* Editorial Reading Measure */
+  --container-max: 960px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+}

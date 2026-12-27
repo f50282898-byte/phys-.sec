@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+tmp_reference_pages/
+
+public/qa_gallery.html
+tmp_reference_pages/
+scratch/
+source_pdfs/

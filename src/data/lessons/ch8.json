@@ -1,0 +1,208 @@
+{
+  "chapter": "ch8",
+  "titleAr": "الفصل 8: الحركة الدورانية والعزم",
+  "titleEn": "Chapter 8: Rotational Motion & Torque",
+  "slides": [
+    {
+      "id": "ch8_s1",
+      "titleAr": "الحركة الانتقالية مقابل الدورانية والجسم الجاسئ",
+      "titleEn": "Translational vs Rotational Motion & Rigid Object",
+      "intuition": "في الفصول السابقة عاملنا الصندوق كله كنقطة واحدة تتحرك يمينًا أو يسارًا (حركة انتقالية: translational motion). لكن الباب أو المسطرة المثبّتة من مسمار لا تنزلق كلها بمكان واحد، بل تدور حول محور ثابت يُسمى نقطة الارتكاز (pivot). هنا نعامل الجسم كجسم جاسئ (rigid object) يحافظ على شكله وأبعاده أثناء الدوران.",
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 170\" width=\"460\" height=\"170\"><rect width=\"460\" height=\"170\" fill=\"#FFFFFF\"/><rect x=\"14\" y=\"14\" width=\"200\" height=\"142\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><text x=\"114\" y=\"36\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Translational (Point-like)</text><rect x=\"58\" y=\"72\" width=\"54\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"91\" r=\"4\" fill=\"#111827\"/><line x1=\"116\" y1=\"91\" x2=\"172\" y2=\"91\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"182,91 170,85 170,97\" fill=\"#0284C7\"/><text x=\"148\" y=\"81\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v</text><rect x=\"236\" y=\"14\" width=\"210\" height=\"142\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><text x=\"341\" y=\"36\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Rotational (Rigid Body)</text><line x1=\"268\" y1=\"56\" x2=\"412\" y2=\"56\" stroke=\"#111827\" stroke-width=\"4\"/><rect x=\"334\" y=\"56\" width=\"14\" height=\"82\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"341\" cy=\"63\" r=\"4.5\" fill=\"#0284C7\"/><text x=\"375\" y=\"71\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0284C7\">pivot</text><path d=\"M 360,122 A 40,40 0 0 0 385,95\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><polygon points=\"389,88 378,94 388,100\" fill=\"#0284C7\"/></svg>",
+      "formulaBoard": [
+        {
+          "formula": "$$\\text{Rigid Object} = \\text{Idealized object whose size and shape do not change}$$",
+          "meaning": "أمثلة الجسم الجاسئ في سلايدات الجامعة: الأسطوانات (cylinders)، الأقراص (disks)، الألواح (boards)، وعظام الإنسان (human bones)."
+        }
+      ],
+      "doctorTrap": "سؤال نظري مباشر في الامتحان: في الحركة الانتقالية نعامل الجسم كجسيم نقطي (point-like object)، بينما في الحركة الدورانية نعامله كجسم جاسئ (rigid object)؛ ولا ننسى مكان تطبيق القوة لأن النقطة التي تؤثر فيها القوة تغير الدوران بالكامل.",
+      "workedMiniExample": {
+        "promptEn": "Compare pushing a door at its handle ($r = 0.8\\text{ m}$ from hinge) vs pushing near the hinge ($r = 0.1\\text{ m}$) with the same perpendicular force.",
+        "stepsAr": "لأن الباب جسم جاسئ يدور حول المفصلة (pivot)، فإن نفس القوة عند المقبض ($0.8\\text{ m}$) تعطي عزمًا أكبر بـ 8 مرات مقارنة بالدفع قرب المفصلة ($0.1\\text{ m}$)، بينما في الحركة الانتقالية لا يهم مكان نقطة التأثير."
+      },
+      "keywords": ["rigid object", "pivot"],
+      "relatedBankTags": ["ch8_theory_rigid"]
+    },
+    {
+      "id": "ch8_s2",
+      "titleAr": "مفهوم العزم: لماذا المركبة العمودية فقط تُدير الجسم؟",
+      "titleEn": "Torque Concept & Why Only F_perp Rotates",
+      "intuition": "جرّب أن تمسك مقبض الباب وتسحبه للخارج باتجاه طول الباب نفسه (قوة موازية $F_\\parallel$): هل يفتح الباب؟ أبدًا! الآن ادفعه بزاوية قائمة على الباب (قوة عمودية $F_\\perp$): فورًا يدور الباب. الخلاصة البسيطة: فقط المركبة **العمودية** على الذراع $\\vec{r}$ هي التي تصنع عزمًا (torque) وتُدير الجسم!",
+      "imagePath": "./assets/images/ch8/ch8_p02_torque_components.png",
+      "formulaBoard": [
+        {
+          "formula": "$$|\\vec{\\tau}| = |\\vec{r}|\\,F_\\perp$$",
+          "meaning": "حيث $\\vec{r}$ هو المتجه من نقطة الارتكاز (pivot) إلى نقطة تأثير القوة (بوحدة $\\text{m}$)، و$F_\\perp$ المركبة العمودية على $\\vec{r}$ (بوحدة $\\text{N}$)، ووحدة العزم $\\text{N}\\cdot\\text{m}$."
+        }
+      ],
+      "doctorTrap": "انتبه لتعريف المتجه $\\vec{r}$ دائمًا: يبدأ من **محور الدوران (pivot)** وينتهي عند **نقطة تأثير القوة**، وليس من طرف القضيب! إذا كان المحور في المنتصف ($50\\text{ cm}$) والقوة عند $40\\text{ cm}$، فالمسافة $r = |50 - 40| = 10\\text{ cm} = 0.10\\text{ m}$ وليست $40\\text{ cm}$!",
+      "workedMiniExample": {
+        "promptEn": "A perpendicular force $F_\\perp = 20\\text{ N}$ acts at $1.5\\text{ m}$ from the pivot of a rod. Find the magnitude of the torque.",
+        "stepsAr": "بما أن القوة عمودية بالكامل على الذراع فإن:\n$$|\\tau| = r F_\\perp = 1.5 \\times 20 = 30\\text{ N}\\cdot\\text{m}$$"
+      },
+      "keywords": ["torque", "pivot"],
+      "relatedBankTags": ["ch8_torque_basic"]
+    },
+    {
+      "id": "ch8_s3",
+      "titleAr": "مقدار العزم $r F \\sin\\theta$ وحالات العزم الصفري الثلاث",
+      "titleEn": "Torque Magnitude & The Three Zero-Torque Cases",
+      "intuition": "إذا كانت القوة مائلة بزاوية $\\theta$ بالنسبة للمتجه $\\vec{r}$، نأخذ الجزء العمودي منها فقط وهو $F\\sin\\theta$. من هذا القانون نفسه نفهم فورًا متى يصبح العزم **صفرًا** بدون أي حساب طويل: إذا أثّرت القوة في المحور نفسه ($r = 0$)، أو كانت موازية للذراع ($\\theta = 0^\\circ$ أو $180^\\circ$).",
+      "imagePath": "./assets/images/ch8/ch8_p03_torque_angle_theta.png",
+      "formulaBoard": [
+        {
+          "formula": "$$|\\vec{\\tau}| = |\\vec{r}|\\,|\\vec{F}|\\sin\\theta$$",
+          "meaning": "القانون العام لمقدار العزم (وحدته $\\text{N}\\cdot\\text{m}$)، ويكون أقصى ما يمكن عند $\\theta = 90^\\circ$ حيث $\\sin 90^\\circ = 1$."
+        },
+        {
+          "formula": "$$\\tau = 0 \\iff r = 0 \\; \\text{or} \\; \\theta = 0^\\circ \\; \\text{or} \\; \\theta = 180^\\circ$$",
+          "meaning": "احفظ حالات العزم الصفري الثلاث؛ توفر عليك نصف الوقت في مسائل تعدد القوى!"
+        }
+      ],
+      "doctorTrap": "احذر من موقع الزاوية في الرسم! إذا أعطاك الدكتور الزاوية مع **الخط العمودي** على القضيب (كما في القوة $F_2$ في سلايد 10 من الفصل الثامن)، فالمركبة العمودية تكون $F\\cos\\theta$ وليست $F\\sin\\theta$! انظر دائمًا للرسم وحدد الضلع العمودي على القضيب.",
+      "workedMiniExample": {
+        "promptEn": "A force of $40\\text{ N}$ acts at $3.0\\text{ m}$ from the pivot at $\\theta = 30^\\circ$ to the rod. Calculate the magnitude of the torque.",
+        "stepsAr": "نطبق القانون العام مباشرة:\n$$|\\tau| = r F \\sin 30^\\circ = 3.0 \\times 40 \\times 0.5 = 60\\text{ N}\\cdot\\text{m}$$"
+      },
+      "keywords": ["torque", "pivot"],
+      "relatedBankTags": ["ch8_torque_angle", "ch8_zero_torque"],
+      "checkQuestionId": "lesson_ch8_check_01"
+    },
+    {
+      "id": "ch8_s4",
+      "titleAr": "إشارة العزم واتجاه الدوران (موجب عكس العقارب، سالب مع العقارب)",
+      "titleEn": "Torque Sign Convention: Counterclockwise (+) vs Clockwise (-)",
+      "intuition": "العزم كمية متجهة، ولكي نجمع عدة عزوم دون خطأ اتفق الفيزيائيون على قاعدة إشارات ثابتة لا تتغير: ثبّت إصبعك على نقطة الارتكاز (pivot) وتخيّل أين تدور المسطرة إذا دفعتها هذه القوة وحدها. إن دارت **عكس عقارب الساعة** (counterclockwise) فالعزم **موجب ($+$)** وخارج من الصفحة ($\\odot$). وإن دارت **مع عقارب الساعة** (clockwise) فالعزم **سالب ($-$)** وداخل إلى الصفحة ($\\otimes$).",
+      "imagePath": "./assets/images/ch8/ch8_p04_torque_sign_ccw.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\text{Counterclockwise (CCW)} \\implies \\tau > 0 \\; (\\odot \\text{ out of page})$$",
+          "meaning": "الدوران عكس عقارب الساعة يأخذ إشارة موجبة دائمًا."
+        },
+        {
+          "formula": "$$\\text{Clockwise (CW)} \\implies \\tau < 0 \\; (\\otimes \\text{ into page})$$",
+          "meaning": "الدوران مع عقارب الساعة يأخذ إشارة سالبة دائمًا."
+        }
+      ],
+      "doctorTrap": "خطأ شائع: ربط «أعلى = موجب» و«أسفل = سالب»! هذا غير صحيح في العزم! قوة للأسفل على **يسار** المحور تُدير اللوح عكس عقارب الساعة (موجب $+$)، بينما نفس القوة للأسفل على **يمين** المحور تُديره مع عقارب الساعة (سالب $-$). حدّد الإشارة من **اتجاه الدوران** دائمًا!",
+      "workedMiniExample": {
+        "promptEn": "A $15\\text{ N}$ perpendicular force acts at $2.0\\text{ m}$ from the pivot and tends to rotate the rod clockwise. Write the torque with its sign.",
+        "stepsAr": "المقدار: $|\\tau| = 2.0 \\times 15 = 30\\text{ N}\\cdot\\text{m}$. وبما أن الدوران مع عقارب الساعة (clockwise) تكون الإشارة سالبة:\n$$\\tau = -30\\text{ N}\\cdot\\text{m} \\; (\\text{into the page } \\otimes)$$"
+      },
+      "keywords": ["counterclockwise", "clockwise", "torque"],
+      "relatedBankTags": ["ch8_torque_sign"],
+      "checkQuestionId": "lesson_ch8_check_02"
+    },
+    {
+      "id": "ch8_s5",
+      "titleAr": "العزم المحصّل واللوح المرتكز على نقطة ارتكاز (Fulcrum)",
+      "titleEn": "Net Torque & A Board on a Fulcrum",
+      "intuition": "عندما يرتكز لوح منتظم في منتصفه على مثلث ارتكاز (support / fulcrum)، هناك قوتان تمرّان بالمحور نفسه: وزن اللوح $mg$ (لأنه في المنتصف) والقوة العمودية $N$ من المثلث. إذن عزم كلٍ منهما حول المنتصف يساوي **صفرًا**! ويتبقى عليك فقط جمع عزوم القوى الخارجية بإشاراتها.",
+      "imagePath": "./assets/images/ch8/ch8_p08_board_fulcrum.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\tau_{\\text{net}} = \\tau_1 + \\tau_2 + \\tau_3 + \\dots$$",
+          "meaning": "العزم المحصّل هو المجموع الجبري لعزوم جميع القوى مع الحفاظ على إشارة ($+$) لـ CCW و($-$) لـ CW."
+        }
+      ],
+      "doctorTrap": "تأكّد أين يقع المحور (pivot)! إذا كان المحور في منتصف اللوح فعزم الوزن $mg$ صفر، أما إذا كان المحور عند **أحد الطرفين** ولم يذكر السؤال أن اللوح massless، فعزم الوزن $mg$ **لا يساوي صفرًا** وذراعه نصف طول اللوح ($L/2$)!",
+      "workedMiniExample": {
+        "promptEn": "A board is pivoted at its center. On the right side, $F_1 = 10\\text{ N}$ pushes upward at $3.0\\text{ m}$ and $F_2 = 12\\text{ N}$ pushes downward at $2.0\\text{ m}$. Find $\\tau_{\\text{net}}$.",
+        "stepsAr": "1) القوة $F_1$ للأعلى على اليمين تُدير عكس العقارب (موجب): $\\tau_1 = +3.0 \\times 10 = +30\\text{ N}\\cdot\\text{m}$.\n2) القوة $F_2$ للأسفل على اليمين تُدير مع العقارب (سالب): $\\tau_2 = -2.0 \\times 12 = -24\\text{ N}\\cdot\\text{m}$.\n3) المجموع: $$\\tau_{\\text{net}} = +30 - 24 = +6.0\\text{ N}\\cdot\\text{m} \\; (\\text{CCW})$$"
+      },
+      "keywords": ["torque", "pivot", "counterclockwise", "clockwise"],
+      "relatedBankTags": ["ch8_net_torque", "ch8_fulcrum_board"]
+    },
+    {
+      "id": "ch8_s6",
+      "titleAr": "استراتيجية حل مسائل القضيب متعدد القوى في الامتحان",
+      "titleEn": "Multi-Force Pivoted Rod Strategy",
+      "intuition": "عندما ترى في الامتحان قضيبًا عليه ثلاث أو أربع قوى بزاويا مختلفة، لا ترتبك! حوّل المسألة إلى 4 خطوات روتينية مضمونة: (1) حدد موقع الـ pivot وألغِ أي قوة تمر به فورًا؛ (2) اسأل هل القضيب مهمل الكتلة (massless) أم له وزن $mg$؛ (3) استخرج المركبة العمودية لكل قوة متبقية واضربها في بعدها عن المحور؛ (4) ضع الإشارة ($+$ أو $-$) ثم اجمع.",
+      "imagePath": "./assets/images/ch8/ch8_p10_massless_rod_setup.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\tau_{\\text{net}} = \\sum (\\pm r_i F_{i,\\perp})$$",
+          "meaning": "كل قوة عند المحور ($r = 0$) تُحذف فورًا قبل الحساب لتوفير الوقت وتجنب الأخطاء."
+        }
+      ],
+      "doctorTrap": "في سلايد 10 من الفصل الثامن، القوة $F_3 = 30\\text{ N}$ موضوعة عند الطرف الأيسر (نفس نقطة الـ pivot!) بزاوية $45^\\circ$ كفخ متعمّد لإضاعة وقتك! عزمها يساوي **صفرًا** فورًا لأن $r_3 = 0$ بغض النظر عن قيمتها أو زاويتها.",
+      "workedMiniExample": {
+        "promptEn": "A $4.0\\text{ m}$ massless rod is pivoted at its left end. $F_1 = 20\\text{ N}$ acts perpendicular downward at $4.0\\text{ m}$, and $F_2 = 30\\text{ N}$ acts upward at $2.0\\text{ m}$ at $30^\\circ$ from the vertical. Find $\\tau_{\\text{net}}$.",
+        "stepsAr": "1) القضيب massless إذن $mg = 0$.\n2) القوة $F_1$ للأسفل عند $4.0\\text{ m}$ تُدير مع العقارب (سالب): $\\tau_1 = -4.0 \\times 20 = -80.0\\text{ N}\\cdot\\text{m}$.\n3) القوة $F_2$ زاويتها $30^\\circ$ مع العمودي إذن مركبتها العمودية $30\\cos 30^\\circ$ وتُدير عكس العقارب (موجب): $\\tau_2 = +2.0 \\times 30 \\cos 30^\\circ \\approx +51.96\\text{ N}\\cdot\\text{m}$.\n4) المجموع: $$\\tau_{\\text{net}} = -80.0 + 51.96 \\approx -28.0\\text{ N}\\cdot\\text{m}$$"
+      },
+      "keywords": ["massless", "pivot", "torque", "clockwise", "counterclockwise"],
+      "relatedBankTags": ["ch8_multi_force_rod"],
+      "checkQuestionId": "lesson_ch8_check_03"
+    }
+  ],
+  "checkQuestions": [
+    {
+      "id": "lesson_ch8_check_01",
+      "chapter": "ch8",
+      "source": "lesson_check",
+      "isNumerical": false,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch8",
+      "stem": "A $60\\text{ N}$ force is applied directly at the pivot point of a $2.0\\text{ m}$ rigid rod perpendicular to the rod. What is the torque produced by this force about the pivot?",
+      "options": [
+        "$0\\text{ N}\\cdot\\text{m}$",
+        "$30\\text{ N}\\cdot\\text{m}$",
+        "$60\\text{ N}\\cdot\\text{m}$",
+        "$120\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "ننتبه لكلمة (directly at the pivot point = مباشرة عند محور الدوران). المسافة $r$ هي البعد من محور الدوران إلى نقطة تأثير القوة، وهنا $r = 0$. بالتعويض في قانون العزم: $$|\\tau| = r F \\sin\\theta = 0 \\times 60 \\times \\sin 90^\\circ = 0\\text{ N}\\cdot\\text{m}$$ مهما كانت القوة كبيرة ومهما كانت الزاوية $90^\\circ$، أي قوة تؤثر عند الـ pivot عزمها صفر دائمًا!",
+      "whyWrong": {
+        "1": "هذا ناتج خطأ في أخذ نصف القوة، بينما الذراع $r = 0$ يجعل الناتج صفرًا تمامًا.",
+        "2": "هذا مقدار القوة وحدها ($60\\text{ N}$) مع افتراض خاطئ أن $r = 1\\text{ m}$.",
+        "3": "هذا ناتج ضرب القوة في طول القضيب كاملًا ($2.0 \\times 60 = 120$) وتجاهل أن القوة أثرت عند المحور نفسه ($r = 0$)."
+      }
+    },
+    {
+      "id": "lesson_ch8_check_02",
+      "chapter": "ch8",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch8",
+      "stem": "In the figure below, a force of $40\\text{ N}$ acts on a rod at a distance $r = 2.5\\text{ m}$ from the pivot at an angle $\\theta = 30^\\circ$ to the rod, tending to rotate it clockwise. What is the torque about the pivot?",
+      "options": [
+        "$-86.6\\text{ N}\\cdot\\text{m}$",
+        "$-50.0\\text{ N}\\cdot\\text{m}$",
+        "$+50.0\\text{ N}\\cdot\\text{m}$",
+        "$+100.0\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correctIndex": 1,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><rect x=\"45\" y=\"52\" width=\"245\" height=\"14\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"59\" r=\"5\" fill=\"#111827\"/><text x=\"52\" y=\"38\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">pivot</text><line x1=\"52\" y1=\"30\" x2=\"260\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"156\" y=\"24\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#111827\">r = 2.5 m</text><line x1=\"260\" y1=\"66\" x2=\"328\" y2=\"105\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"336,110 322,108 329,98\" fill=\"#0284C7\"/><line x1=\"260\" y1=\"66\" x2=\"325\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><path d=\"M 294,66 A 34,34 0 0 1 289,83\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"308\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">30°</text><text x=\"276\" y=\"124\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 40 N (CW)</text></svg>",
+      "explanationAr": "نحسب أولًا مقدار العزم باستخدام المركبة العمودية $F\\sin\\theta$: $|\\tau| = r F \\sin 30^\\circ = 2.5 \\times 40 \\times 0.5 = 50.0\\text{ N}\\cdot\\text{m}$. ثم نحدد الإشارة من كلمة (clockwise = مع عقارب الساعة)، وبحسب اتفاق الإشارات يكون الدوران مع عقارب الساعة **سالبًا**: $$\\tau = -50.0\\text{ N}\\cdot\\text{m}$$",
+      "whyWrong": {
+        "0": "هذا ناتج استخدام $\\cos 30^\\circ = 0.866$ بدل $\\sin 30^\\circ = 0.5$؛ الزاوية هنا مع القضيب نفسه لذا المركبة العمودية تأخذ $\\sin$.",
+        "2": "المقدار صحيح لكن الإشارة موجبة بالخطأ؛ الدوران مع عقارب الساعة (clockwise) سالب دائمًا.",
+        "3": "هذا ناتج $r F = 2.5 \\times 40 = 100.0$ مع نسيان ضرب $\\sin 30^\\circ$ ونسيان إشارة السالب."
+      }
+    },
+    {
+      "id": "lesson_ch8_check_03",
+      "chapter": "ch8",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch8",
+      "stem": "A massless horizontal rod of length $4.0\\text{ m}$ is pivoted at its left end as shown below. A $15\\text{ N}$ upward perpendicular force acts at $2.0\\text{ m}$ from the pivot, and a $20\\text{ N}$ downward force acts at the right end ($4.0\\text{ m}$) at $30^\\circ$ below the rod. What is the net torque about the pivot?",
+      "options": [
+        "$-50.0\\text{ N}\\cdot\\text{m}$",
+        "$-10.0\\text{ N}\\cdot\\text{m}$",
+        "$+10.0\\text{ N}\\cdot\\text{m}$",
+        "$+70.0\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correctIndex": 1,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 170\" width=\"400\" height=\"170\"><rect width=\"400\" height=\"170\" fill=\"#FFFFFF\"/><rect x=\"45\" y=\"84\" width=\"260\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"51\" cy=\"90\" r=\"5\" fill=\"#111827\"/><text x=\"51\" y=\"116\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">pivot (0 m)</text><line x1=\"181\" y1=\"84\" x2=\"181\" y2=\"32\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"181,22 175,34 187,34\" fill=\"#0284C7\"/><text x=\"181\" y=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1 = 15 N</text><text x=\"116\" y=\"114\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0 m</text><line x1=\"305\" y1=\"96\" x2=\"365\" y2=\"131\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"373,136 359,134 366,124\" fill=\"#0284C7\"/><line x1=\"305\" y1=\"96\" x2=\"368\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"3,3\"/><text x=\"352\" y=\"111\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">30°</text><text x=\"316\" y=\"154\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2 = 20 N</text><text x=\"246\" y=\"114\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">4.0 m (total)</text></svg>",
+      "explanationAr": "بما أن القضيب مهمل الكتلة (massless) فلا يوجد عزم للوزن. نحسب عزم كل قوة حول المحور الأيسر:\n1) القوة الأولى $F_1 = 15\\text{ N}$ عمودية للأعلى عند $2.0\\text{ m}$ فتُدير القضيب عكس عقارب الساعة (موجب): $\\tau_1 = +2.0 \\times 15 = +30.0\\text{ N}\\cdot\\text{m}$.\n2) القوة الثانية $F_2 = 20\\text{ N}$ للأسفل بزاوية $30^\\circ$ عند $4.0\\text{ m}$ فتُدير مع عقارب الساعة (سالب): $\\tau_2 = -4.0 \\times 20 \\sin 30^\\circ = -40.0\\text{ N}\\cdot\\text{m}$.\n3) نجمع العزمين بإشاراتهما: $$\\tau_{\\text{net}} = +30.0 - 40.0 = -10.0\\text{ N}\\cdot\\text{m}$$",
+      "whyWrong": {
+        "0": "هذا ناتج نسيان ضرب $\\sin 30^\\circ$ في القوة الثانية ($+30 - 80 = -50.0\\text{ N}\\cdot\\text{m}$).",
+        "2": "المقدار صحيح لكن تم عكس الإشارتين بين عكس عقارب الساعة ($+$) ومع عقارب الساعة ($-$).",
+        "3": "هذا ناتج جمع المقدارين ($30 + 40 = 70.0$) دون الانتباه إلى أنهما يديران القضيب في اتجاهين متعاكسين."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "bank_ch11_01",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A periodic wave shown in the diagram has a wavelength of $40\\text{ cm}$ and a frequency of $250\\text{ Hz}$. What is the speed of this wave?",
+    "options": [
+      "$100.0\\text{ m/s}$",
+      "$10000\\text{ m/s}$",
+      "$625.0\\text{ m/s}$",
+      "$50.0\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"28\" y1=\"78\" x2=\"352\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.8\"/><path d=\"M 36,78 Q 56,28 76,28 Q 96,28 116,78 Q 136,128 156,128 Q 176,128 196,78 Q 216,28 236,28 Q 256,28 276,78 Q 296,128 316,128 Q 336,128 346,78\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"2.6\"/><line x1=\"76\" y1=\"28\" x2=\"76\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><text x=\"98\" y=\"56\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">A</text><line x1=\"76\" y1=\"18\" x2=\"236\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"76\" y1=\"13\" x2=\"76\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"236\" y1=\"13\" x2=\"236\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"156\" y=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">lambda = 40 cm</text><text x=\"300\" y=\"146\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">f = 250 Hz</text></svg>",
+    "keywords": [
+      "wavelength",
+      "frequency",
+      "wave speed"
+    ],
+    "explanation": "نحوّل الطول الموجي إلى المتر $\\lambda = 40\\text{ cm} = 0.40\\text{ m}$، ثم:\n$$v = \\lambda f = 0.40 \\times 250 = 100.0\\text{ m/s}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ الوحدات! نسيت تحويل الطول الموجي من $\\text{cm}$ إلى $\\text{m}$ بالقسمة على $100$.",
+      "قسمت $f / \\lambda$ بدلاً من ضرب $\\lambda f$!",
+      "قيمة غير صحيحة لا تطابق $v = \\lambda f$."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_02",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A sound wave travels at $340\\text{ m/s}$ with a period of $T = 2.0\\text{ ms}$. What is its wavelength?",
+    "options": [
+      "$680.0\\text{ m}$",
+      "$0.68\\text{ m}$",
+      "$170000.0\\text{ m}$",
+      "$1.36\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "wavelength",
+      "period",
+      "wave speed"
+    ],
+    "explanation": "نحوّل الزمن الدوري $T = 2.0\\text{ ms} = 2.0 \\times 10^{-3}\\text{ s}$:\n$$\\lambda = v T = 340 \\times (2.0\\times 10^{-3}) = 0.68\\text{ m}$$",
+    "whyWrong": [
+      "فخ الوحدات! نسيت تحويل الزمن الدوري من $\\text{ms}$ إلى $\\text{s}$ ($\\times 10^{-3}$).",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "قسمت $v / T$ (وهو غير صحيح) بدلاً من ضرب $v T$ لأن $\\lambda = v / f = v T$!",
+      "قيمة مضاعفة عن الطول الموجي الصحيح."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_03",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "For the water waves shown, the distance from the **1st crest** to the **5th crest** is $12.0\\text{ m}$. If the wave frequency is $6.0\\text{ Hz}$, what is the wave speed?",
+    "options": [
+      "$14.4\\text{ m/s}$",
+      "$24.0\\text{ m/s}$",
+      "$18.0\\text{ m/s}$",
+      "$72.0\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"28\" y1=\"78\" x2=\"352\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.8\"/><path d=\"M 36,78 Q 56,28 76,28 Q 96,28 116,78 Q 136,128 156,128 Q 176,128 196,78 Q 216,28 236,28 Q 256,28 276,78 Q 296,128 316,128 Q 336,128 346,78\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"2.6\"/><line x1=\"76\" y1=\"28\" x2=\"76\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><text x=\"98\" y=\"56\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">A</text><line x1=\"76\" y1=\"18\" x2=\"236\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"76\" y1=\"13\" x2=\"76\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"236\" y1=\"13\" x2=\"236\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"156\" y=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">lambda</text><text x=\"300\" y=\"146\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Crests 1 to 5 = 12 m</text></svg>",
+    "keywords": [
+      "crest",
+      "wavelength",
+      "wave speed"
+    ],
+    "explanation": "1) من القمة رقم $1$ إلى القمة رقم $5$ يوجد $5 - 1 = 4$ أطوال موجية كاملة ← $\\lambda = 12.0 / 4 = 3.0\\text{ m}$.\n2) سرعة الموجة: $v = \\lambda f = 3.0 \\times 6.0 = 18.0\\text{ m/s}$.",
+    "whyWrong": [
+      "فخ عدّ القمم! المسافة من القمة الـ 1 إلى القمة الـ 5 تحتوي على **4** أطوال موجية ($5 - 1 = 4$) وليس 5!",
+      "خطأ؛ عدد المسافات بين القمة 1 والقمة 5 هو 4 وليس 3.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "اعتبرت المسافة الكلية $12.0\\text{ m}$ طولاً موجياً واحداً."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_04",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the periodic wave shown, the horizontal distance between an **adjacent crest and trough** is $1.5\\text{ m}$, and a cork bobs up and down making $12$ complete oscillations in $3.0\\text{ s}$. What is the wave speed?",
+    "options": [
+      "$6.0\\text{ m/s}$",
+      "$0.75\\text{ m/s}$",
+      "$24.0\\text{ m/s}$",
+      "$12.0\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"28\" y1=\"78\" x2=\"352\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.8\"/><path d=\"M 36,78 Q 56,28 76,28 Q 96,28 116,78 Q 136,128 156,128 Q 176,128 196,78 Q 216,28 236,28 Q 256,28 276,78 Q 296,128 316,128 Q 336,128 346,78\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"2.6\"/><line x1=\"76\" y1=\"28\" x2=\"76\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><text x=\"98\" y=\"56\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">A</text><line x1=\"76\" y1=\"18\" x2=\"236\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"76\" y1=\"13\" x2=\"76\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"236\" y1=\"13\" x2=\"236\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"156\" y=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">crest to trough = 1.5 m</text><text x=\"300\" y=\"146\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">12 cycles / 3 s</text></svg>",
+    "keywords": [
+      "crest",
+      "trough",
+      "wavelength",
+      "frequency"
+    ],
+    "explanation": "1) المسافة الأفقية بين قمة وقاع متجاورين هي $\\lambda / 2 = 1.5\\text{ m} \\implies \\lambda = 3.0\\text{ m}$.\n2) التردد: $f = 12 / 3.0 = 4.0\\text{ Hz}$.\n3) $v = \\lambda f = 3.0 \\times 4.0 = 12.0\\text{ m/s}$.",
+    "whyWrong": [
+      "فخ القمة والقاع! المسافة الأفقية بين قمة وقاع متجاورين تساوي **نصف** طول موجي ($\\lambda/2$) وليس $\\lambda$ كاملة!",
+      "قسمت $\\lambda / f$ بدل ضربهما.",
+      "قيمة مضاعفة عن السرعة الصحيحة.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_05",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "In the transverse wave shown, the vertical distance from the top of a crest to the bottom of a trough is $24.0\\text{ cm}$. What is the **amplitude** of the wave?",
+    "options": [
+      "$12.0\\text{ cm}$",
+      "$24.0\\text{ cm}$",
+      "$6.0\\text{ cm}$",
+      "$48.0\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><line x1=\"28\" y1=\"78\" x2=\"352\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"136\" stroke=\"#111827\" stroke-width=\"1.8\"/><path d=\"M 36,78 Q 56,28 76,28 Q 96,28 116,78 Q 136,128 156,128 Q 176,128 196,78 Q 216,28 236,28 Q 256,28 276,78 Q 296,128 316,128 Q 336,128 346,78\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"2.6\"/><line x1=\"76\" y1=\"28\" x2=\"76\" y2=\"78\" stroke=\"#111827\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><text x=\"98\" y=\"56\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">A = ?</text><line x1=\"76\" y1=\"18\" x2=\"236\" y2=\"18\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"76\" y1=\"13\" x2=\"76\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><line x1=\"236\" y1=\"13\" x2=\"236\" y2=\"23\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"156\" y=\"13\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">lambda</text><text x=\"300\" y=\"146\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">crest-to-trough = 24 cm</text></svg>",
+    "keywords": [
+      "amplitude",
+      "crest",
+      "trough"
+    ],
+    "explanation": "السعة $A$ هي أقصى إزاحة عن موضع الاتزان فقط، بينما المسافة الرأسية الكلية من القمة إلى القاع تساوي $2A$:\n$$A = \\frac{24.0}{2} = 12.0\\text{ cm}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ السعة! المسافة الرأسية من القمة إلى القاع هي **ضعف** السعة ($2A$) وليست $A$!",
+      "قسمت على $4$ بدل $2$.",
+      "ضربت في $2$ بدل القسمة على $2$."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_06",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A medical ultrasound probe emits longitudinal waves at $f = 2.2\\text{ MHz}$ that travel through soft tissue at $1540\\text{ m/s}$. What is the wavelength in millimeters?",
+    "options": [
+      "$0.00070\\text{ mm}$",
+      "$0.70\\text{ mm}$",
+      "$700.0\\text{ mm}$",
+      "$1.40\\text{ mm}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "wavelength",
+      "frequency",
+      "longitudinal wave"
+    ],
+    "explanation": "نحوّل التردد $f = 2.2\\text{ MHz} = 2.2 \\times 10^6\\text{ Hz}$:\n$$\\lambda = \\frac{v}{f} = \\frac{1540}{2.2 \\times 10^6} = 7.0 \\times 10^{-4}\\text{ m} = 0.70\\text{ mm}$$",
+    "whyWrong": [
+      "هذه القيمة بالمتر وليست بالمليمتر (نسيت الضرب في $1000$).",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "خطأ في تحويل $\\text{MHz}$ إلى $\\text{Hz}$ (استخدمت $10^3$ بدل $10^6$).",
+      "قيمة مضاعفة عن الطول الموجي الصحيح."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_07",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A periodic wave travels $450\\text{ m}$ in $1.5\\text{ s}$. If the period of the wave is $T = 0.020\\text{ s}$, what is its wavelength?",
+    "options": [
+      "$15000\\text{ m}$",
+      "$9.00\\text{ m}$",
+      "$6.00\\text{ m}$",
+      "$3.00\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "wave speed",
+      "period",
+      "wavelength"
+    ],
+    "explanation": "1) السرعة: $v = 450 / 1.5 = 300\\text{ m/s}$.\n2) الطول الموجي: $\\lambda = v T = 300 \\times 0.020 = 6.00\\text{ m}$.",
+    "whyWrong": [
+      "قسمت السرعة على الزمن الدوري بدل ضربها ($\\lambda = v T = v/f$).",
+      "ضربت المسافة في $T$ دون حساب السرعة $v = d/t$ أولاً.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "قيمة غير صحيحة لا تطابق $\\lambda = (d/t) T$."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_08",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A sound wave travels the same distance $d$ through air ($v_{\\text{air}} = 340\\text{ m/s}$) and through freshwater ($v_{\\text{water}} = 1530\\text{ m/s}$). What is the travel-time ratio $t_{\\text{air}} / t_{\\text{water}}$?",
+    "options": [
+      "$0.22$",
+      "$1190.0$",
+      "$9.00$",
+      "$4.50$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "wave speed",
+      "ratio"
+    ],
+    "explanation": "بما أن $t = d / v$ ولنفس المسافة $d$:\n$$\\frac{t_{\\text{air}}}{t_{\\text{water}}} = \\frac{v_{\\text{water}}}{v_{\\text{air}}} = \\frac{1530}{340} = 4.50$$",
+    "whyWrong": [
+      "فخ النسبة! الزمن يتناسب عكسياً مع السرعة ($t \\propto 1/v$)، فالموجة الأبطأ في الهواء تستغرق زمناً **أطول**!",
+      "طرحت السرعتين بدل قسمتهما.",
+      "قيمة مضاعفة عن نسبة الزمنين.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_09",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "One person strikes the end of a $1700\\text{ m}$ aluminum rail ($v_{\\text{Al}} = 5100\\text{ m/s}$). A listener at the other end hears two sounds (through the rail and through air at $v_{\\text{air}} = 340\\text{ m/s}$). What is the time interval between the two sounds?",
+    "options": [
+      "$4.67\\text{ s}$",
+      "$5.33\\text{ s}$",
+      "$0.36\\text{ s}$",
+      "$5.00\\text{ s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "wave speed"
+    ],
+    "explanation": "1) زمن المعدن: $t_{\\text{Al}} = 1700 / 5100 = 0.333\\text{ s}$.\n2) زمن الهواء: $t_{\\text{air}} = 1700 / 340 = 5.00\\text{ s}$.\n3) الفارق الزمني: $\\Delta t = 5.00 - 0.333 = 4.67\\text{ s}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "جمعت الزمنين بدلاً من طرحهما لإيجاد الفارق الزمني $\\Delta t = t_{\\text{air}} - t_{\\text{Al}}$!",
+      "فخ رياضي! $\\Delta t = \\frac{L}{v_1} - \\frac{L}{v_2}$ ولا يساوي $\\frac{L}{v_2 - v_1}$!",
+      "هذا زمن وصول الصوت عبر الهواء فقط دون طرح زمن انتقاله عبر المعدن."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_10",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A hammer strikes one end of a long steel pipe ($v_{\\text{steel}} = 5000\\text{ m/s}$). A detector at the other end receives the two sound pulses separated by $\\Delta t = 2.796\\text{ s}$ ($v_{\\text{air}} = 340\\text{ m/s}$). How long is the pipe?",
+    "options": [
+      "$13029\\text{ m}$",
+      "$1020\\text{ m}$",
+      "$951\\text{ m}$",
+      "$510\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "wave speed"
+    ],
+    "explanation": "من $\\Delta t = L \\left(\\frac{1}{v_{\\text{air}}} - \\frac{1}{v_{\\text{steel}}}\\right)$:\n$$L = \\frac{2.796}{\\frac{1}{340} - \\frac{1}{5000}} = \\frac{2.796}{0.002741} = 1020\\text{ m}$$",
+    "whyWrong": [
+      "فخ! ضربت $\\Delta t$ في $(v_{\\text{steel}} - v_{\\text{air}})$ بدل حل المعادلة $L(\\frac{1}{v_{\\text{air}}} - \\frac{1}{v_{\\text{steel}}}) = \\Delta t$!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "أهملت الزمن الذي استغرقه الصوت داخل الفولاذ.",
+      "قيمة غير صحيحة لا تحقق الفارق الزمني المعطى."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_11",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "For the same propagation distance, what is the travel-time ratio $t_{\\text{water}} / t_{\\text{steel}}$ of longitudinal waves if $v_{\\text{steel}} = 5000\\text{ m/s}$ and $v_{\\text{water}} = 1414\\text{ m/s}$?",
+    "options": [
+      "$0.28$",
+      "$12.50$",
+      "$3.54$",
+      "$1.00$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "ratio",
+      "wave speed"
+    ],
+    "explanation": "بما أن $t = d / v$، فإن نسبة الأزمنة هي مقلوب نسبة السرعتين:\n$$\\frac{t_{\\text{water}}}{t_{\\text{steel}}} = \\frac{v_{\\text{steel}}}{v_{\\text{water}}} = \\frac{5000}{1414} = 3.54$$",
+    "whyWrong": [
+      "قلبت النسبة؛ الصوت أبطأ في الماء لذا يستغرق زمناً **أكبر** في الماء.",
+      "نسيت أخذ الجذر التربيعي لسرعات الموجات الطولية.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "السرعة مختلفة في الوسطين، وبالتالي يختلف الزمن."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_12",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ m}$ guitar string has a mass of $200\\text{ g}$ and is stretched under a tension of $80\\text{ N}$. What is the speed of transverse waves on the string?",
+    "options": [
+      "$1.26\\text{ m/s}$",
+      "$1600.0\\text{ m/s}$",
+      "$20.0\\text{ m/s}$",
+      "$40.0\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "transverse wave",
+      "tension",
+      "linear mass density"
+    ],
+    "explanation": "1) نحسب الكتلة الطولية بعد تحويل الغرام إلى كيلوغرام: $\\mu = \\frac{0.20\\text{ kg}}{4.0\\text{ m}} = 0.050\\text{ kg/m}$.\n2) $$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{80}{0.050}} = \\sqrt{1600} = 40.0\\text{ m/s}$$",
+    "whyWrong": [
+      "فخ الغرام! نسيتَ تحويل كتلة الوتر من $\\text{g}$ إلى $\\text{kg}$ ($200\\text{ g} = 0.20\\text{ kg}$)!",
+      "نسيت أخذ الجذر التربيعي في قانون $v = \\sqrt{T/\\mu}$.",
+      "استخدمت الكتلة الكلية $m$ بدل الكتلة الطولية $\\mu = m/L$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_13",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $2.5\\text{ m}$ cord has a total mass of $150\\text{ g}$. What tension is required for a transverse wave to travel along the cord at $60\\text{ m/s}$?",
+    "options": [
+      "$216.0\\text{ N}$",
+      "$3.6\\text{ N}$",
+      "$540.0\\text{ N}$",
+      "$108.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "linear mass density",
+      "wave speed"
+    ],
+    "explanation": "1) الكتلة الطولية: $\\mu = 0.150 / 2.5 = 0.060\\text{ kg/m}$.\n2) بتربيع $v = \\sqrt{T/\\mu}$ نجد $T = \\mu v^2 = 0.060 \\times 60^2 = 216.0\\text{ N}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تربيع السرعة عند حل $T = \\mu v^2$.",
+      "عوضت الكتلة الكلية $m$ بدل الكتلة لوحدة الطول $\\mu = m/L$.",
+      "قيمة غير صحيحة لا تحقق $\\sqrt{T/\\mu} = 60\\text{ m/s}$."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_14",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A transverse wave travels at $50\\text{ m/s}$ along a $10.0\\text{ m}$ rope held under a tension of $250\\text{ N}$. What is the total mass of the rope?",
+    "options": [
+      "$0.10\\text{ kg}$",
+      "$1.00\\text{ kg}$",
+      "$50.0\\text{ kg}$",
+      "$2.00\\text{ kg}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "linear mass density",
+      "transverse wave"
+    ],
+    "explanation": "1) من $v = \\sqrt{T/\\mu}$ نجد $\\mu = T / v^2 = 250 / 2500 = 0.10\\text{ kg/m}$.\n2) الكتلة الكلية: $m = \\mu L = 0.10 \\times 10.0 = 1.00\\text{ kg}$.",
+    "whyWrong": [
+      "فخ! هذه هي الكتلة الطولية $\\mu$ (لكل متر)، ولإيجاد الكتلة الكلية نضرب في الطول $L = 10\\text{ m}$!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تربيع السرعة $v^2$ عند استخراج $\\mu = T/v^2$.",
+      "قيمة مضاعفة عن كتلة الحبل الصحيحة."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_15",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $2.0\\text{ m}$ string of mass $40\\text{ g}$ is under a tension of $72\\text{ N}$. If a transverse wave on this string has a wavelength of $0.50\\text{ m}$, what is its frequency?",
+    "options": [
+      "$60.0\\text{ Hz}$",
+      "$30.0\\text{ Hz}$",
+      "$120.0\\text{ Hz}$",
+      "$3.8\\text{ Hz}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "linear mass density",
+      "frequency",
+      "wavelength"
+    ],
+    "explanation": "1) $\\mu = 0.040 / 2.0 = 0.020\\text{ kg/m}$ ← $v = \\sqrt{72 / 0.020} = 60.0\\text{ m/s}$.\n2) التردد: $f = v / \\lambda = 60.0 / 0.50 = 120.0\\text{ Hz}$.",
+    "whyWrong": [
+      "هذه قيمة السرعة ($60\\text{ m/s}$) ونسيت القسمة على الطول الموجي $\\lambda = 0.50\\text{ m}$!",
+      "ضربت $v \\lambda$ بدلاً من قسمة $v / \\lambda$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تحويل $40\\text{ g}$ إلى كيلوغرام ($0.040\\text{ kg}$)."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_16",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $6.0\\text{ m}$ rope of mass $0.30\\text{ kg}$ carries a transverse wave of frequency $25\\text{ Hz}$ and wavelength $1.6\\text{ m}$. What is the tension in the rope?",
+    "options": [
+      "$2.0\\text{ N}$",
+      "$480.0\\text{ N}$",
+      "$160.0\\text{ N}$",
+      "$80.0\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "wavelength",
+      "frequency"
+    ],
+    "explanation": "1) سرعة الموجة: $v = \\lambda f = 1.6 \\times 25 = 40.0\\text{ m/s}$.\n2) الكتلة الطولية: $\\mu = 0.30 / 6.0 = 0.050\\text{ kg/m}$.\n3) الشد: $T = \\mu v^2 = 0.050 \\times 40^2 = 80.0\\text{ N}$.",
+    "whyWrong": [
+      "نسيت تربيع السرعة $v^2$ عند حساب $T = \\mu v^2$.",
+      "نسيت قسمة الكتلة على الطول لإيجاد $\\mu = m/L$.",
+      "قيمة مضاعفة لا تحقق $v = \\lambda f = \\sqrt{T/\\mu}$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_17",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $5.0\\text{ m}$ wire of mass $0.10\\text{ kg}$ passes over a pulley and is stretched by hanging a $5.0\\text{ kg}$ block from its end. What is the speed of a transverse pulse along the wire? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$50.0\\text{ m/s}$",
+      "$15.8\\text{ m/s}$",
+      "$10.0\\text{ m/s}$",
+      "$2500.0\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "linear mass density",
+      "transverse wave"
+    ],
+    "explanation": "1) الشد في السلك يساوي وزن الكتلة المعلقة: $T = mg = 5.0 \\times 10 = 50.0\\text{ N}$.\n2) $\\mu = 0.10 / 5.0 = 0.020\\text{ kg/m}$.\n3) $v = \\sqrt{50.0 / 0.020} = \\sqrt{2500} = 50.0\\text{ m/s}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ الوزن! نسيت ضرب الكتلة المعلقة ($5.0\\text{ kg}$) في $g = 10$ لحساب قوة الشد $T = mg$!",
+      "خطأ في تعويض الكتلة الطولية $\\mu = m_{\\text{string}}/L$.",
+      "نسيت أخذ الجذر التربيعي في $\\sqrt{T/\\mu}$."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_18",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A transverse wave travels along a stretched string at $30.0\\text{ m/s}$. If the tension in the string is increased to **four times** its original value while keeping the string unchanged, what is the new wave speed?",
+    "options": [
+      "$120.0\\text{ m/s}$",
+      "$60.0\\text{ m/s}$",
+      "$42.4\\text{ m/s}$",
+      "$15.0\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "wave speed"
+    ],
+    "explanation": "لأن $v = \\sqrt{T/\\mu} \\propto \\sqrt{T}$، فإن ضرب الشد في $4$ يضرب السرعة في $\\sqrt{4} = 2$:\n$$v' = 2 \\times 30.0 = 60.0\\text{ m/s}$$",
+    "whyWrong": [
+      "فخ الجذر! السرعة تتناسب مع $\\sqrt{T}$ وليس $T$؛ مضاعفة الشد $4$ مرات تُضاعف السرعة **مرتين** فقط!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "استخدمت $\\sqrt{2}$ بدل $\\sqrt{4} = 2$.",
+      "زيادة الشد **تزيد** سرعة الموجة ولا تنقصها."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_19",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A wave has speed $20.0\\text{ m/s}$ on a string of linear mass density $\\mu$ and tension $T$. What would the wave speed be on a thicker string of linear mass density $4\\mu$ under tension $9T$?",
+    "options": [
+      "$45.0\\text{ m/s}$",
+      "$13.3\\text{ m/s}$",
+      "$30.0\\text{ m/s}$",
+      "$60.0\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "linear mass density",
+      "wave speed"
+    ],
+    "explanation": "نعوّض في نسبة السرعتين:\n$$v' = v \\sqrt{\\frac{9}{4}} = 20.0 \\times \\frac{3}{2} = 30.0\\text{ m/s}$$",
+    "whyWrong": [
+      "فخ الجذر! نسيت أخذ الجذر التربيعي لنسبة $9/4$ في $v = \\sqrt{T/\\mu}$!",
+      "قلبت الكسر بين $T$ و $\\mu$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "أخذت تأثير زيادة الشد ($\\times 3$) وأهملت تأثير زيادة $\\mu$ ($\\div 2$)."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_20",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What is the speed of a longitudinal sound wave along a solid copper rod whose Young's modulus is $Y = 1.1 \\times 10^{11}\\text{ N/m}^2$ and density is $\\rho = 8900\\text{ kg/m}^3$?",
+    "options": [
+      "$12359551\\text{ m/s}$",
+      "$31288976\\text{ m/s}$",
+      "$1758\\text{ m/s}$",
+      "$3516\\text{ m/s}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "Young's modulus",
+      "density"
+    ],
+    "explanation": "سرعة الموجة الطولية في قضيب صلب تعتمد على معامل يونغ والكثافة:\n$$v = \\sqrt{\\frac{Y}{\\rho}} = \\sqrt{\\frac{1.1 \\times 10^{11}}{8900}} = 3516\\text{ m/s}$$",
+    "whyWrong": [
+      "نسيت أخذ الجذر التربيعي في قانون $v = \\sqrt{Y/\\rho}$.",
+      "ضربت $Y$ في $\\rho$ بدلاً من قسمتهما.",
+      "قيمة غير صحيحة لا تطابق $\\sqrt{Y/\\rho}$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_21",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Longitudinal waves travel along a solid aluminum rod ($\\rho = 2700\\text{ kg/m}^3$) at a speed of $5100\\text{ m/s}$. Calculate Young's modulus $Y$ for aluminum.",
+    "options": [
+      "$7.02 \\times 10^{10}\\text{ N/m}^2$",
+      "$1.38 \\times 10^{7}\\text{ N/m}^2$",
+      "$9.63 \\times 10^{3}\\text{ N/m}^2$",
+      "$1.40 \\times 10^{11}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "Young's modulus",
+      "density"
+    ],
+    "explanation": "بتربيع العلاقة $v = \\sqrt{Y/\\rho}$:\n$$Y = \\rho v^2 = (2700)(5100)^2 = 7.02e+10\\text{ N/m}^2$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ! نسيت تربيع السرعة $v^2$ عند حساب $Y = \\rho v^2$!",
+      "قسمت $v^2$ على $\\rho$ بدل ضربهما.",
+      "قيمة مضاعفة عن معامل يونغ الصحيح."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_22",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A longitudinal sound pulse takes $0.714\\text{ ms}$ to travel along a $2.50\\text{ m}$ brass rod of density $8500\\text{ kg/m}^3$. What is Young's modulus $Y$ of brass?",
+    "options": [
+      "$2.98 \\times 10^{7}\\text{ N/m}^2$",
+      "$1.04 \\times 10^{11}\\text{ N/m}^2$",
+      "$1.04 \\times 10^{5}\\text{ N/m}^2$",
+      "$5.21 \\times 10^{10}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "Young's modulus",
+      "wave speed"
+    ],
+    "explanation": "1) سرعة الموجة: $v = 2.50 / (0.714 \\times 10^{-3}) = 3501\\text{ m/s}$.\n2) معامل يونغ: $Y = \\rho v^2 = 8500 \\times (3501)^2 = 1.04e+11\\text{ N/m}^2$.",
+    "whyWrong": [
+      "نسيت تربيع السرعة في $Y = \\rho v^2$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تحويل الزمن من $\\text{ms}$ إلى $\\text{s}$ ($\\times 10^{-3}$)!",
+      "قيمة غير صحيحة لا تطابق $\\rho (L/t)^2$."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_23",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What is the speed of sound in liquid mercury ($B = 2.8 \\times 10^{10}\\text{ N/m}^2$, $\\rho = 13600\\text{ kg/m}^3$)?",
+    "options": [
+      "$2058824\\text{ m/s}$",
+      "$5292\\text{ m/s}$",
+      "$1435\\text{ m/s}$",
+      "$2870\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "bulk modulus",
+      "density"
+    ],
+    "explanation": "في السوائل تعتمد سرعة الموجات الطولية على معامل الحجم $B$ والكثافة:\n$$v = \\sqrt{\\frac{B}{\\rho}} = \\sqrt{\\frac{2.8 \\times 10^{10}}{13600}} = 1435\\text{ m/s}$$",
+    "whyWrong": [
+      "نسيت أخذ الجذر التربيعي في قانون $v = \\sqrt{B/\\rho}$.",
+      "استخدمت كثافة الماء ($1000$) بدل كثافة الزئبق ($13600\\text{ kg/m}^3$).",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "قيمة مضاعفة عن سرعة الصوت في الزئبق."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_24",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Sound travels through an oil sample of density $850\\text{ kg/m}^3$ at $1300\\text{ m/s}$. What is the bulk modulus $B$ of this oil?",
+    "options": [
+      "$1.10 \\times 10^{6}\\text{ N/m}^2$",
+      "$1.99 \\times 10^{3}\\text{ N/m}^2$",
+      "$1.69 \\times 10^{9}\\text{ N/m}^2$",
+      "$1.44 \\times 10^{9}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "bulk modulus",
+      "longitudinal wave",
+      "density"
+    ],
+    "explanation": "من $v = \\sqrt{B/\\rho}$ نجد $B = \\rho v^2 = (850)(1300)^2 = 1.44e+09\\text{ N/m}^2$.",
+    "whyWrong": [
+      "فخ! نسيت تربيع السرعة $v^2$ عند حساب $B = \\rho v^2$.",
+      "قسمت $v^2 / \\rho$ بدل ضربهما.",
+      "استخدمت كثافة الماء بدل كثافة الزيت $850\\text{ kg/m}^3$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_25",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $500\\text{ Hz}$ sound wave travels through water ($B = 2.25 \\times 10^9\\text{ N/m}^2$, $\\rho = 1000\\text{ kg/m}^3$). What is its wavelength in water?",
+    "options": [
+      "$3.00\\text{ m}$",
+      "$1500.0\\text{ m}$",
+      "$0.333\\text{ m}$",
+      "$4500\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "bulk modulus",
+      "wavelength",
+      "frequency"
+    ],
+    "explanation": "1) سرعة الصوت في الماء: $v = \\sqrt{2.25\\times 10^9 / 1000} = 1500\\text{ m/s}$.\n2) الطول الموجي: $\\lambda = v / f = 1500 / 500 = 3.00\\text{ m}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "هذه السرعة ($1500\\text{ m/s}$) ونسيت القسمة على التردد $500\\text{ Hz}$!",
+      "قلبت القانون إلى $f / v$ بدل $v / f$.",
+      "نسيت الجذر التربيعي عند حساب سرعة الصوت $\\sqrt{B/\\rho}$."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_26",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Water has a bulk modulus of $B = 2.0 \\times 10^9\\text{ N/m}^2$. What pressure increase $\\Delta P$ is needed to increase the density of water by $0.50\\%$?",
+    "options": [
+      "$1.00 \\times 10^{9}\\text{ N/m}^2$",
+      "$1.00 \\times 10^{7}\\text{ N/m}^2$",
+      "$4.00 \\times 10^{11}\\text{ N/m}^2$",
+      "$1.00 \\times 10^{6}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "bulk modulus",
+      "pressure",
+      "density"
+    ],
+    "explanation": "معامل الحجم يربط تغير الضغط بالتغير النسبي في الكثافة: $\\Delta P = B \\frac{\\Delta\\rho}{\\rho_0}$. هنا $0.50\\% = 0.005$:\n$$\\Delta P = (2.0 \\times 10^9)(0.005) = 1.00 \\times 10^7\\text{ N/m}^2$$",
+    "whyWrong": [
+      "فخ النسبة المئوية! ضربت في $0.5$ دون القسمة على $100$ ($0.50\\% = 0.005$)!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "قسمت معامل الحجم على الكسر بدلاً من ضربهما.",
+      "خطأ في القوى العشرية للنسبة المئوية."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_27",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "At a deep ocean trench, the pressure increase is $\\Delta P = 4.0 \\times 10^7\\text{ N/m}^2$. Given seawater bulk modulus $B = 2.2 \\times 10^9\\text{ N/m}^2$, by what percentage does seawater density increase?",
+    "options": [
+      "$0.0182\\%$",
+      "$3.64\\%$",
+      "$1.82\\%$",
+      "$0.91\\%$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "bulk modulus",
+      "pressure",
+      "density"
+    ],
+    "explanation": "التغير النسبي في الكثافة يساوي $\\frac{\\Delta\\rho}{\\rho_0} = \\frac{\\Delta P}{B}$:\n$$\\frac{\\Delta\\rho}{\\rho_0} \\times 100\\% = \\frac{4.0\\times 10^7}{2.2\\times 10^9} \\times 100\\% = 1.82\\%$$",
+    "whyWrong": [
+      "نسيت الضرب في $100$ لتحويل الكسر النسبي إلى نسبة مئوية!",
+      "قيمة مضاعفة لا تطابق $(\\Delta P / B)\\times 100\\%$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نصف النسبة المئوية الصحيحة."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_28",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A submarine emits a sonar pulse into seawater ($B = 2.10 \\times 10^9\\text{ N/m}^2$, $\\rho = 1025\\text{ kg/m}^3$) and detects the reflected echo after $2.40\\text{ s}$. How far away is the underwater obstacle?",
+    "options": [
+      "$3435\\text{ m}$",
+      "$859\\text{ m}$",
+      "$596\\text{ m}$",
+      "$1718\\text{ m}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "echo",
+      "reflection",
+      "bulk modulus"
+    ],
+    "explanation": "1) سرعة الصوت في ماء البحر: $v = \\sqrt{2.10\\times 10^9 / 1025} = 1431.4\\text{ m/s}$.\n2) لأن الصوت يذهب ويعود ($2d = vt$):\n$$d = \\frac{v t}{2} = \\frac{1431.4 \\times 2.40}{2} = 1718\\text{ m}$$",
+    "whyWrong": [
+      "فخ الصدى الأشهر! نسيتَ القسمة على $2$ مع أن النبضة تقطع المسافة ذهاباً وإياباً ($2d = v t$)!",
+      "قسمت على 4 بدل 2.",
+      "قسمت السرعة على الزمن بدل ضربهما!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_29",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A hiker shouts toward a distant cliff and hears the echo $1.60\\text{ s}$ later. If the speed of sound in air is $340\\text{ m/s}$, how far away is the cliff?",
+    "options": [
+      "$272.0\\text{ m}$",
+      "$544.0\\text{ m}$",
+      "$212.5\\text{ m}$",
+      "$136.0\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "echo",
+      "reflection",
+      "wave speed"
+    ],
+    "explanation": "الصوت يقطع المسافة ذهاباً وإياباً ($2d$) خلال زمن الصدى $1.60\\text{ s}$:\n$$d = \\frac{v t}{2} = \\frac{340 \\times 1.60}{2} = 272.0\\text{ m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ الصدى! هذا مجموع مسافة الذهاب والإياب ($2d$) وليس البُعد عن الجرف ($d$)!",
+      "قسمت السرعة على الزمن بدل ضربهما!",
+      "قيمة منقوصة لا تطابق $vt/2$."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_30",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A dolphin emits a $40.0\\text{ kHz}$ sound pulse of wavelength $3.75\\text{ cm}$ in water and hears the echo from a fish $0.24\\text{ s}$ later. How far is the fish from the dolphin?",
+    "options": [
+      "$360.0\\text{ m}$",
+      "$180.0\\text{ m}$",
+      "$18000.0\\text{ m}$",
+      "$90.0\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "echo",
+      "wavelength",
+      "frequency"
+    ],
+    "explanation": "1) سرعة الصوت في الماء: $v = \\lambda f = (0.0375)(40000) = 1500\\text{ m/s}$.\n2) مسافة السمكة: $d = \\frac{v t}{2} = \\frac{1500 \\times 0.24}{2} = 180.0\\text{ m}$.",
+    "whyWrong": [
+      "فخ الصدى! نسيت القسمة على $2$ لمسافة الذهاب والإياب!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تحويل الطول الموجي من $\\text{cm}$ إلى $\\text{m}$.",
+      "قيمة خاطئة لا تطابق $\\lambda f t / 2$."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_31",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A ship's depth sounder sends a sonar pulse vertically downward to the ocean floor at a depth of $900\\text{ m}$. If sound travels at $1500\\text{ m/s}$ in seawater, how long until the **echo** returns to the ship?",
+    "options": [
+      "$0.60\\text{ s}$",
+      "$1.67\\text{ s}$",
+      "$1.20\\text{ s}$",
+      "$2.40\\text{ s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "echo",
+      "reflection",
+      "wave speed"
+    ],
+    "explanation": "النبضة تقطع عمق البحر مرتين (نزولاً ثم صعوداً) بمسافة كلية $2d = 1800\\text{ m}$:\n$$t = \\frac{2d}{v} = \\frac{2 \\times 900}{1500} = 1.20\\text{ s}$$",
+    "whyWrong": [
+      "فخ الصدى! هذا زمن النزول فقط ($d/v$)، أما الصدى فيحتاج ذهاباً وإياباً ($2d/v$)!",
+      "قلبت القسمة إلى $v/d$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "ضربت في 4 بدل 2."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_32",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An ultrasonic pulse reflects off the back face of a $0.60\\text{ m}$ thick steel block ($v = 5000\\text{ m/s}$). How many milliseconds after emission does the reflected echo return to the front detector?",
+    "options": [
+      "$0.12\\text{ ms}$",
+      "$0.0002\\text{ ms}$",
+      "$0.48\\text{ ms}$",
+      "$0.24\\text{ ms}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "echo",
+      "reflection",
+      "longitudinal wave"
+    ],
+    "explanation": "تقطع النبضة مسافة $2d = 2 \\times 0.60 = 1.20\\text{ m}$:\n$$t = \\frac{2d}{v} = \\frac{1.20}{5000} = 2.4 \\times 10^{-4}\\text{ s} = 0.24\\text{ ms}$$",
+    "whyWrong": [
+      "فخ الصدى! هذا زمن العبور باتجاه واحد فقط؛ الصدى المنعكس يستغرق الضعف ($2d/v$)!",
+      "هذه القيمة بالثواني وليست بالملي ثانية.",
+      "قيمة مضاعفة عن زمن الصدى الصحيح.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_33",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A point source emits spherical sound waves uniformly in all directions with a total power of $62.8\\text{ W}$. What is the sound intensity at a distance of $5.0\\text{ m}$ from the source?",
+    "options": [
+      "$0.20\\text{ W/m}^2$",
+      "$0.80\\text{ W/m}^2$",
+      "$1.00\\text{ W/m}^2$",
+      "$2.51\\text{ W/m}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "spherical wave",
+      "power"
+    ],
+    "explanation": "تتوزع القدرة على سطح كرة مساحتها $4\\pi r^2$:\n$$I = \\frac{P}{4\\pi r^2} = \\frac{62.8}{4\\pi (5.0)^2} = \\frac{62.8}{314.16} = 0.20\\text{ W/m}^2$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ مساحة الكرة! قسمت على $\\pi r^2$ (دائرة) بدل مساحة سطح الكرة $4\\pi r^2$!",
+      "نسيت تربيع المسافة $r^2$ في المقام ($I = P / 4\\pi r^2$).",
+      "نسيت $4\\pi$ تماماً من مساحة سطح الكرة."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_34",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A detector $20.0\\text{ m}$ from an isotropic spherical sound source measures an intensity of $2.5 \\times 10^{-3}\\text{ W/m}^2$. What is the total power output of the source?",
+    "options": [
+      "$3.14\\text{ W}$",
+      "$12.57\\text{ W}$",
+      "$0.63\\text{ W}$",
+      "$25.13\\text{ W}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "spherical wave",
+      "power"
+    ],
+    "explanation": "من $I = P / (4\\pi r^2)$ نعزل القدرة:\n$$P = 4\\pi r^2 I = 4\\pi (20.0)^2 (2.5\\times 10^{-3}) = 12.57\\text{ W}$$",
+    "whyWrong": [
+      "فخ! ضربت في $\\pi r^2$ بدل مساحة سطح الكرة الكاملة $4\\pi r^2$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تربيع المسافة $r^2$.",
+      "قيمة مضاعفة عن القدرة الكلية للمصدر."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_35",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A siren radiates $50.0\\text{ W}$ of sound power uniformly in all directions. What is the sound intensity $2.0\\text{ km}$ away?",
+    "options": [
+      "$9.95 \\times 10^{-1}\\text{ W/m}^2$",
+      "$3.98 \\times 10^{-6}\\text{ W/m}^2$",
+      "$9.95 \\times 10^{-7}\\text{ W/m}^2$",
+      "$1.99 \\times 10^{-3}\\text{ W/m}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "spherical wave",
+      "power"
+    ],
+    "explanation": "نحوّل المسافة إلى المتر $r = 2.0\\text{ km} = 2000\\text{ m}$:\n$$I = \\frac{50.0}{4\\pi (2000)^2} = 9.95e-07\\text{ W/m}^2$$",
+    "whyWrong": [
+      "فخ الكيلومتر! نسيتَ تحويل $2.0\\text{ km}$ إلى $2000\\text{ m}$!",
+      "قسمت على $\\pi r^2$ بدلاً من $4\\pi r^2$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نسيت تربيع المسافة $r^2$."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_36",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "The intensity of a spherical wave at a distance of $15.0\\text{ m}$ from the source is $0.450\\text{ W/m}^2$. What is the intensity at a distance of $45.0\\text{ m}$ from the source?",
+    "options": [
+      "$0.150\\text{ W/m}^2$",
+      "$4.05\\text{ W/m}^2$",
+      "$0.225\\text{ W/m}^2$",
+      "$0.050\\text{ W/m}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "spherical wave"
+    ],
+    "explanation": "الشدة تتناسب عكسياً مع مربع البعد ($I_2 / I_1 = (r_1/r_2)^2$):\n$$I_2 = 0.450 \\left(\\frac{15.0}{45.0}\\right)^2 = 0.450 \\times \\frac{1}{9} = 0.050\\text{ W/m}^2$$",
+    "whyWrong": [
+      "فخ التربيع العكسي! الشدة تتناسب عكسياً مع **مربع** المسافة ($1/r^2$) لا $1/r$!",
+      "قلبت النسبة؛ كلما ابتعدنا عن المصدر **تقل** الشدة ولا تزيد!",
+      "قيمة غير صحيحة لا تحقق $I_1 r_1^2 = I_2 r_2^2$.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_37",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A spherical wave has an intensity of $3.2 \\times 10^{-2}\\text{ W/m}^2$ at a distance of $8.0\\text{ m}$. At what distance from the source will the intensity drop to $2.0 \\times 10^{-3}\\text{ W/m}^2$?",
+    "options": [
+      "$32.0\\text{ m}$",
+      "$128.0\\text{ m}$",
+      "$2.0\\text{ m}$",
+      "$16.0\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "spherical wave"
+    ],
+    "explanation": "من $r_2 / r_1 = \\sqrt{I_1 / I_2}$:\n$$r_2 = 8.0 \\sqrt{\\frac{3.2\\times 10^{-2}}{2.0\\times 10^{-3}}} = 8.0 \\sqrt{16} = 8.0 \\times 4 = 32.0\\text{ m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "فخ! نسيت أخذ الجذر التربيعي لنسبة الشدتين؛ عندما تقل الشدة 16 مرة تزداد المسافة $\\sqrt{16} = 4$ مرات!",
+      "لخفض الشدة يجب الابتعاد عن المصدر لا الاقتراب منه.",
+      "مضاعفة المسافة تقلل الشدة للربع ($1/4$) فقط وليس $1/16$."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_38",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "As a spherical earthquake wave spreads outward from its epicenter, its intensity drops to $1/25$ of its value at distance $r_1$ when it reaches distance $r_2$. What is the ratio $r_2 / r_1$?",
+    "options": [
+      "$25.00$",
+      "$5.00$",
+      "$0.20$",
+      "$12.50$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "spherical wave",
+      "ratio"
+    ],
+    "explanation": "لأن $I \\propto 1/r^2$:\n$$\\left(\\frac{r_2}{r_1}\\right)^2 = \\frac{I_1}{I_2} = 25 \\implies \\frac{r_2}{r_1} = \\sqrt{25} = 5.00$$",
+    "whyWrong": [
+      "فخ! نسيت الجذر التربيعي؛ نسبة المسافات هي $\\sqrt{25} = 5$ وليست $25$!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "قلبت النسبة إلى $r_1 / r_2$ مع أن $r_2$ أبعد عن المصدر.",
+      "قسمت على 2 بدلاً من أخذ الجذر التربيعي."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_39",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A spherical wave has an **amplitude** of $2.40\\text{ mm}$ at a distance of $10.0\\text{ m}$ from the source. What is its amplitude at a distance of $40.0\\text{ m}$ from the source?",
+    "options": [
+      "$0.15\\text{ mm}$",
+      "$9.60\\text{ mm}$",
+      "$0.60\\text{ mm}$",
+      "$1.20\\text{ mm}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "amplitude",
+      "spherical wave",
+      "intensity"
+    ],
+    "explanation": "بما أن $I \\propto A^2$ و $I \\propto 1/r^2$، فإن السعة تتناسب عكسياً مع $r$ بدون تربيع ($A \\propto 1/r$):\n$$A_2 = A_1 \\left(\\frac{r_1}{r_2}\\right) = 2.40 \\times \\frac{10.0}{40.0} = 0.60\\text{ mm}$$",
+    "whyWrong": [
+      "فخ السعة vs الشدة! الشدة تتناسب مع $1/r^2$، أما **السعة** $A$ فتتناسب مع $1/r$ فقط!",
+      "قلبت النسبة؛ السعة تقل كلما ابتعدنا عن المصدر.",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات.",
+      "نصف السعة الابتدائية ولا يطابق نسبة المسافات $10/40$."
+    ],
+    "lessonSlideRef": "ch11_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch11_40",
+    "chapter": 11,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "If the amplitude of a periodic wave is **tripled** ($3A$) while its speed and frequency remain unchanged, by what factor does the wave intensity increase?",
+    "options": [
+      "$3.00$",
+      "$6.00$",
+      "$0.11$",
+      "$9.00$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "intensity",
+      "amplitude"
+    ],
+    "explanation": "تتناسب شدة الموجة طردياً مع **مربع** السعة ($I \\propto A^2$):\n$$\\frac{I_{\\text{new}}}{I_{\\text{old}}} = \\left(\\frac{3A}{A}\\right)^2 = 3^2 = 9.00$$",
+    "whyWrong": [
+      "فخ! الشدة تتناسب مع **مربع** السعة ($I \\propto A^2$) وليس السعة مباشرة!",
+      "ضربت في $2$ بدل التربيع ($3^2 = 9$).",
+      "زيادة السعة **ترفع** الشدة ولا تقللها!",
+      "الإجابة الصحيحة وفق قوانين الموجات والاهتزازات."
+    ],
+    "lessonSlideRef": "ch11_s6",
+    "verifiedByPython": true
+  }
+]

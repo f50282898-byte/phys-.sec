@@ -1,0 +1,453 @@
+{
+  "id": "exam_3",
+  "titleAr": "امتحان متوقع 2",
+  "subtitleAr": "15 سؤالًا تركز على أفخاخ التحويلات والإشارات والصدى — 40 دقيقة",
+  "durationSeconds": 2400,
+  "questions": [
+    {
+      "id": "exam3_q01",
+      "chapter": 4,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A wooden block rests on an adjustable ramp as shown where $\\mu_s = 0.58$. At what tilt angle $\\theta$ does the block just begin to slide down?",
+      "options": [
+        "$30.1^\\circ$",
+        "$35.5^\\circ$",
+        "$54.5^\\circ$",
+        "$59.9^\\circ$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">θ?°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">m</text></g><text x=\"200\" y=\"178\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">mu_s = 0.58</text></svg>",
+      "keywords": [
+        "verge of slipping",
+        "incline",
+        "static friction"
+      ],
+      "explanation": "عند وشك الانزلاق يكون $\\tan\\theta = \\mu_s = 0.58$:\n$$\\theta = \\tan^{-1}(0.58) = 30.1^\\circ$$",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ الدالة العكسية! الشرط هو $\\tan\\theta = \\mu_s$ وليس $\\sin\\theta = \\mu_s$!",
+        "استخدمت $\\cos^{-1}(\\mu_s)$ بدل $\\tan^{-1}(\\mu_s)$.",
+        "أوجدت الزاوية المتممة ($90^\\circ - \\theta$) بدلاً من زاوية الميل."
+      ],
+      "lessonSlideRef": "ch4_s5",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q02",
+      "chapter": 4,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "Two blocks ($m_1 = 5\\text{ kg}$ on the left, $m_2 = 10\\text{ kg}$ on the right) are joined by a massless rope on a rough horizontal floor ($\\mu_k = 0.20$) as shown. A rightward force $F = 90\\text{ N}$ pulls $m_2$. Find the rope tension $T$. ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$60.0\\text{ N}$",
+        "$30.0\\text{ N}$",
+        "$20.0\\text{ N}$",
+        "$90.0\\text{ N}$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 140\" width=\"380\" height=\"140\"><rect width=\"380\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"20\" y1=\"104\" x2=\"360\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"46\" y=\"60\" width=\"60\" height=\"44\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"76\" y=\"87\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">5 kg</text><line x1=\"106\" y1=\"82\" x2=\"174\" y2=\"82\" stroke=\"#111827\" stroke-width=\"2.5\"/><text x=\"140\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">T</text><rect x=\"174\" y=\"54\" width=\"68\" height=\"50\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"208\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">10 kg</text><line x1=\"242\" y1=\"79\" x2=\"320\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"332,79 318,72 318,86\" fill=\"#0284C7\"/><text x=\"290\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 90 N</text><text x=\"190\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">mu_k = 0.20</text></svg>",
+      "keywords": [
+        "tension",
+        "kinetic friction"
+      ],
+      "explanation": "1) التسارع المشترك: $a = \\frac{90 - 0.20(150)}{15} = 4.0\\text{ m/s}^2$.\n2) من الكتلة الخلفية $m_1$: $T = m_1 a + \\mu_k m_1 g = 5(4.0) + 0.20(50) = 30.0\\text{ N}$ (وتختصر $T = F \\frac{m_1}{m_1+m_2} = 30.0\\text{ N}$).",
+      "whyWrong": [
+        "فخ! ضربت في نسبة الكتلة الأمامية $m_2$ بدل الكتلة المسحوبة خلف الحبل $m_1$!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "نسيت إضافة احتكاك الكتلة الخلفية $f_{k1} = 10\\text{ N}$ في معادلة $T - f_{k1} = m_1 a$!",
+        "الشد في الحبل بين الكتلتين أصغر دائماً من القوة الخارجية $F$."
+      ],
+      "lessonSlideRef": "ch4_s7",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q03",
+      "chapter": 6,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A $7.0\\text{ kg}$ crate is pulled $12.0\\text{ m}$ **up** a $30^\\circ$ incline as shown. What is the work done by the **gravitational force** on the crate? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$+420.0\\text{ J}$",
+        "$-727.5\\text{ J}$",
+        "$-420.0\\text{ J}$",
+        "$-840.0\\text{ J}$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">7 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">d = 12 m</text></g></svg>",
+      "keywords": [
+        "gravitational work",
+        "incline"
+      ],
+      "explanation": "الارتفاع الرأسي الذي صعده الصندوق هو $h = d\\sin 30^\\circ = 12.0(0.5) = 6.0\\text{ m}$. وبما أن الحركة للأعلى عكس الجاذبية:\n$$W_g = -mgh = -(7.0)(10)(6.0) = -420.0\\text{ J}$$",
+      "whyWrong": [
+        "فخ الإشارة! الصندوق يصعد للأعلى عكس الجاذبية، لذا شغل الجاذبية **سالب**!",
+        "استخدمت $\\cos 30^\\circ$ بدل الارتفاع الرأسي $h = d\\sin 30^\\circ$!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "ضربت في طول السطح المائل $12\\text{ m}$ بدل الارتفاع الرأسي $6\\text{ m}$."
+      ],
+      "lessonSlideRef": "ch6_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q04",
+      "chapter": 6,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "How much net work must the brakes perform to stop a $1600\\text{ kg}$ van traveling at $72\\text{ km/hr}$?",
+      "options": [
+        "$3.20 \\times 10^{5}\\text{ J}$",
+        "$-4.15 \\times 10^{6}\\text{ J}$",
+        "$-6.40 \\times 10^{5}\\text{ J}$",
+        "$-3.20 \\times 10^{5}\\text{ J}$"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "stop",
+        "kinetic energy",
+        "net work"
+      ],
+      "explanation": "1) السرعة بالمتر لكل ثانية: $v_i = 72 / 3.6 = 20.0\\text{ m/s}$.\n2) الشغل المحصّل: $W_{\\text{net}} = 0 - \\frac{1}{2}(1600)(20.0)^2 = -3.20 \\times 10^5\\text{ J}$.",
+      "whyWrong": [
+        "فخ الإشارة! التوقف يُنقص الطاقة الحركية إلى صفر فيكون الشغل الكلي **سالباً**.",
+        "فخ التحويل! نسيت قسمة $72\\text{ km/hr}$ على $3.6$ للحصول على $20\\text{ m/s}$!",
+        "نسيت معامل $\\frac{1}{2}$ في الطاقة الحركية.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة."
+      ],
+      "lessonSlideRef": "ch6_s4",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q05",
+      "chapter": 6,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A delivery truck cruises at a constant velocity of $108\\text{ km/hr}$ against a resistive drag force of $800\\text{ N}$. What power does the engine deliver in **horsepower**? ($1\\text{ hp} = 746\\text{ W}$)",
+      "options": [
+        "$32.2\\text{ hp}$",
+        "$115.8\\text{ hp}$",
+        "$24000\\text{ hp}$",
+        "$16.1\\text{ hp}$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "power",
+        "horsepower",
+        "constant velocity"
+      ],
+      "explanation": "1) نحوّل السرعة: $v = 108 / 3.6 = 30.0\\text{ m/s}$.\n2) القدرة بالواط: $P = Fv = 800 \\times 30.0 = 24000\\text{ W}$.\n3) بالحصان: $P = 24000 / 746 = 32.2\\text{ hp}$.",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ التحويل! نسيت تحويل $108\\text{ km/hr}$ إلى $30\\text{ m/s}$ بالقسمة على $3.6$!",
+        "هذه هي القدرة بالواط ($24000\\text{ W}$) ونسيت القسمة على $746$ لتحويلها إلى حصان!",
+        "قيمة خاطئة لا تطابق $Fv / 746$."
+      ],
+      "lessonSlideRef": "ch6_s8",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q06",
+      "chapter": 8,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "In the figure shown, a $95\\text{ N}$ force acts downward at $53^\\circ$ to the rod at a distance $r = 50\\text{ cm}$ from the left pivot. Taking counterclockwise as positive, find the torque about the pivot.",
+      "options": [
+        "$+37.94\\text{ N}\\cdot\\text{m}$",
+        "$-37.94\\text{ N}\\cdot\\text{m}$",
+        "$-28.59\\text{ N}\\cdot\\text{m}$",
+        "$-3793.5\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r = 50 cm</text><line x1=\"255\" y1=\"115\" x2=\"289.9\" y2=\"161.3\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"294.7,167.7 282.7,161.7 292.3,154.5\" fill=\"#0284C7\"/><text x=\"277\" y=\"135\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">53°</text><text x=\"306.7\" y=\"176.0\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 95 N</text></svg>",
+      "keywords": [
+        "torque",
+        "clockwise"
+      ],
+      "explanation": "نحوّل $r = 0.50\\text{ m}$ والدوران مع عقارب الساعة (سالب):\n$$\\tau = -(0.50)(95)\\sin 53^\\circ = -37.94\\text{ N}\\cdot\\text{m}$$",
+      "whyWrong": [
+        "فخ الإشارة! هذه القوة تدير القضيب مع عقارب الساعة فتكون سالبة ($-$)!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ! استخدمت $\\cos 53^\\circ$ بدل $\\sin 53^\\circ$.",
+        "فخ الوحدات! نسيت تحويل $50\\text{ cm}$ إلى $0.50\\text{ m}$."
+      ],
+      "lessonSlideRef": "ch8_s4",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q07",
+      "chapter": 8,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A massless $2.0\\text{ m}$ horizontal rod is pivoted at $x = 0.5\\text{ m}$ as shown. Forces act on it: $F_1 = 40\\text{ N}$ downward at $x = 0.0\\text{ m}$, $F_2 = 50\\text{ N}$ downward at $30^\\circ$ to the rod at $x = 1.5\\text{ m}$, and $F_3 = 20\\text{ N}$ downward at $x = 2.0\\text{ m}$. Find the net torque about the pivot.",
+      "options": [
+        "$+35.00\\text{ N}\\cdot\\text{m}$",
+        "$-60.00\\text{ N}\\cdot\\text{m}$",
+        "$-35.00\\text{ N}\\cdot\\text{m}$",
+        "$-53.30\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"126.0,114 116.0,130 136.0,130\" fill=\"#111827\"/><text x=\"126.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (0.5 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">40N</text><circle cx=\"294.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"294.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.5m</text><line x1=\"294.0\" y1=\"114\" x2=\"322.0\" y2=\"156\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"327.0,164 312.8,153 323.8,152\" fill=\"#0284C7\"/><text x=\"330.4\" y=\"180\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">50N(30°)</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">2.0m</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">20N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 2.0 m rod</text></svg>",
+      "keywords": [
+        "net torque",
+        "pivot",
+        "clockwise"
+      ],
+      "explanation": "1) $\\tau_1 = +(0.5)(40) = +20.0\\text{ N}\\cdot\\text{m}$ (عكس العقارب).\n2) $\\tau_2 = -(1.0)(50)\\sin 30^\\circ = -25.0\\text{ N}\\cdot\\text{m}$ (مع العقارب).\n3) $\\tau_3 = -(1.5)(20) = -30.0\\text{ N}\\cdot\\text{m}$ (مع العقارب).\n$$\\tau_{\\text{net}} = 20 - 25 - 30 = -35.00\\text{ N}\\cdot\\text{m}$$",
+      "whyWrong": [
+        "قلبت إشارة العزم المحصّل (+ عكس العقارب / - مع العقارب).",
+        "نسيت ضرب القوة المائلة $F_2$ في $\\sin 30^\\circ$!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "استخدمت $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ للقوة $F_2$!"
+      ],
+      "lessonSlideRef": "ch8_s6",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q08",
+      "chapter": 9,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A brass bar ($Y = 1.0 \\times 10^{11}\\text{ N/m}^2$) has length $L_0 = 2.5\\text{ m}$ and cross-sectional area $6.0\\text{ cm}^2$. Find its equivalent Hooke's law spring constant $k$.",
+      "options": [
+        "$2.40 \\times 10^{11}\\text{ N/m}$",
+        "$2.40 \\times 10^{9}\\text{ N/m}$",
+        "$1.50 \\times 10^{8}\\text{ N/m}$",
+        "$2.40 \\times 10^{7}\\text{ N/m}$"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "Hooke's law",
+        "spring constant",
+        "Young's modulus"
+      ],
+      "explanation": "نحوّل المساحة $A = 6.0\\text{ cm}^2 = 6.0 \\times 10^{-4}\\text{ m}^2$:\n$$k = \\frac{A Y}{L_0} = \\frac{(6.0\\times 10^{-4})(1.0\\times 10^{11})}{2.5} = 2.40 \\times 10^7\\text{ N/m}$$",
+      "whyWrong": [
+        "فخ الوحدات! نسيت تحويل $6.0\\text{ cm}^2$ إلى $\\text{m}^2$ بالضرب في $10^{-4}$!",
+        "ضربت في $10^{-2}$ بدل $10^{-4}$ لتحويل المساحة!",
+        "ضربت في $L_0$ بدل القسمة عليها ($k = AY/L_0$).",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة."
+      ],
+      "lessonSlideRef": "ch9_s5",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q09",
+      "chapter": 9,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A bone has a compressive fracture strength of $1.6 \\times 10^8\\text{ N/m}^2$. What minimum cross-sectional area in $\\text{cm}^2$ is required to withstand a compressive load of $7.2 \\times 10^4\\text{ N}$ without fracturing?",
+      "options": [
+        "$4.50\\text{ cm}^2$",
+        "$0.00045\\text{ cm}^2$",
+        "$45.0\\text{ cm}^2$",
+        "$2.25\\text{ cm}^2$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "fracture",
+        "ultimate strength",
+        "cross-sectional area"
+      ],
+      "explanation": "نستخدم شرط الكسر $A_{\\min} = F / \\sigma_{\\max}$:\n$$A_{\\min} = \\frac{7.2 \\times 10^4}{1.6 \\times 10^8} = 4.50 \\times 10^{-4}\\text{ m}^2 = 4.50\\text{ cm}^2$$",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "هذه المساحة بالمتر المربع وليست بـ $\\text{cm}^2$ (نسيت الضرب في $10^4$).",
+        "خطأ في القوى العشرية للتحويل.",
+        "مساحة غير كافية وتنكسر تحت الحمل المعطى."
+      ],
+      "lessonSlideRef": "ch9_s7",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q10",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A block of ice ($\\rho = 900\\text{ kg/m}^3$) floats in dense Dead Sea brine ($\\rho = 1200\\text{ kg/m}^3$) as shown. What percentage of the ice block stays **above** the brine surface?",
+      "options": [
+        "$75.0\\%$",
+        "$25.0\\%$",
+        "$10.0\\%$",
+        "$33.3\\%$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Ice (900 kg/m3)</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">% above = ?</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Brine (1200)</text></svg>",
+      "keywords": [
+        "above water",
+        "submerged",
+        "Archimedes"
+      ],
+      "explanation": "1) النسبة المغمورة = $900 / 1200 = 75.0\\%$.\n2) النسبة البارزة **فوق السطح** = $100\\% - 75.0\\% = 25.0\\%$.",
+      "whyWrong": [
+        "فخ المكمل! $75.0\\%$ هي النسبة **المغمورة** تحت السطح، أما المطلوب فهو النسبة **فوق السطح** ($100\\% - 75\\% = 25\\%$)!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "استخدمت كثافة الماء العذب $1000$ بدل كثافة محلول البحر الميت $1200\\text{ kg/m}^3$!",
+        "نسبة خاطئة لا تحقق $1 - \\rho_{\\text{ice}}/\\rho_{\\text{brine}}$."
+      ],
+      "lessonSlideRef": "ch10_s6",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q11",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A water pump fills a $420\\text{ L}$ storage tank in $3.5\\text{ min}$. What is the volume flow rate $Q$ in $\\text{m}^3\\text{/s}$? ($1\\text{ m}^3 = 1000\\text{ L}$)",
+      "options": [
+        "$2.00 \\times 10^{0}\\text{ m}^3\\text{/s}$",
+        "$1.20 \\times 10^{-1}\\text{ m}^3\\text{/s}$",
+        "$2.00 \\times 10^{-3}\\text{ m}^3\\text{/s}$",
+        "$4.00 \\times 10^{-3}\\text{ m}^3\\text{/s}$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "flow rate",
+        "volume"
+      ],
+      "explanation": "1) الحجم بالمتر المكعب: $\\Delta V = 420 / 1000 = 0.420\\text{ m}^3$.\n2) الزمن بالثواني: $\\Delta t = 3.5 \\times 60 = 210\\text{ s}$.\n3) $Q = 0.420 / 210 = 2.00 \\times 10^{-3}\\text{ m}^3\\text{/s}$.",
+      "whyWrong": [
+        "فخ اللتر! نسيت تحويل $420\\text{ L}$ إلى $0.420\\text{ m}^3$ بالقسمة على $1000$!",
+        "فخ الدقائق! قسمت على $3.5\\text{ min}$ دون تحويلها إلى $210\\text{ s}$!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قيمة مضاعفة عن معدل التدفق الحقيقي."
+      ],
+      "lessonSlideRef": "ch10_s7",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q12",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A fluid flows at $v_1 = 1.2\\text{ m/s}$ through a pipe of radius $r_1 = 7.5\\text{ cm}$ that tapers down to $r_2 = 2.5\\text{ cm}$ as shown. Find the fluid speed $v_2$ in the tapered section.",
+      "options": [
+        "$3.60\\text{ m/s}$",
+        "$0.13\\text{ m/s}$",
+        "$5.40\\text{ m/s}$",
+        "$10.80\\text{ m/s}$"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 1.2 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r1 = 7.5 cm</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2 = ?</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r2 = 2.5 cm</text></svg>",
+      "keywords": [
+        "continuity equation",
+        "radius"
+      ],
+      "explanation": "من معادلة الاستمرارية $v_2 = v_1 (r_1 / r_2)^2$:\n$$v_2 = 1.2 \\left(\\frac{7.5}{2.5}\\right)^2 = 1.2 \\times 9 = 10.80\\text{ m/s}$$",
+      "whyWrong": [
+        "فخ التربيع! نسيت تربيع نسبة أنصاف الأقطار $(r_1/r_2)^2 = 3^2 = 9$!",
+        "عكست النسبة؛ في المقطع الأضيق تزداد السرعة لا تقل.",
+        "قيمة منقوصة لا تحقق $r_1^2 v_1 = r_2^2 v_2$.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة."
+      ],
+      "lessonSlideRef": "ch10_s8",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q13",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "theory",
+      "stem": "A standard tire pressure gauge connected to a flat car tire reads **$0\\text{ atm}$**. What is the actual **absolute** air pressure inside that tire?",
+      "options": [
+        "$1\\text{ atm}$ (equal to outside atmospheric pressure)",
+        "$0\\text{ Pa}$ (a complete vacuum)",
+        "$2\\text{ atm}$",
+        "$-1\\text{ atm}$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "gauge pressure",
+        "absolute pressure",
+        "atmospheric pressure"
+      ],
+      "explanation": "مقياس الإطار يقيس **الفرق** فوق الضغط الجوي ($P_{\\text{gauge}} = P_{\\text{abs}} - P_{\\text{atm}}$). فعندما يقرأ المقياس صفراً، فهذا يعني أن $P_{\\text{abs}} = P_{\\text{atm}} = 1\\text{ atm}$.",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ ضغط المقياس! قراءة $0$ تعني أن الضغط الداخلي مساوٍ للضغط الجوي الخارجي، وليس فراغاً!",
+        "القيمة $2\\text{ atm}$ مطلقاً تعطي قراءة مقياس قدرها $1\\text{ atm}$ وليس $0$.",
+        "الضغط المطلق كمية موجبة دائماً ولا يمكن أن يكون سالباً."
+      ],
+      "lessonSlideRef": "ch10_s2",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q14",
+      "chapter": 11,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A research vessel sends a sonar pulse into water ($B = 2.25 \\times 10^9\\text{ N/m}^2$, $\\rho = 1000\\text{ kg/m}^3$) and receives the seabed **echo** $1.80\\text{ s}$ later. How deep is the seabed?",
+      "options": [
+        "$2700\\text{ m}$",
+        "$1350\\text{ m}$",
+        "$675\\text{ m}$",
+        "$833\\text{ m}$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "echo",
+        "bulk modulus",
+        "reflection"
+      ],
+      "explanation": "1) سرعة الصوت في الماء: $v = \\sqrt{2.25\\times 10^9 / 1000} = 1500\\text{ m/s}$.\n2) لأن الزمن يشمل النزول والعودة ($2d = vt$):\n$$d = \\frac{1500 \\times 1.80}{2} = 1350\\text{ m}$$",
+      "whyWrong": [
+        "فخ الصدى! نسيت القسمة على $2$ مع أن النبضة تقطع العمق ذهاباً وإياباً ($2d = vt$)!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قسمت على 4 بدل 2.",
+        "قسمت السرعة على الزمن بدل ضربهما!"
+      ],
+      "lessonSlideRef": "ch11_s4",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam3_q15",
+      "chapter": 11,
+      "category": "mock_exam",
+      "type": "theory",
+      "stem": "A guitarist plucks a string harder so that the wave **amplitude doubles** ($2A$), while keeping string tension $T$, mass density $\\mu$, and frequency unchanged. How do the wave speed $v$ and wave intensity $I$ change?",
+      "options": [
+        "Both wave speed $v$ and intensity $I$ double",
+        "Wave speed $v$ doubles, and intensity $I$ stays unchanged",
+        "Wave speed $v$ remains **unchanged**, and intensity $I$ becomes **$4$ times** larger",
+        "Wave speed $v$ stays unchanged, and intensity $I$ doubles"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "wave speed",
+        "intensity",
+        "amplitude"
+      ],
+      "explanation": "1) سرعة الموجة على الوتر $v = \\sqrt{T/\\mu}$ تعتمد على الوسط فقط ولا تتأثر بالسعة.\n2) الشدة تتناسب طردياً مع مربع السعة ($I \\propto A^2$)، فمضاعفة $A$ تضرب الشدة في $2^2 = 4$.",
+      "whyWrong": [
+        "فخ مزدوج! السرعة يحددها الوسط ($\\sqrt{T/\\mu}$) فقط، والشدة تتناسب مع **مربع** السعة ($2^2 = 4$)!",
+        "السعة لا تغير سرعة الموجة إطلاقاً، بل تغير طاقتها وشدتها.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "الشدة تتناسب مع $A^2$، لذا مضاعفة السعة ترفع الشدة $4$ مرات لا مرتين!"
+      ],
+      "lessonSlideRef": "ch11_s6",
+      "verifiedByPython": true
+    }
+  ]
+}

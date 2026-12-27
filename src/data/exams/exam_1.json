@@ -1,0 +1,455 @@
+{
+  "id": "exam_1",
+  "titleAr": "امتحان أسئلة سنوات",
+  "subtitleAr": "15 سؤالًا بنمط أسئلة السنوات السابقة بأرقام جديدة — 40 دقيقة",
+  "durationSeconds": 2400,
+  "questions": [
+    {
+      "id": "exam1_q01",
+      "chapter": 9,
+      "category": "mock_exam",
+      "type": "theory",
+      "stem": "Which of the following is the SI unit of Young's modulus $Y$?",
+      "options": [
+        "$\\text{N/m}^2$",
+        "$\\text{N}\\cdot\\text{m}$",
+        "$\\text{N/m}$",
+        "Dimensionless (no unit)"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "Young's modulus",
+        "stress",
+        "strain"
+      ],
+      "explanation": "معامل يونغ يساوي الإجهاد مقسوماً على الانفعال ($Y = \\sigma / \\varepsilon$). ولأن الانفعال بلا وحدات، فإن معامل يونغ يأخذ نفس وحدة الإجهاد والضغط وهي $\\text{N/m}^2$ (الباسكال).",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "هذه وحدة الشغل أو العزم وليست وحدة معامل يونغ.",
+        "هذه وحدة ثابت النابض $k$، أما معامل يونغ فوحدته $\\text{N/m}^2$.",
+        "الانفعال $\\varepsilon$ هو الذي بلا وحدات، أما $Y = \\sigma/\\varepsilon$ فله وحدة الإجهاد $\\text{N/m}^2$."
+      ],
+      "lessonSlideRef": "ch9_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q02",
+      "chapter": 4,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A horizontal pulling force of $55\\text{ N}$ keeps a $22\\text{ kg}$ wooden crate sliding at constant speed along a rough floor as shown. Calculate $\\mu_k$. ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$2.50$",
+        "$0.25$",
+        "$4.00$",
+        "$0.50$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 140\" width=\"360\" height=\"140\"><rect width=\"360\" height=\"140\" fill=\"#FFFFFF\"/><line x1=\"25\" y1=\"104\" x2=\"335\" y2=\"104\" stroke=\"#111827\" stroke-width=\"2.5\"/><rect x=\"75\" y=\"54\" width=\"84\" height=\"50\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"117\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">22 kg</text><line x1=\"159\" y1=\"79\" x2=\"255\" y2=\"79\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"267,79 253,72 253,86\" fill=\"#0284C7\"/><text x=\"215\" y=\"67\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F = 55 N</text><text x=\"180\" y=\"126\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">Constant speed</text></svg>",
+      "keywords": [
+        "constant speed",
+        "kinetic friction"
+      ],
+      "explanation": "لأن الصندوق يتحرك بسرعة ثابتة (**constant speed**)، فإن $F = f_k = \\mu_k mg$:\n$$\\mu_k = \\frac{55}{22 \\times 10} = \\frac{55}{220} = 0.25$$",
+      "whyWrong": [
+        "فخ! نسيت ضرب الكتلة في $g = 10$ للحصول على القوة العمودية $N = mg = 220\\text{ N}$.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قلبت القانون إلى $N / F$؛ معامل الاحتكاك يكون أصغر من $1$ غالباً ($F/N$).",
+        "قيمة مضاعفة لا تحقق $F = \\mu_k m g$."
+      ],
+      "lessonSlideRef": "ch4_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q03",
+      "chapter": 9,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "Two spheres of masses $M = 6.3\\text{ kg}$ (left) and $m = 3.5\\text{ kg}$ (right) are balanced on a negligible-mass horizontal rod as shown. What is the ratio $b/a$?",
+      "options": [
+        "$0.56$",
+        "$2.80$",
+        "$1.80$",
+        "$0.64$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 165\" width=\"380\" height=\"165\"><rect width=\"380\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"50\" y=\"96\" width=\"280\" height=\"10\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"150.8,106 136.8,128 164.8,128\" fill=\"#111827\"/><circle cx=\"68\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">M = 6.3 kg</text><circle cx=\"312\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"312\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">m = 3.5 kg</text><line x1=\"68\" y1=\"138\" x2=\"150.8\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"109.4\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">a</text><line x1=\"150.8\" y1=\"138\" x2=\"312\" y2=\"138\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"231.4\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">b</text></svg>",
+      "keywords": [
+        "balanced",
+        "ratio",
+        "static equilibrium"
+      ],
+      "explanation": "من شرط الاتزان الدوراني حول نقطة الارتكاز: $M g a = m g b \\implies M a = m b$:\n$$\\frac{b}{a} = \\frac{M}{m} = \\frac{6.3}{3.5} = 1.80$$",
+      "whyWrong": [
+        "فخ! هذه هي النسبة المقلوبة $a/b = m/M$، والمطلوب في السؤال هو $b/a$!",
+        "طرحت الكتلتين بدل قسمتهما حسب توازن العزوم $M a = m b$.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قسمت على مجموع الكتلتين بدل نسبة $M / m$."
+      ],
+      "lessonSlideRef": "ch9_s2",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q04",
+      "chapter": 9,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A massless $100\\text{ cm}$ bar is balanced on a fulcrum at the $50\\text{ cm}$ mark under three downward forces as shown: $F_1 = 30\\text{ N}$ at $0\\text{ cm}$, $F_2$ at $35\\text{ cm}$, and $F_3 = 45\\text{ N}$ at $100\\text{ cm}$. Determine $F_2$.",
+      "options": [
+        "$21.4\\text{ N}$",
+        "$250.0\\text{ N}$",
+        "$15.0\\text{ N}$",
+        "$50.0\\text{ N}$"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (50 cm)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0cm</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><circle cx=\"159.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"159.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">35cm</text><line x1=\"159.6\" y1=\"114\" x2=\"159.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"159.6,170 154.1,158 165.1,158\" fill=\"#0284C7\"/><text x=\"159.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=?</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">100cm</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=45N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Balanced 100 cm bar</text></svg>",
+      "keywords": [
+        "static equilibrium",
+        "pivot",
+        "balanced"
+      ],
+      "explanation": "نحسب أذرع القوى من نقطة الارتكاز ($50\\text{ cm}$): $r_1 = 50\\text{ cm}$، $r_2 = 50 - 35 = 15\\text{ cm}$، $r_3 = 50\\text{ cm}$.\nمن $\\sum\\tau = 0$:\n$$30(0.50) + F_2(0.15) = 45(0.50) \\implies 15 + 0.15 F_2 = 22.5 \\implies F_2 = 50.0\\text{ N}$$",
+      "whyWrong": [
+        "فخ التكنو! عوضت قراءة المسطرة $35\\text{ cm}$ بدل بُعد القوة عن الارتكاز ($50 - 35 = 15\\text{ cm}$)!",
+        "جمعت عزم $F_1$ مع $F_3$ بدل طرحه رغم أنهما على جهتين متقابلتين للارتكاز.",
+        "طرحت $45 - 30$ دون اعتبار اختلاف الأذرع عن نقطة الارتكاز.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة."
+      ],
+      "lessonSlideRef": "ch9_s1",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q05",
+      "chapter": 6,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "What net work is required to bring an $1100\\text{ kg}$ sedan moving at $144\\text{ km/hr}$ to a complete halt?",
+      "options": [
+        "$-8.80 \\times 10^{5}\\text{ J}$",
+        "$8.80 \\times 10^{5}\\text{ J}$",
+        "$-1.14 \\times 10^{7}\\text{ J}$",
+        "$-1.76 \\times 10^{6}\\text{ J}$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "stop",
+        "kinetic energy",
+        "net work"
+      ],
+      "explanation": "1) نحوّل السرعة إلى $\\text{m/s}$: $v_i = 144 / 3.6 = 40.0\\text{ m/s}$.\n2) من مبرهنة الشغل والطاقة مع $v_f = 0$:\n$$W_{\\text{net}} = 0 - \\frac{1}{2}(1100)(40.0)^2 = -8.80 \\times 10^5\\text{ J}$$",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ الإشارة! لإيقاف السيارة تنقص الطاقة الحركية ($K_f = 0$) فيكون الشغل المحصّل **سالباً**!",
+        "فخ التحويل! نسيت تحويل السرعة من $\\text{km/hr}$ إلى $\\text{m/s}$ بالقسمة على $3.6$!",
+        "نسيت معامل $\\frac{1}{2}$ في الطاقة الحركية $K = \\frac{1}{2}mv^2$."
+      ],
+      "lessonSlideRef": "ch6_s4",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q06",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "In the open U-tube manometer shown, the trapped gas has an absolute pressure of $1.13 \\times 10^5\\text{ Pa}$ and the liquid column difference is $h = 25\\text{ cm}$. Calculate the fluid density. ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$48.0\\text{ kg/m}^3$",
+        "$4800\\text{ kg/m}^3$",
+        "$45200\\text{ kg/m}^3$",
+        "$2400\\text{ kg/m}^3$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><circle cx=\"85\" cy=\"70\" r=\"32\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"85\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">1.13e5 Pa</text><path d=\"M 117,62 L 150,62 L 150,145 Q 150,165 170,165 L 220,165 Q 240,165 240,145 L 240,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 117,80 L 134,80 L 134,150 Q 134,179 164,179 L 226,179 Q 256,179 256,150 L 256,26\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 136,118 L 148,118 L 148,146 Q 148,167 169,167 L 221,167 Q 242,167 242,146 L 242,56 L 254,56 L 254,149 Q 254,177 225,177 L 165,177 Q 136,177 136,149 Z\" fill=\"#BAE6FD\"/><line x1=\"132\" y1=\"118\" x2=\"278\" y2=\"118\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><line x1=\"272\" y1=\"56\" x2=\"272\" y2=\"118\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"272,56 268,64 276,64\" fill=\"#0284C7\"/><polygon points=\"272,118 268,110 276,110\" fill=\"#0284C7\"/><text x=\"312\" y=\"92\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">h = 25 cm</text><text x=\"248\" y=\"18\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Open (Patm)</text></svg>",
+      "keywords": [
+        "manometer",
+        "U-tube",
+        "density"
+      ],
+      "explanation": "1) نحوّل الارتفاع $h = 25\\text{ cm} = 0.25\\text{ m}$.\n2) نطرح الضغط الجوي من الضغط المطلق للغاز:\n$$\\rho = \\frac{1.13\\times 10^5 - 1.01\\times 10^5}{10 \\times 0.25} = \\frac{12000}{2.5} = 4800\\text{ kg/m}^3$$",
+      "whyWrong": [
+        "فخ الوحدات! نسيت تحويل $25\\text{ cm}$ إلى $0.25\\text{ m}$.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ الضغط الجوي! نسيت طرح $P_{\\text{atm}} = 1.01\\times 10^5\\text{ Pa}$ من ضغط الغاز المطلق.",
+        "قيمة غير صحيحة لا تحقق $P_{\\text{gas}} - P_{\\text{atm}} = \\rho g h$."
+      ],
+      "lessonSlideRef": "ch10_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q07",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A horizontal water conduit narrows from radius $r_1 = 0.08\\text{ m}$ to radius $r_2 = 0.04\\text{ m}$ as shown. If water flows at $2.5\\text{ m/s}$ in the wider part, what is its speed in the narrower part?",
+      "options": [
+        "$5.0\\text{ m/s}$",
+        "$0.62\\text{ m/s}$",
+        "$10.0\\text{ m/s}$",
+        "$20.0\\text{ m/s}$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 155\" width=\"380\" height=\"155\"><rect width=\"380\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 30,30 L 145,30 Q 175,30 195,52 L 350,52 L 350,104 L 195,104 Q 175,126 145,126 L 30,126 Z\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"55\" y1=\"78\" x2=\"112\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"122,78 110,72 110,84\" fill=\"#0284C7\"/><text x=\"88\" y=\"66\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v1 = 2.5 m/s</text><text x=\"88\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r1 = 0.08 m</text><line x1=\"238\" y1=\"78\" x2=\"310\" y2=\"78\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"320,78 308,72 308,84\" fill=\"#0284C7\"/><text x=\"278\" y=\"42\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v2 = ?</text><text x=\"278\" y=\"124\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">r2 = 0.04 m</text></svg>",
+      "keywords": [
+        "continuity equation",
+        "radius"
+      ],
+      "explanation": "من معادلة الاستمرارية $r_1^2 v_1 = r_2^2 v_2$:\n$$v_2 = 2.5 \\left(\\frac{0.08}{0.04}\\right)^2 = 2.5 \\times 4 = 10.0\\text{ m/s}$$",
+      "whyWrong": [
+        "فخ الاستمرارية! نسيت تربيع نسبة الأنصاف أقطار $(r_1/r_2)^2 = 4$ لأن المساحة $\\pi r^2$!",
+        "قلبت النسبة؛ تضيّق الأنبوب يزيد السرعة ولا يقللها.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قيمة مضاعفة عن السرعة الصحيحة."
+      ],
+      "lessonSlideRef": "ch10_s8",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q08",
+      "chapter": 6,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A $55\\text{ kg}$ skier glides down a frictionless slope and reaches the bottom point A with kinetic energy $9900\\text{ J}$ as shown. What maximum height $h$ will the skier climb up the opposite slope? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$180.0\\text{ m}$",
+        "$9.0\\text{ m}$",
+        "$36.0\\text{ m}$",
+        "$18.0\\text{ m}$"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 155\" width=\"360\" height=\"155\"><rect width=\"360\" height=\"155\" fill=\"#FFFFFF\"/><path d=\"M 35,34 Q 95,126 155,126 Q 218,126 305,40\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"155\" y1=\"126\" x2=\"318\" y2=\"126\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><circle cx=\"155\" cy=\"118\" r=\"7\" fill=\"#0284C7\"/><text x=\"155\" y=\"145\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">A</text><text x=\"155\" y=\"102\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0284C7\">K = 9900 J</text><line x1=\"305\" y1=\"40\" x2=\"305\" y2=\"126\" stroke=\"#0284C7\" stroke-width=\"2\"/><polygon points=\"305,40 301,49 309,49\" fill=\"#0284C7\"/><polygon points=\"305,126 301,117 309,117\" fill=\"#0284C7\"/><text x=\"322\" y=\"88\" font-family=\"Segoe UI, Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#111827\">h</text></svg>",
+      "keywords": [
+        "frictionless",
+        "kinetic energy",
+        "potential energy"
+      ],
+      "explanation": "لأن المسار أملس (**frictionless**)، تتحول كل الطاقة الحركية عند A إلى طاقة وضع عند أقصى ارتفاع ($v = 0$):\n$$mgh = K_A \\implies h = \\frac{9900}{55 \\times 10} = 18.0\\text{ m}$$",
+      "whyWrong": [
+        "نسيت القسمة على $g = 10\\text{ m/s}^2$ في $mgh = K$!",
+        "قسمت على $2$ خطأً؛ الطاقة الحركية معطاة جاهزة ($9900\\text{ J}$) وليست $v^2$!",
+        "قيمة مضاعفة لا تحقق حفظ الطاقة الميكانيكية $K_A = mgh$.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة."
+      ],
+      "lessonSlideRef": "ch6_s6",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q09",
+      "chapter": 4,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "In the diagram shown, a $9.0\\text{ kg}$ block stays motionless on a rough $30^\\circ$ incline under an upward parallel force $F = 63.0\\text{ N}$. Find the magnitude of the static friction force on the block. ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$18.0\\text{ N}$",
+        "$108.0\\text{ N}$",
+        "$14.9\\text{ N}$",
+        "$45.0\\text{ N}$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\"><rect width=\"360\" height=\"190\" fill=\"#FFFFFF\"/><polygon points=\"50,158 315,158 50,36\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M 268,158 A 47,47 0 0 1 273,138\" fill=\"none\" stroke=\"#111827\" stroke-width=\"1.5\"/><text x=\"244\" y=\"151\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">30°</text><g transform=\"translate(182,97) rotate(24.7)\"><rect x=\"-26\" y=\"-30\" width=\"52\" height=\"30\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"0\" y=\"-11\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">9 kg</text><line x1=\"-26\" y1=\"-15\" x2=\"-82\" y2=\"-15\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"-92,-15 -80,-21 -80,-9\" fill=\"#0284C7\"/><text x=\"-72\" y=\"-26\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F = 63 N</text></g></svg>",
+      "keywords": [
+        "at rest",
+        "incline",
+        "static friction"
+      ],
+      "explanation": "1) مركبة الوزن للأسفل على السطح المائل: $mg\\sin 30^\\circ = 9.0 \\times 10 \\times 0.5 = 45.0\\text{ N}$.\n2) بما أن $F = 63.0\\text{ N}$ أكبر من $45.0\\text{ N}$ والجسم ساكن، يكون الاحتكاك السكوني للأسفل ومقداره:\n$$f_s = 63.0 - 45.0 = 18.0\\text{ N}$$",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ الإشارة! القوة $F$ للأعلى ومركبة الوزن $mg\\sin 30^\\circ = 45\\text{ N}$ للأسفل، فيُطرحان لإيجاد الاحتكاك لا يُجمعان!",
+        "فخ! استخدمت $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ لمركبة الوزن الموازية للسطح المائل!",
+        "هذه مركبة الوزن $mg\\sin 30^\\circ$ وحدها وليس فرقها عن $F$."
+      ],
+      "lessonSlideRef": "ch4_s5",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q10",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A timber cube floats upright in freshwater ($\\rho_w = 1000\\text{ kg/m}^3$) with $32\\%$ of its volume **above** the water line as shown. Find the density of the timber.",
+      "options": [
+        "$320\\text{ kg/m}^3$",
+        "$680\\text{ kg/m}^3$",
+        "$1471\\text{ kg/m}^3$",
+        "$500\\text{ kg/m}^3$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 165\" width=\"340\" height=\"165\"><rect width=\"340\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"70\" width=\"210\" height=\"80\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"65\" y1=\"70\" x2=\"275\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><rect x=\"130\" y=\"48\" width=\"80\" height=\"62\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2.2\"/><rect x=\"131\" y=\"70\" width=\"78\" height=\"39\" fill=\"#BAE6FD\" opacity=\"0.55\"/><line x1=\"130\" y1=\"70\" x2=\"210\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">32% above</text><text x=\"170\" y=\"94\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#0284C7\">68% sub</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000)</text></svg>",
+      "keywords": [
+        "above water",
+        "submerged",
+        "density"
+      ],
+      "explanation": "النسبة المغمورة تحت الماء هي المكمل إلى $100\\%$: $100\\% - 32\\% = 68\\% = 0.68$:\n$$\\rho_{\\text{timber}} = 0.68 \\times 1000 = 680\\text{ kg/m}^3$$",
+      "whyWrong": [
+        "فخ التكنو الأشهر! استخدمت نسبة ما فوق الماء ($32\\%$) بدل النسبة المغمورة ($100\\% - 32\\% = 68\\%$)!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قلبت القانون؛ الجسم الطافي كثافته أقل من كثافة الماء لا أكبر!",
+        "قيمة غير صحيحة لا تطابق $0.68 \\times 1000$."
+      ],
+      "lessonSlideRef": "ch10_s6",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q11",
+      "chapter": 9,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A $150\\text{ kg}$ weight hangs from a vertical cylindrical rod of length $3.0\\text{ m}$ and **radius** $r = 0.08\\text{ m}$ as shown. What is the tensile stress in the rod? ($g = 9.8\\text{ m/s}^2$)",
+      "options": [
+        "$7.46 \\times 10^{3}\\text{ N/m}^2$",
+        "$2.92 \\times 10^{5}\\text{ N/m}^2$",
+        "$7.31 \\times 10^{4}\\text{ N/m}^2$",
+        "$5.85 \\times 10^{3}\\text{ N/m}^2$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = 150 kg</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L = 3.0 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">r = 0.08 m</text></svg>",
+      "keywords": [
+        "stress",
+        "radius",
+        "tensile"
+      ],
+      "explanation": "1) القوة $F = mg = 150 \\times 9.8 = 1470\\text{ N}$.\n2) مساحة المقطع الدائري: $A = \\pi r^2 = \\pi (0.08)^2 = 0.02011\\text{ m}^2$ (لا نحتاج الطول $3.0\\text{ m}$ لحساب الإجهاد!).\n3) $\\sigma = F/A = 7.31e+04\\text{ N/m}^2$.",
+      "whyWrong": [
+        "فخ الوزن! نسيت ضرب الكتلة في $g = 9.8$ لحساب القوة $F = mg$.",
+        "المعطى هو **نصف القطر** $r = 0.08\\text{ m}$ جاهزاً ولا يُقسم على 2!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "نسيت تربيع نصف القطر في مساحة الدائرة $A = \\pi r^2$."
+      ],
+      "lessonSlideRef": "ch9_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q12",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "An alloy specimen of volume $7.0 \\times 10^{-5}\\text{ m}^3$ and density $2400\\text{ kg/m}^3$ hangs from a light string completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$) as shown. Find the string tension $T$. ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$1.68\\text{ N}$",
+        "$0.70\\text{ N}$",
+        "$2.38\\text{ N}$",
+        "$0.98\\text{ N}$"
+      ],
+      "correctIndex": 3,
+      "imagePath": null,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"320\" height=\"180\" fill=\"#FFFFFF\"/><rect x=\"100\" y=\"12\" width=\"120\" height=\"10\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"70\" y=\"68\" width=\"180\" height=\"96\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"96\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"34\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"160,26 155,36 165,36\" fill=\"#0284C7\"/><text x=\"218\" y=\"48\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">T = ?</text><rect x=\"132\" y=\"96\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"120\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11.5\" font-weight=\"bold\" fill=\"#111827\">2400 kg/m3</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Water (1000)</text></svg>",
+      "keywords": [
+        "buoyant force",
+        "tension",
+        "submerged"
+      ],
+      "explanation": "1) الوزن $mg = (2400)(7.0\\times 10^{-5})(10) = 1.68\\text{ N}$.\n2) قوة الطفو $F_B = (1000)(7.0\\times 10^{-5})(10) = 0.70\\text{ N}$.\n3) الشد $T = mg - F_B = 1.68 - 0.70 = 0.98\\text{ N}$.",
+      "whyWrong": [
+        "فخ! حسبت الوزن في الهواء ($mg$) دون طرح قوة الطفو ($F_B = 0.70\\text{ N}$)!",
+        "هذه قوة الطفو $F_B$ وحدها وليست الشد $T = mg - F_B$.",
+        "جمعت قوة الطفو مع الوزن بدل طرحها!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة."
+      ],
+      "lessonSlideRef": "ch10_s5",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q13",
+      "chapter": 10,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "What is the **absolute** pressure on an underwater sensor located at a depth of $52\\text{ m}$ in seawater ($\\rho = 1025\\text{ kg/m}^3$)? ($P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 9.8\\text{ m/s}^2$)",
+      "options": [
+        "$6.23 \\times 10^{5}\\text{ Pa}$",
+        "$5.22 \\times 10^{5}\\text{ Pa}$",
+        "$1.54 \\times 10^{5}\\text{ Pa}$",
+        "$3.12 \\times 10^{5}\\text{ Pa}$"
+      ],
+      "correctIndex": 0,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "absolute pressure",
+        "depth",
+        "atmospheric pressure"
+      ],
+      "explanation": "الضغط المطلق = الضغط الجوي + ضغط عمود ماء البحر:\n$$P = 1.01\\times 10^5 + (1025)(9.8)(52) = 1.01\\times 10^5 + 5.22\\times 10^5 = 6.23e+05\\text{ Pa}$$",
+      "whyWrong": [
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "فخ! هذا ضغط عمود الماء فقط (ضغط المقياس)؛ الضغط المطلق يتطلب إضافة $P_{\\text{atm}}$!",
+        "نسيت ضرب عمود الماء في $g = 9.8$.",
+        "قيمة غير صحيحة لا تحقق $P = P_{\\text{atm}} + \\rho g h$."
+      ],
+      "lessonSlideRef": "ch10_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q14",
+      "chapter": 11,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A $5.0\\text{ m}$ stretched cord has a total mass of $0.25\\text{ kg}$ and is held under a tension of $180\\text{ N}$. Find the speed of a transverse pulse along the cord.",
+      "options": [
+        "$26.8\\text{ m/s}$",
+        "$60.0\\text{ m/s}$",
+        "$3600\\text{ m/s}$",
+        "$30.0\\text{ m/s}$"
+      ],
+      "correctIndex": 1,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "transverse wave",
+        "tension",
+        "linear mass density"
+      ],
+      "explanation": "1) الكتلة الطولية: $\\mu = m/L = 0.25 / 5.0 = 0.050\\text{ kg/m}$.\n2) سرعة الموجة المستعرضة:\n$$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{180}{0.050}} = \\sqrt{3600} = 60.0\\text{ m/s}$$",
+      "whyWrong": [
+        "فخ! استخدمت الكتلة الكلية $m = 0.25\\text{ kg}$ بدل الكتلة الطولية $\\mu = m/L = 0.05\\text{ kg/m}$!",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "نسيت أخذ الجذر التربيعي في قانون $v = \\sqrt{T/\\mu}$.",
+        "قيمة منقوصة لا تحقق $\\sqrt{180 / 0.05}$."
+      ],
+      "lessonSlideRef": "ch11_s3",
+      "verifiedByPython": true
+    },
+    {
+      "id": "exam1_q15",
+      "chapter": 11,
+      "category": "mock_exam",
+      "type": "calculation",
+      "stem": "A spherical wave has intensity $1.80 \\times 10^{-2}\\text{ W/m}^2$ at a distance of $25\\text{ m}$ from its point source. What is its intensity at a distance of $75\\text{ m}$ from the source?",
+      "options": [
+        "$6.00 \\times 10^{-3}\\text{ W/m}^2$",
+        "$1.62 \\times 10^{-1}\\text{ W/m}^2$",
+        "$2.00 \\times 10^{-3}\\text{ W/m}^2$",
+        "$4.00 \\times 10^{-3}\\text{ W/m}^2$"
+      ],
+      "correctIndex": 2,
+      "imagePath": null,
+      "svgDiagram": null,
+      "keywords": [
+        "intensity",
+        "spherical wave"
+      ],
+      "explanation": "تتناسب شدة الموجة الكروية عكسياً مع مربع البعد عن المصدر:\n$$I_2 = I_1 \\left(\\frac{r_1}{r_2}\\right)^2 = (1.80\\times 10^{-2})\\left(\\frac{25}{75}\\right)^2 = \\frac{1.80\\times 10^{-2}}{9} = 2.00 \\times 10^{-3}\\text{ W/m}^2$$",
+      "whyWrong": [
+        "فخ التربيع العكسي! الشدة تتناسب مع $1/r^2$ وليس $1/r$، فثلاثة أضعاف المسافة تقلل الشدة إلى $\\frac{1}{9}$!",
+        "قلبت النسبة؛ الابتعاد عن المصدر يُقلل الشدة ولا يزيدها.",
+        "الإجابة الصحيحة وفق القوانين والخطوات الفيزيائية الدقيقة.",
+        "قيمة غير صحيحة لا تحقق $I_1 r_1^2 = I_2 r_2^2$."
+      ],
+      "lessonSlideRef": "ch11_s5",
+      "verifiedByPython": true
+    }
+  ]
+}

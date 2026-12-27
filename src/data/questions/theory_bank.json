@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "theory_01",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "For two dry surfaces in contact, how does the coefficient of kinetic friction $\\mu_k$ compare with the coefficient of static friction $\\mu_s$?",
+    "options": [
+      "$\\mu_k < \\mu_s$",
+      "$\\mu_k > \\mu_s$",
+      "$\\mu_k = \\mu_s$ always",
+      "$\\mu_k = \\mu_s g$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "static friction",
+      "kinetic friction"
+    ],
+    "explanation": "دائماً $\\mu_k < \\mu_s$ لأن الروابط المجهرية بين السطحين المتلامسين تحتاج قوة أكبر لكسرها في لحظة بدء الحركة مقارنة بإبقاء الجسم منزلقاً.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "خطأ! تحريك جسم ساكن أصعب دائماً من إبقائه متحركاً، لذا معامل السكوني أكبر.",
+      "خطأ! المعامل الحركي أقل من السكوني لنفس السطحين.",
+      "معاملات الاحتكاك كميات بلا وحدات ولا تُضرب في $g$."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_02",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What is the SI unit of the coefficients of static and kinetic friction ($\\mu_s$ and $\\mu_k$)?",
+    "options": [
+      "$\\text{N}$",
+      "Dimensionless (no unit)",
+      "$\\text{N/kg}$",
+      "$\\text{m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "coefficient of friction",
+      "normal force"
+    ],
+    "explanation": "بما أن معامل الاحتكاك هو نسبة قوة الاحتكاك إلى القوة العمودية ($\\mu = f / N$)، فإن النيوتن في البسط يختصر النيوتن في المقام، فيكون بلا وحدات.",
+    "whyWrong": [
+      "هذه وحدة القوة نفسها ($f_s, f_k$) وليست وحدة المعامل $\\mu$.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "خطأ! $\\mu = f / N$ هي نسبة قوة إلى قوة فتُختصر الوحدات.",
+      "هذه وحدة التسارع وليست معامل الاحتكاك."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_03",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A heavy crate remains **at rest** on a rough horizontal floor even as a horizontal push $F_{\\text{app}}$ gradually increases (staying less than $f_{s,\\max}$). What happens to the static friction force $f_s$?",
+    "options": [
+      "It stays fixed at $f_{s,\\max} = \\mu_s N$",
+      "It equals $\\mu_k N$ because a force is pushing",
+      "It adjusts to always equal $F_{\\text{app}}$ in magnitude",
+      "It remains zero until the crate starts moving"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "at rest",
+      "static friction"
+    ],
+    "explanation": "الاحتكاك السكوني قوة ذكية تتكيّف مع القوة المطبقة: طالما الجسم **at rest** ولم ينزلق، فإن محصلة القوى صفر، لذا $f_s = F_{\\text{app}}$ تماماً.",
+    "whyWrong": [
+      "فخ شهير! $f_{s,\\max}$ هو الحد الأقصى فقط، وليس القيمة الفعلية أثناء السكون قبل وشك الحركة.",
+      "الاحتكاك الحركي $\\mu_k N$ لا يظهر إلا إذا انزلق الجسم وتحرك فعلياً.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "لو كان صفراً لتسارع الصندوق فوراً بمجرد تطبيق أي قوة."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_04",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A box moves across a rough horizontal floor at **constant velocity** under a horizontal pull $F$. Which statement is ALWAYS true?",
+    "options": [
+      "$F > f_k$ to keep the box moving",
+      "$F = f_{s,\\max}$ because friction opposes motion",
+      "The normal force equals zero",
+      "$F = f_k$ and the net force is zero"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "kinetic friction"
+    ],
+    "explanation": "الكلمة المفتاحية **constant velocity** تعني فوراً أن التسارع $a = 0$ ومجموع القوى $F_{\\text{net}} = 0$، أي أن قوة السحب تساوي الاحتكاك الحركي $F = f_k$.",
+    "whyWrong": [
+      "السرعة الثابتة تعني تسارعاً صفراً، ولو كان $F > f_k$ لتسارع الصندوق!",
+      "الجسم يتحرك بالفعل، لذا الاحتكاك هنا حركي ($f_k$) وليس سكونياً.",
+      "القوة العمودية توازن الوزن عمودياً ولا تساوي صفراً.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_05",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "When a block on a rough horizontal floor is pulled upward at an angle $\\theta$ above the horizontal, how does the normal force $N$ compare to the block's weight $mg$?",
+    "options": [
+      "$N < mg$ because the upward force component supports part of the weight",
+      "$N = mg$ regardless of the pull angle",
+      "$N > mg$ because pulling adds downward pressure",
+      "$N = mg\\cos\\theta$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "normal force",
+      "angled pull"
+    ],
+    "explanation": "عند السحب للأعلى بزاوية $\\theta$، تسهم المركبة العمودية $F\\sin\\theta$ برفع الجسم للأعلى، فيقل تلامسه مع الأرض ويصبح $N = mg - F\\sin\\theta < mg$، وبالتالي يقل الاحتكاك.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "فخ التكنو! $N = mg$ تصح فقط عندما تكون القوة أفقية تماماً.",
+      "العكس هو الصحيح: السحب للأعلى يخفف الضغط على الأرض، أما الدفع للأسفل فيزيد $N$.",
+      "هذا القانون للسطح المائل بزاوية $\\theta$ وليس للسحب المائل على سطح أفقي!"
+    ],
+    "lessonSlideRef": "ch4_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_06",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A block slides **up** a rough inclined plane after an initial push. In what direction does the kinetic friction force act on the block while it is sliding upward?",
+    "options": [
+      "Up the incline, supporting the motion",
+      "Down the incline, parallel to the surface",
+      "Vertically downward along gravity",
+      "Perpendicular to the incline, opposite $N$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "incline",
+      "kinetic friction"
+    ],
+    "explanation": "أثناء صعود الجسم للأعلى على سطح مائل، تعمل **كل من** مركبة الوزن $mg\\sin\\theta$ وقوة الاحتكاك $f_k$ **للأسفل** موازية للسطح، فيتباطأ الجسم بسرعة ($a = g(\\sin\\theta + \\mu_k\\cos\\theta)$).",
+    "whyWrong": [
+      "الاحتكاك الحركي يعاكس اتجاه الانزلاق دائماً؛ وبما أن الحركة للأعلى فالاحتكاك للأسفل.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الاحتكاك موازٍ لسطح التلامس دائماً وليس رأسياً.",
+      "الاتجاه العمودي هو اتجاه مركبة الوزن $mg\\cos\\theta$ وليس الاحتكاك."
+    ],
+    "lessonSlideRef": "ch4_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_07",
+    "chapter": 4,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "For a block resting on an inclined plane of angle $\\theta$, at the exact **verge of slipping** down the incline, what quantity equals $\\tan\\theta$?",
+    "options": [
+      "The coefficient of kinetic friction $\\mu_k$",
+      "The mass of the block $m$",
+      "The coefficient of static friction $\\mu_s$",
+      "The normal force $N$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "verge of slipping",
+      "incline",
+      "static friction"
+    ],
+    "explanation": "عند وشك الانزلاق تتساوى القوة المسببة للانزلاق مع أقصى احتكاك سكوني: $mg\\sin\\theta = \\mu_s mg\\cos\\theta$. وبقسمة الطرفين على $mg\\cos\\theta$ ينتج $\\mu_s = \\tan\\theta$ بغض النظر عن الكتلة!",
+    "whyWrong": [
+      "على وشك الانزلاق يكون الجسم ساكناً في لحظتها الأخيرة، لذا يحكمه $\\mu_s$ وليس $\\mu_k$.",
+      "الكتلة تختصر من المعادلة: $mg\\sin\\theta = \\mu_s mg\\cos\\theta$!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "للقوة العمودية وحدة نيوتن، بينما $\\tan\\theta$ بلا وحدات."
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_08",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What is the SI unit of **power**, and what is it equivalent to in base SI mechanics units?",
+    "options": [
+      "Joule ($\\text{J} = \\text{N}\\cdot\\text{m}$)",
+      "Newton per second ($\\text{N/s}$)",
+      "Kilowatt-hour ($\\text{kWh}$)",
+      "Watt ($\\text{W} = \\text{J/s}$)"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "power",
+      "work"
+    ],
+    "explanation": "القدرة هي الشغل المبذول في وحدة الزمن ($P = W / \\Delta t$)، لذا وحدتها الدولية هي الواط ($\\text{W}$) وتكافئ جول لكل ثانية ($\\text{J/s}$) أو $\\text{N}\\cdot\\text{m/s}$.",
+    "whyWrong": [
+      "الجول وحدة الشغل والطاقة، بينما القدرة هي معدل بذل الشغل في الثانية.",
+      "القدرة $P = W/t$ (شغل على زمن) وليست قوة على زمن.",
+      "الكيلوواط-ساعة وحدة **طاقة** (قدرة $\\times$ زمن) وليست وحدة قدرة!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_09",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Under which condition does a constant non-zero force $\\vec{F}$ acting on a moving object over a non-zero displacement $\\Delta\\vec{r}$ do **zero work**?",
+    "options": [
+      "When $\\vec{F}$ is perpendicular to $\\Delta\\vec{r}$ ($\\theta = 90^\\circ$)",
+      "When $\\vec{F}$ is opposite to $\\Delta\\vec{r}$ ($\\theta = 180^\\circ$)",
+      "When $\\vec{F}$ is parallel to $\\Delta\\vec{r}$ ($\\theta = 0^\\circ$)",
+      "Whenever the object moves at positive speed"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "work",
+      "perpendicular"
+    ],
+    "explanation": "شغل القوة الثابتة هو $W = F d \\cos\\theta$. وبما أن $\\cos 90^\\circ = 0$، فإن أي قوة عمودية على اتجاه الحركة (مثل القوة العمودية $N$ على أرض أفقية أو قوة الشد في البندول) تبذل شغلاً صفرياً.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "عند $180^\\circ$ يكون الشغل **سالباً** ($-Fd$) مثل شغل الاحتكاك، وليس صفراً!",
+      "عند $0^\\circ$ يعطي الشغل أقصى قيمة موجبة ($+Fd$).",
+      "السرعة الموجبة لا تعني صفراً للشغل إلا إذا انعدمت القوة أو تعامدت مع الإزاحة."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_10",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A worker pushes a box horizontally across a rough floor at **constant speed**. What is the **net work** ($W_{\\text{net}}$) done on the box?",
+    "options": [
+      "Equal to the positive work done by the worker",
+      "$0\\text{ J}$ because $\\Delta K = 0$",
+      "Equal to the weight times the distance",
+      "Negative because friction opposes the push"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant speed",
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "حسب مبرهنة الشغل والطاقة $W_{\\text{net}} = \\Delta K = \\frac{1}{2}m(v_f^2 - v_i^2)$. كلمة **constant speed** تعني $v_f = v_i \\implies \\Delta K = 0 \\implies W_{\\text{net}} = 0\\text{ J}$.",
+    "whyWrong": [
+      "هذا شغل العامل وحده، أما الشغل **الكلي** فيجمع شغل العامل (+) وشغل الاحتكاك (-) ومجموعهما صفر!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الوزن عمودي على الإزاحة الأفقية، ثم إن السرعة ثابتة تعني $W_{\\text{net}} = \\Delta K = 0$.",
+      "بما أن السرعة ثابتة، فشغل العامل الموجب يلغي شغل الاحتكاك السالب تماماً."
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_11",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Which of the following forces is classified as a **conservative** force?",
+    "options": [
+      "Kinetic friction force ($f_k$)",
+      "Air resistance drag force",
+      "Gravitational force ($mg$)",
+      "Tension exerted by a person pulling a crate up a rough ramp"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "conservative force",
+      "potential energy"
+    ],
+    "explanation": "القوة المحافظة (مثل الجاذبية والزنبرك) يعتمد شغلها فقط على نقطتي البداية والنهاية ولا يعتمد على المسار، لذا يمكن تخزين شغلها كطاقة وضع $U = mgh$.",
+    "whyWrong": [
+      "الاحتكاك قوة غير محافظة لأن شغله يعتمد على طول المسار ويحوّل الطاقة لحرارة.",
+      "مقاومة الهواء قوة غير محافظة تبدّد الطاقة الميكانيكية.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "قوة الدفع أو السحب الخارجية تعتبر قوة غير محافظة (شغلها يغيّر الطاقة الكلية)."
+    ],
+    "lessonSlideRef": "ch6_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_12",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Why is the work done by the gravitational force independent of the shape of the path connecting two heights $y_i$ and $y_f$?",
+    "options": [
+      "Because gravity is perpendicular to every trajectory",
+      "Because potential energy is always equal to kinetic energy",
+      "Because mass cancels out of mechanical work",
+      "Because gravity is a conservative force and its work depends only on $\\Delta y = y_f - y_i$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "conservative force",
+      "gravitational work"
+    ],
+    "explanation": "القوة المحافظة كالجاذبية تبذل شغلاً يعتمد فقط على فرق الارتفاع الرأسي ($W_g = -mg\\Delta y$)؛ سواء نزل المتزلج على منحدر مستقيم أو متعرج، فالتغير في $U = mgh$ متطابق.",
+    "whyWrong": [
+      "الجاذبية رأسية وليست عمودية على المسار المائل أو الرأسي.",
+      "غير صحيح؛ مجموعهما محفوظ عند غياب الاحتكاك وليس تساويهما.",
+      "شغل الجاذبية $W_g = -mg(y_f - y_i)$ يعتمد على الكتلة $m$ ولا يختصرها!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch6_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_13",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "When non-conservative forces like friction act on a sliding block, how does the total mechanical energy $E = K + U$ change?",
+    "options": [
+      "$E$ decreases because $W_{\\text{nc}} = \\Delta E < 0$",
+      "$E$ remains strictly constant",
+      "$E$ increases because friction creates heat",
+      "$K$ increases while $U$ stays constant on a flat floor"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "non-conservative force",
+      "mechanical energy"
+    ],
+    "explanation": "المعادلة العامة للطاقة هي $W_{\\text{nc}} = \\Delta K + \\Delta U = \\Delta E$. بما أن شغل الاحتكاك سالب ($W_f < 0$)، فإن الطاقة الميكانيكية الكلية $E$ تتناقص بمقدار الطاقة الضائعة حرارياً.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "حفظ الطاقة الميكانيكية ($E_f = E_i$) يصح فقط عند إهمال الاحتكاك ($W_{\\text{nc}} = 0$).",
+      "الحرارة طاقة مفقودة خارج النظام الميكانيكي، فتنقص الطاقة الميكانيكية $K+U$.",
+      "على أرض أفقية يبطئ الاحتكاك الجسم فتتناقص طاقته الحركية $K$ ويبقى $U$ ثابتاً."
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_14",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What is the unit conversion between horsepower ($\\text{hp}$) and Watts ($\\text{W}$), and which physical quantity does $\\text{hp}$ measure?",
+    "options": [
+      "$1\\text{ hp} = 746\\text{ J}$, measuring **energy**",
+      "$1\\text{ hp} = 746\\text{ W}$, measuring **power**",
+      "$1\\text{ hp} = 3.6\\text{ W}$, measuring **power**",
+      "$1\\text{ hp} = 1000\\text{ W}$, measuring **force**"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "power",
+      "horsepower"
+    ],
+    "explanation": "وحدة الحصان ($\\text{hp}$) تقيس **القدرة** وتساوي $1\\text{ hp} = 746\\text{ W}$. احذر الخلط بينها وبين تحويل السرعة ($3.6$) أو الكيلوواط ($1000\\text{ W}$).",
+    "whyWrong": [
+      "الحصان الميكانيكي ($\\text{hp}$) وحدة **قدرة** وليس طاقة أو شغلاً!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "$3.6$ هو عامل التحويل بين $\\text{m/s}$ و $\\text{km/hr}$ وليس للقدرة!",
+      "$1000\\text{ W} = 1\\text{ kW}$، أما الحصان فهو $746\\text{ W}$."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_15",
+    "chapter": 6,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A simple pendulum swings freely from height $h$ (from rest) down through its lowest point without air resistance. Which statement about its motion is TRUE?",
+    "options": [
+      "A heavier pendulum bob reaches a higher speed at the bottom",
+      "Tension does positive work on the way down and negative work on the way up",
+      "Tension does zero work throughout the swing, so $v_{\\text{bottom}} = \\sqrt{2gh}$ is independent of mass",
+      "Mechanical energy is largest at the bottom where speed is maximum"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "pendulum",
+      "mechanical energy"
+    ],
+    "explanation": "في البندول البسيط، يتعامد الشد في الخيط مع اتجاه السرعة المماسية عند كل لحظة ($\\theta = 90^\\circ$)، لذا $W_T = 0$ وتنحفظ الطاقة الميكانيكية: $mgh = \\frac{1}{2}mv^2 \\implies v = \\sqrt{2gh}$.",
+    "whyWrong": [
+      "الكتلة $m$ تختصر في $mgh = \\frac{1}{2}mv^2$، فالسرعة لا تعتمد على الكتلة!",
+      "قوة الشد متعامدة دائماً مع اتجاه الحركة المماسي على القوس، لذا شغلها صفر دائماً!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الطاقة الميكانيكية الكلية $E = K + U$ تبقى ثابتة في جميع نقاط المسار."
+    ],
+    "lessonSlideRef": "ch6_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_16",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Which type of motion describes an object where **all** particles move in parallel paths with identical velocity at every instant, versus motion around a fixed axis?",
+    "options": [
+      "Rotational motion vs equilibrium motion",
+      "Elastic motion vs plastic motion",
+      "Longitudinal wave vs transverse wave",
+      "Pure translational motion vs pure rotational motion"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "translational motion",
+      "rotational motion"
+    ],
+    "explanation": "في الحركة **الانتقالية** (translational) تتحرك كل نقاط الجسم بنفس الإزاحة والسرعة الخطية، بينما في الحركة **الدورانية** (rotational) تدور نقاط الجسم في دوائر حول محور ثابت.",
+    "whyWrong": [
+      "الحركة التي تتحرك فيها جميع الجزيئات بنفس السرعة الخطية هي الانتقالية وليست الدورانية.",
+      "المرونة واللدونة تخصان تشوه المواد (الفصل 9) وليس أنواع الحركة.",
+      "هذه تصنيفات الموجات (الفصل 11) وليست حركة الأجسام الصلبة.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch8_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_17",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Why do physicists model a spinning door, metal rod, or bone as a **rigid body** when studying rotational motion?",
+    "options": [
+      "Because the distances between all particles in the object stay fixed and do not deform",
+      "Because a rigid body must have zero mass",
+      "Because a rigid body can never rotate clockwise",
+      "Because friction vanishes on rigid bodies"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "rigid body",
+      "rotational motion"
+    ],
+    "explanation": "الجسم الجاسئ (**rigid body**) هو نموذج مثالي يعني أن المسافات النسبية بين أجزائه ثابتة لا تتغير أثناء الحركة، مما يتيح دراسة دورانه ككتلة واحدة متماسكة.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الجسم الجاسئ له كتلة حقيقية؛ المعنى هو ثبات شكله وأبعاده.",
+      "الجسم الجاسئ يدور بحرية في أي اتجاه، لكن دون انثناء أو تمدد داخلي.",
+      "الاحتكاك يعتمد على تلامس السطوح ولا ينعدم بكون الجسم صلباً."
+    ],
+    "lessonSlideRef": "ch8_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_18",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "When a force $\\vec{F}$ acts at an angle $\\theta$ to a pivoted rod, which component of $\\vec{F}$ is actually responsible for rotating the rod?",
+    "options": [
+      "Only the parallel component $F_\\parallel = F\\cos\\theta$",
+      "Only the perpendicular component $F_\\perp = F\\sin\\theta$",
+      "The sum $F\\cos\\theta + F\\sin\\theta$",
+      "The downward gravity component only"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 185\" width=\"380\" height=\"185\"><rect width=\"380\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"65\" y=\"109\" width=\"245\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"65,122 55,139 75,139\" fill=\"#111827\"/><circle cx=\"65\" cy=\"115\" r=\"4.5\" fill=\"#0284C7\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><text x=\"65\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot</text><line x1=\"65\" y1=\"143\" x2=\"255\" y2=\"143\" stroke=\"#475569\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"137\" x2=\"255\" y2=\"149\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"160.0\" y=\"159\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#475569\">r</text><line x1=\"255\" y1=\"115\" x2=\"301.3\" y2=\"80.1\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"307.7,75.3 301.7,87.3 294.5,77.7\" fill=\"#0284C7\"/><line x1=\"255\" y1=\"115\" x2=\"307\" y2=\"115\" stroke=\"#475569\" stroke-width=\"1.3\" stroke-dasharray=\"4,3\"/><text x=\"289\" y=\"105\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">37°</text><text x=\"313.7\" y=\"67.3\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0284C7\">F</text></svg>",
+    "keywords": [
+      "torque",
+      "perpendicular component"
+    ],
+    "explanation": "لو حللنا القوة إلى مركبتين: موازية للقضيب $F\\cos\\theta$ وعمودية عليه $F\\sin\\theta$، نجد أن الموازية تسحب أو تدفع باتجاه المفصل دون أي دوران، والعمودية وحدها $F\\sin\\theta$ هي التي تُنتج العزم.",
+    "whyWrong": [
+      "المركبة الموازية تمر بمحور الدوران ($\\sin 0^\\circ = 0$) فلا تُدير القضيب بل تشد أو تضغط المفصل فقط!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "المركبة الموازية لا تساهم في العزم نهائياً.",
+      "أي قوة خارجية لها مركبة عمودية على ذراع الموضع $r$ تنتج عزماً دورانياً."
+    ],
+    "lessonSlideRef": "ch8_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_19",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Why is it much easier to open a heavy door by pushing near the handle (far from the hinges) than by pushing near the hinges?",
+    "options": [
+      "Because pushing far from the hinges reduces the door's weight",
+      "Because $r$ is inversely proportional to torque",
+      "Because torque $\\tau = r F \\sin\\theta$ increases linearly with lever arm $r$, so less force is needed for the same torque",
+      "Because the hinges produce negative friction only near the axis"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "torque",
+      "lever arm"
+    ],
+    "explanation": "لإحداث نفس العزم المطلوب لفتح الباب ($\\tau = r F \\sin\\theta$)، كلما كَبُر البعد عن المفصل ($r$) قلّت القوة ($F$) اللازمة بشكل عكسي؛ هذا هو سبب وضع مقبض الباب في الطرف البعيد.",
+    "whyWrong": [
+      "وزن الباب لا يتغير بمكان دفعك.",
+      "التناسب طردي ($\\tau \\propto r$) وليس عكسياً!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "السبب الأساسي هو زيادة ذراع القوة $r$ وليس تغير الاحتكاك في المفصل."
+    ],
+    "lessonSlideRef": "ch8_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_20",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What is the SI unit of **torque**, and why do physicists usually write it as $\\text{N}\\cdot\\text{m}$ rather than Joules ($\\text{J}$)?",
+    "options": [
+      "$\\text{N/m}$, the same as spring constant",
+      "$\\text{kg}\\cdot\\text{m/s}$, the same as momentum",
+      "Dimensionless, because $\\sin\\theta$ cancels units",
+      "$\\text{N}\\cdot\\text{m}$; to distinguish rotational torque ($\\vec{r}\\times\\vec{F}$) from work/energy ($\\text{J}$)"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "torque",
+      "unit"
+    ],
+    "explanation": "وحدة العزم هي $\\text{N}\\cdot\\text{m}$، ورغم أن أبعادها تشبه الجول، فإن الفيزيائيين يميزونها بكتابتها $\\text{N}\\cdot\\text{m}$ (وليس $\\text{J}$) لأن العزم كمية متجهة دورانية ناتجة عن ضرب متجهي ($r F\\sin\\theta$) وليس طاقة.",
+    "whyWrong": [
+      "$\\text{N/m}$ هي وحدة ثابت هوك $k$، بينما العزم يضرب القوة بالمسافة $\\text{N}\\cdot\\text{m}$.",
+      "هذه وحدة الزخم الخطي وليست العزم.",
+      "المسافة بالمتر والقوة بالنيوتن لا تختصران بعضهما!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_21",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "In the standard JUST Physics 103 sign convention for torque in 2D problems, what sign is assigned to a force tending to cause **clockwise (CW)** rotation vs **counterclockwise (CCW)** rotation?",
+    "options": [
+      "Clockwise is **negative ($-$)** and counterclockwise is **positive ($+$)**",
+      "Clockwise is positive ($+$) and counterclockwise is negative ($-$)",
+      "Upward forces are always positive ($+$) regardless of which side of the pivot they act on",
+      "All torques are always taken as positive"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "clockwise",
+      "counterclockwise",
+      "torque"
+    ],
+    "explanation": "لا تحفظ أبداً أن القوة للأعلى موجبة! انظر لاتجاه الدوران حول المحور: **عكس عقارب الساعة (CCW) = موجب ($+$)**، و**مع عقارب الساعة (CW) = سالب ($-$)**.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "فخ الإشارة! قاعدة اليد اليمنى في التكنو تعطي الموجب (+) عكس العقارب والسالب (-) مع العقارب.",
+      "فخ خطير! قوة للأعلى على يسار الارتكاز تدير **مع** العقارب ($-$)، أما على يمين الارتكاز فتدير **عكس** العقارب ($+$)!",
+      "العزم المحصّل يعتمد على جمع الإشارات (+ و -) لكل قوة."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_22",
+    "chapter": 8,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "When calculating the net torque on a **uniform** board pivoted away from its geometric center, what crucial force must NOT be omitted?",
+    "options": [
+      "The board's weight acting at the pivot point itself",
+      "The board's own weight $mg$ acting downward at its center ($L/2$)",
+      "Air buoyancy acting upward on the board",
+      "The pivot normal force $N$, which produces a huge torque about the pivot"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "uniform",
+      "center of gravity",
+      "net torque"
+    ],
+    "explanation": "قوة رد فعل الارتكاز $N$ عزمها صفر حول نقطة الارتكاز ($r=0$)، لكن إذا كان اللوح منتظماً (**uniform**) والمحور ليس في المنتصف، فإن وزنه $mg$ يؤثر في $L/2$ وله عزم حقيقي حول المحور.",
+    "whyWrong": [
+      "وزن الجسم المنتظم يؤثر عند مركز ثقله ($L/2$) وليس عند الارتكاز؛ لذا ينتج عزماً حقيقياً إذا أزيح الارتكاز!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "طفو الهواء مهمل في مسائل القضبان الصلبة.",
+      "رد فعل الارتكاز $N$ يؤثر عند المحور مباشرة ($r = 0$) فعزمه حول الارتكاز **صفر** دائماً!"
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_23",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "In the figure shown, two equal and opposite forces $\\vec{F}$ and $-\\vec{F}$ act tangentially on opposite sides of a free uniform disk. What is the equilibrium state of the disk?",
+    "options": [
+      "In both translational and rotational equilibrium ($\\sum\\vec{F}=0, \\sum\\tau=0$)",
+      "In rotational equilibrium ($\\sum\\tau = 0$), NOT translational equilibrium",
+      "In translational equilibrium ($\\sum \\vec{F} = 0$), NOT in rotational equilibrium ($\\sum \\tau \\neq 0$)",
+      "Neither translational nor rotational equilibrium"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch9/ch9_p01_couple_disk.png",
+    "svgDiagram": null,
+    "keywords": [
+      "translational equilibrium",
+      "rotational equilibrium",
+      "net torque"
+    ],
+    "explanation": "هذا هو مثال المزدوج (couple) الشهير في سلايدات التكنو: محصلة القوى تساوي صفراً فلا يتحرك مركز القرص مكانياً، لكن القوتين تديرانه معاً فتتولد محصلة عزوم غير صفرية.",
+    "whyWrong": [
+      "القوتان تديران القرص في نفس الاتجاه (كلاهما معاً يولّد عزماً بنفس الإشارة)، لذا $\\sum\\tau \\neq 0$!",
+      "العكس هو الصحيح: القوتان المتساويتان المتعاكستان تلغيان بعضهما خطياً ($\\sum\\vec{F}=0$) لكن عزمهما يتضاعف!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "محصلة القوى الخطية هنا صفر لأن $\\vec{F} + (-\\vec{F}) = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_24",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What are the **two** simultaneous mathematical conditions required for a rigid object to be in complete **static equilibrium**?",
+    "options": [
+      "$\\sum \\vec{F} = 0$ only",
+      "$\\sum \\tau = 0$ only",
+      "$\\vec{v} = \\text{constant} \\neq 0$ and $\\sum \\tau = 0$",
+      "$\\sum \\vec{F} = 0$ AND $\\sum \\tau = 0$ (about any pivot)"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "static equilibrium",
+      "net torque"
+    ],
+    "explanation": "لضمان عدم تسارع الجسم خطياً وعدم دورانه زاويّاً، يجب تحقق الشرطين معاً: اتزان انتقالي ($\\sum F_x = 0, \\sum F_y = 0$) واتزان دوراني ($\\sum\\tau = 0$).",
+    "whyWrong": [
+      "انعدام محصلة القوى يضمن الاتزان الانتقالي فقط وقد يبقى الجسم يدور (كما في القرص الدوار).",
+      "انعدام محصلة العزوم لا يمنع الجسم من التسارع خطياً إذا كانت $\\sum\\vec{F} \\neq 0$.",
+      "في الاتزان **السكوني** (static) يكون الجسم ساكناً تماماً لا متحركاً.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_25",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Which of the following quantities is **dimensionless** (has NO SI unit)?",
+    "options": [
+      "Strain ($\\varepsilon = \\Delta L / L_0$)",
+      "Tensile Stress ($\\sigma = F/A$)",
+      "Young's Modulus ($Y = \\sigma / \\varepsilon$)",
+      "Hooke's law spring constant ($k = F / \\Delta L$)"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "strain",
+      "stress",
+      "Young's modulus"
+    ],
+    "explanation": "الانفعال **Strain** هو نسبة التغير في الطول إلى الطول الأصلي ($\\Delta L / L_0$)، وبما أن كليهما يقاس بالمتر، فهما يختصران ويكون الانفعال بلا وحدات.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الإجهاد يقاس بوحدة $\\text{N/m}^2$ (أو $\\text{Pa}$).",
+      "لأن الانفعال بلا وحدات، فإن معامل يونغ يأخذ وحدة الإجهاد نفسها ($\\text{N/m}^2$).",
+      "وحدة ثابت النابض هي $\\text{N/m}$."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_26",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Which trio of physical quantities all share the **exact same SI unit** ($\\text{N/m}^2$ or $\\text{Pa}$)?",
+    "options": [
+      "Stress, Strain, and Young's Modulus",
+      "Stress, Pressure, and Young's Modulus",
+      "Torque, Work, and Pressure",
+      "Force, Stress, and Fracture Limit"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stress",
+      "Young's modulus",
+      "pressure"
+    ],
+    "explanation": "الضغط $P = F/A$ والإجهاد $\\sigma = F/A$ ومعامل يونغ $Y = \\sigma/\\varepsilon$ ومعامل الحجم $B$ كلها تقاس بالباسكال ($\\text{N/m}^2$).",
+    "whyWrong": [
+      "فخ! الانفعال (**Strain**) بلا وحدات ولا يشارك الإجهاد وحدته.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الضغط يقاس بـ $\\text{N/m}^2$ بينما الشغل بالجول $\\text{N}\\cdot\\text{m}$.",
+      "القوة وحدتها النيوتن $\\text{N}$ وليست $\\text{N/m}^2$."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_27",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "On the stress–strain curve shown, what characterizes region **OA** (from the origin to point A)?",
+    "options": [
+      "The **plastic** region where permanent deformation remains after unloading",
+      "The **nonlinear elastic** region where stress is no longer proportional to strain",
+      "The **linear elastic** region where Hooke's law holds ($\\sigma \\propto \\varepsilon$) and the slope equals Young's modulus $Y$",
+      "The **fracture** point where the material breaks"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch9/ch9_p06_stress_strain_curve.png",
+    "svgDiagram": null,
+    "keywords": [
+      "linear elastic",
+      "Young's modulus",
+      "Hooke's law"
+    ],
+    "explanation": "في المنطقة المستقيمة **OA** تكون العلاقة خطية بين الإجهاد والانفعال (قانون هوك)، ويمثل ميل الخط المستقيم معامل يونغ $Y$، ويعود الجسم لطوله الأصلي تماماً عند إزالة القوة.",
+    "whyWrong": [
+      "التشوه الدائم يبدأ بعد نقطة المرونة B (المنطقة BC).",
+      "هذه هي المنطقة **AB** بين الحد التناسبي A وحد المرونة B.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الكسر يحدث في نهاية المنحنى عند النقطة D."
+    ],
+    "lessonSlideRef": "ch9_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_28",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "On the stress–strain curve shown, what happens if a material is stretched into region **AB** (between A and B) and the load is then completely removed?",
+    "options": [
+      "It stays permanently stretched because point A was passed",
+      "It immediately fractures at point B",
+      "Young's modulus doubles permanently",
+      "It still returns to its original length (**nonlinear elastic** behavior), though stress is not proportional to strain"
+    ],
+    "correctIndex": 3,
+    "imagePath": "./assets/images/ch9/ch9_p06_stress_strain_curve.png",
+    "svgDiagram": null,
+    "keywords": [
+      "elastic limit",
+      "stress",
+      "strain"
+    ],
+    "explanation": "انتبه للفرق بين A و B: بعد A يفقد المنحنى خطيّته (تصبح العلاقة غير خطية)، لكن المادة تبقى مرنة حتى تصل إلى **النقطة B** (حد المرونة)، لذا ما دامت قبل B فهي تعود لطولها الأصلي بعد زوال القوة.",
+    "whyWrong": [
+      "فخ! النقطة A هي حد التناسب الخطي فقط، أما **حد المرونة** (elastic limit) فهو النقطة B!",
+      "الكسر لا يقع في AB بل عند النقطة D.",
+      "معامل يونغ ثابت للمادة في المنطقة الخطية OA.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch9_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_29",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "On a stress–strain graph, how does a **brittle** material (like glass or chalk) differ from a **ductile** material (like copper or steel)?",
+    "options": [
+      "A brittle material fractures almost immediately after the elastic limit B with almost no plastic region",
+      "A brittle material has a huge plastic region BC before breaking",
+      "A brittle material has zero linear region OA",
+      "A ductile material breaks before reaching point B"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch9/ch9_p06_stress_strain_curve.png",
+    "svgDiagram": null,
+    "keywords": [
+      "brittle",
+      "ductile",
+      "fracture"
+    ],
+    "explanation": "المادة **الهشّة (brittle)** مثل الزجاج والعظم الجاف لا تتحمل تشوهاً بلاستيكياً فتكسر مباشرة تقريباً بعد B، بينما المادة **المطيلة (ductile)** كالأسلاك المعدنية تتمدد وتشكل منطقة بلاستيكية واسعة BC قبل الكسر.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "هذا وصف المادة **المرنة/المطيلة** (**ductile**) كالنحاس، وليس المادة الهشة!",
+      "الزجاج والسيراميك لهما منطقة خطية مرنة OA كبيرة، لكنهما ينكسران فجأة بعد B.",
+      "المادة المطيلة تتمدد كثيراً في المنطقة البلاستيكية BC قبل أن تنكسر عند D."
+    ],
+    "lessonSlideRef": "ch9_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_30",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Why do standard metals behave as **homogeneous** materials while human bone is described as **inhomogeneous** in the lecture slides?",
+    "options": [
+      "Metals always break before bones do",
+      "Metals have uniform elastic properties everywhere ($Y$ is constant in all directions), whereas bone composition and strength vary with location and direction",
+      "Bones obey Hooke's law only under tension, never under compression",
+      "Homogeneous means the material has zero density variation and zero Young's modulus"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "homogeneous",
+      "inhomogeneous",
+      "Young's modulus"
+    ],
+    "explanation": "المادة **المتجانسة (homogeneous)** لها نفس التركيب ومعامل يونغ $Y$ في كل نقاطها كالفولاذ والنحاس، بينما العظم **غير متجانس (inhomogeneous)** لأن تركيبه وكثافته يختلفان بين القشرة الخارجية واللب الإسفنجي.",
+    "whyWrong": [
+      "غير صحيح؛ القصد بالـ homogeneous هو تجانس الخصائص في كل أجزاء المادة.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "العظام تتحمل الضغط والشد لكن تختلف مقاومتها باختلاف الاتجاه والموضع.",
+      "المواد المتجانسة لها معامل يونغ $Y$ محدد وثابت."
+    ],
+    "lessonSlideRef": "ch9_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_31",
+    "chapter": 9,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "For two wires of the **same metal** and **same length**, Wire 2 has **twice the radius** of Wire 1. How does the equivalent spring constant $k = AY/L_0$ of Wire 2 compare to Wire 1?",
+    "options": [
+      "$k_2 = 2 k_1$",
+      "$k_2 = k_1 / 4$",
+      "$k_2 = 4 k_1$",
+      "$k_2 = k_1$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Hooke's law",
+      "spring constant",
+      "radius"
+    ],
+    "explanation": "بما أن $k = \\frac{AY}{L_0}$ و $A = \\pi r^2$، فإن مضاعفة نصف القطر تجعل المساحة $4$ أضعاف، لذا يزداد ثابت هوك المكافئ $k$ بمقدار $4$ أضعاف (يتطلب قوة أكبر بـ 4 مرات لنفس الاستطالة).",
+    "whyWrong": [
+      "فخ! المساحة $A = \\pi r^2$ تتناسب مع **مربع** نصف القطر ($2^2 = 4$) لا مع $r$!",
+      "السلك الأسمك أصعب في الشد فثابت مرونته $k$ أكبر لا أصغر!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "ثابت يونغ $Y$ نفسه لكن مساحة المقطع $A$ تغيرت 4 مرات فتغيّر $k$."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_32",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What is the **specific gravity** (SG) of a substance, and what is its SI unit?",
+    "options": [
+      "It equals $\\rho \\times 1000$ in $\\text{kg/m}^3$",
+      "It equals the buoyant force in Newtons",
+      "It has units of $\\text{N/m}^3$",
+      "The ratio of the substance's density to water's density ($\\rho / \\rho_{\\text{water}}$); it is dimensionless (no unit)"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "specific gravity",
+      "density"
+    ],
+    "explanation": "الـ Specific Gravity هو نسبة كثافة المادة إلى كثافة الماء ($1000\\text{ kg/m}^3$)، لذلك هو **بلا وحدات**؛ مثلاً إذا كان $\\text{SG} = 8.9$ فإن الكثافة فوراً $8900\\text{ kg/m}^3$.",
+    "whyWrong": [
+      "هذا هو العكس: $\\rho = \\text{SG} \\times 1000\\text{ kg/m}^3$، أما SG نفسها فبلا وحدات!",
+      "الوزن النوعي نسبة كثافات، وليس قوة بالنيوتن.",
+      "هذا الوزن النوعي الوزني، أما الـ Specific Gravity في الفيزياء فهو نسبة بلا وحدات.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_33",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "At any point inside a static fluid (liquid or gas) at rest, in what direction does the fluid exert force on any submerged surface or container wall?",
+    "options": [
+      "Always **perpendicular** to the surface",
+      "Parallel (tangential) along the wall",
+      "Always vertically downward only",
+      "Always vertically upward only"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "pressure",
+      "fluid"
+    ],
+    "explanation": "حسب سلايدات الموائع: المائع الساكن لا يتحمل إجهاد قص مماسي، لذا يبذل الضغط دائماً قوة **عمودية** على أي سطح ملامس له (سواء كان قاعاً أو جداراً جانبياً أو سطح جسم مغمور).",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "المائع الساكن لا يستطيع مقاومة قوى القص المماسية؛ لو وُجدت مركبة موازية لتحرّك المائع!",
+      "ضغط المائع يعمل في جميع الاتجاهات، وليس للأسفل فقط، ويكون عمودياً على أي جدار.",
+      "القوة في السائل عمودية على كل سطح (الجانبي والسفلي والعلوي)."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_34",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A $1\\text{ kg}$ block of **aluminum** ($\\rho_{\\text{Al}} = 2700\\text{ kg/m}^3$) and a $1\\text{ kg}$ block of **lead** ($\\rho_{\\text{Pb}} = 11300\\text{ kg/m}^3$) are both completely submerged in water. Which block experiences the **larger buoyant force**?",
+    "options": [
+      "Both experience the exact same buoyant force because both have mass $1\\text{ kg}$",
+      "The aluminum block, because it has a larger volume and displaces more water",
+      "The lead block, because lead is much denser than aluminum",
+      "Neither experiences a buoyant force because both sink to the bottom"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "buoyant force",
+      "Archimedes",
+      "submerged"
+    ],
+    "explanation": "لأن الكتلتين متساويتان ($1\\text{ kg}$) فإن $V = m / \\rho$: الألومنيوم الأقل كثافة يشغل حجماً أكبر في الماء فيزيح ماءً أكثر ← قوة طفو أكبر ($F_B = \\rho_w V g$)!",
+    "whyWrong": [
+      "فخ التكنو الأشهر! قوة الطفو $F_B = \\rho_{\\text{water}} V g$ تعتمد على **الحجم المغمور $V$** لا على كتلة المعدن!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الكثافة الأكبر لكتلة ثابتة تعني حجماً **أصغر** ($V = m/\\rho$)، وبالتالي ماءً مزاحاً أقل وطفواً أصغر!",
+      "كل جسم مغمور يتلقى قوة طفو للأعلى حتى لو غرق للقاع!"
+    ],
+    "lessonSlideRef": "ch10_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_35",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A $10\\text{ cm}^3$ sphere of iron and a $10\\text{ cm}^3$ sphere of aluminum are both **completely submerged** in a tank of water. How do their buoyant forces compare?",
+    "options": [
+      "Iron feels a larger buoyant force because it is heavier",
+      "Aluminum feels a larger buoyant force because it is lighter",
+      "They experience the **exact same** buoyant force",
+      "Buoyant force depends on depth, not volume"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "buoyant force",
+      "Archimedes",
+      "submerged"
+    ],
+    "explanation": "قارن هذا بالسؤال السابق! هنا **الحجمان متساويان** ($10\\text{ cm}^3$)، وبما أن كليهما مغمور كلياً في الماء، يزيح كل منهما نفس حجم الماء ← نفس قوة الطفو $F_B = \\rho_w V g$ تماماً!",
+    "whyWrong": [
+      "الوزن لا يدخل في حساب $F_B = \\rho_w V g$ عند تساوي الحجم!",
+      "عند الغمر الكامل، كل ما يهم هو حجم السائل المزاح ($V = 10\\text{ cm}^3$ لكليهما).",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "للسائل غير القابل للانضغاط، $F_B = \\rho_w V g$ ثابتة ولا تتغير بالعمق ما دام الجسم مغموراً بالكامل."
+    ],
+    "lessonSlideRef": "ch10_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_36",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "An object floats in a liquid with part of its volume **above** the surface. Which density inequality MUST hold?",
+    "options": [
+      "$\\rho_{\\text{obj}} > \\rho_{\\text{fluid}}$",
+      "$\\rho_{\\text{obj}} = \\rho_{\\text{fluid}}$",
+      "$\\rho_{\\text{obj}} = 0$",
+      "$\\rho_{\\text{obj}} < \\rho_{\\text{fluid}}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "density",
+      "buoyant force",
+      "above water"
+    ],
+    "explanation": "قواعد الطفو الثلاث في السلايدات:\n- $\\rho_{\\text{obj}} < \\rho_f$: يطفو وجزء منه فوق السطح.\n- $\\rho_{\\text{obj}} = \\rho_f$: يبقى عالقاً مغموراً بالكامل.\n- $\\rho_{\\text{obj}} > \\rho_f$: يغرق للأسفل.",
+    "whyWrong": [
+      "إذا كانت كثافة الجسم أكبر من السائل، فإنه **يغرق** إلى القاع.",
+      "إذا تساوت الكثافتان يطفو الجسم **مغموراً بالكامل** (عالقاً داخل السائل دون بروز جزء فوق السطح).",
+      "لا يشترط انعدام الكثافة؛ المهم أن تكون أقل من كثافة السائل.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch10_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_37",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What does the continuity equation ($A_1 v_1 = A_2 v_2$) assume about the moving fluid?",
+    "options": [
+      "The fluid is **incompressible** (constant density) and steady, with no leaks",
+      "The fluid pressure is constant throughout the pipe",
+      "The fluid velocity is zero at all cross-sections",
+      "The fluid is highly compressible like an ideal gas at high Mach speed"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "incompressible",
+      "continuity equation"
+    ],
+    "explanation": "المصطلح الامتحاني **incompressible** (غير قابل للانضغاط) يعني أن الكثافة $\\rho$ ثابتة، فتتحول معادلة حفظ الكتلة $\\rho A_1 v_1 = \\rho A_2 v_2$ إلى $A_1 v_1 = A_2 v_2$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الضغط يتغير مع تغير السرعة والارتفاع حسب معادلة برنولي!",
+      "السرعة تتغير عكسياً مع مساحة المقطع ($v \\propto 1/A$).",
+      "اشتقاق $A_1 v_1 = A_2 v_2$ يعتمد على ثبات الكثافة $\\rho_1 = \\rho_2$ (غير قابل للانضغاط)."
+    ],
+    "lessonSlideRef": "ch10_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_38",
+    "chapter": 10,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "According to Bernoulli's principle, when an incompressible fluid flows through a **horizontal** pipe that narrows to a smaller radius, what happens to the fluid speed and pressure?",
+    "options": [
+      "Speed increases and pressure increases",
+      "Speed **increases** and pressure **decreases**",
+      "Speed decreases and pressure increases",
+      "Both speed and pressure stay unchanged"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Bernoulli",
+      "continuity equation",
+      "pressure"
+    ],
+    "explanation": "تذكّر الثنائي الذهبي:\n1) الاستمرارية: يضيق الأنبوب ← تزداد السرعة ($v_2 > v_1$).\n2) برنولي أفقياً: تزداد السرعة ← ينخفض الضغط ($P_2 < P_1$).",
+    "whyWrong": [
+      "فخ برنولي! بما أن $P + \\frac{1}{2}\\rho v^2 = \\text{const}$ أفقياً، فزيادة السرعة تستلزم **انخفاض** الضغط!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "في المقطع الضيق تزداد السرعة حسب الاستمرارية لا تقل.",
+      "تتغير السرعة والضغط معاً مع تغير نصف القطر."
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_39",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "When a mechanical wave passes across a calm pond or along a taut rope, what is actually transported over large distances by the wave?",
+    "options": [
+      "The water molecules or rope segments themselves travel from source to receiver",
+      "Only the mass of the medium moves forward permanently",
+      "**Energy** (and momentum), NOT the particles of the medium",
+      "Neither energy nor matter is transferred by a wave"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "wave speed",
+      "transverse wave"
+    ],
+    "explanation": "التعريف الأساسي للموجة في سلايدات التكنو: الموجة اضطراب ينقل **الطاقة** عبر الوسط دون انتقال جزيئات الوسط نفسها من مكانها بشكل دائم.",
+    "whyWrong": [
+      "فخ شهير! جزيئات الوسط تهتز حول موضع اتزانها فقط ولا تسافر مع الموجة.",
+      "المادة لا تنتقل؛ الطاقة وحدها تنتقل من نقطة لأخرى.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الموجة تنقل طاقة حقيقية (كموجات الصوت والزلزال)."
+    ],
+    "lessonSlideRef": "ch11_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_40",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "How do the particles of a medium vibrate relative to the wave's direction of travel in a **transverse** wave versus a **longitudinal** wave?",
+    "options": [
+      "Parallel in a transverse wave; perpendicular in a longitudinal wave",
+      "Both vibrate perpendicular to wave travel",
+      "Neither involves particle vibration",
+      "Perpendicular in a transverse wave; parallel in a longitudinal wave"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "transverse wave",
+      "longitudinal wave"
+    ],
+    "explanation": "كلمة **transverse** (مستعرضة) تعني أن اهتزاز الجزيئات **عمودي** على اتجاه انتشار الموجة (مثل الوتر)، بينما **longitudinal** (طولية) تعني اهتزازاً **موازياً** لاتجاه الانتشار (تضاغط وتخلخل كالصوت).",
+    "whyWrong": [
+      "عكست التعريفين! المستعرضة تهتز عمودياً، والطولية تهتز موازياً.",
+      "الصوت مثلاً موجة طولية تهتز فيها جزيئات الهواء ذهاباً وإياباً **على نفس خط** الانتشار.",
+      "الموجات الميكانيكية (على وتر أو صوت) تعتمد على اهتزاز جزيئات الوسط.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch11_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_41",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "What is the SI unit of **wave frequency ($f$)** and **wave intensity ($I$)**, respectively?",
+    "options": [
+      "$\\text{Hz}$ ($\\text{s}^{-1}$) and $\\text{W/m}^2$",
+      "$\\text{s}$ and $\\text{W}$",
+      "$\\text{m/s}$ and $\\text{J/m}^2$",
+      "$\\text{Hz}$ and $\\text{N/m}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "frequency",
+      "intensity"
+    ],
+    "explanation": "التردد $f = 1/T$ وحدته الهيرتز ($\\text{Hz} = \\text{s}^{-1}$). وشدة الموجة $I = P / A$ هي القدرة المارة عمودياً بوحدة المساحة، فوحدتها $\\text{W/m}^2$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "الثانية وحدة الزمن الدوري $T$، والواط وحدة القدرة $P$.",
+      "$\\text{m/s}$ وحدة السرعة، وشدة الموجة هي قدرة لكل وحدة مساحة $\\text{W/m}^2$.",
+      "$\\text{N/m}^2$ وحدة الضغط والإجهاد وليست وحدة الشدة."
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_42",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "A student shakes the end of a long taut rope at **twice the frequency** while keeping the rope's tension $T$ and linear mass density $\\mu$ unchanged. What happens to the wave speed $v$ and wavelength $\\lambda$?",
+    "options": [
+      "Wave speed $v$ doubles and wavelength stays constant",
+      "Wave speed $v$ stays **constant**, while wavelength $\\lambda$ is **halved**",
+      "Both wave speed $v$ and wavelength $\\lambda$ double",
+      "Wave speed $v$ is halved while wavelength stays constant"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "wave speed",
+      "frequency",
+      "wavelength"
+    ],
+    "explanation": "قاعدة ذهبية في الموجات: **سرعة الموجة يحددها الوسط فقط** ($v = \\sqrt{T/\\mu}$ أو $\\sqrt{B/\\rho}$ أو $\\sqrt{Y/\\rho}$). فإذا ضاعفت التردد $f$ على نفس الوتر بنفس الشد، تبقى $v$ ثابتة وتنقص $\\lambda = v/f$ للنصف.",
+    "whyWrong": [
+      "فخ التكنو! سرعة الموجة على الوتر تتحدد فقط بالوسط ($v = \\sqrt{T/\\mu}$)، ولا تتغير بتغيير التردد $f$!",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "بما أن $v$ ثابت و $v = \\lambda f$، فإن مضاعفة $f$ تقسم $\\lambda$ على 2.",
+      "السرعة لا تتأثر بتردد المصدر بل بخصائص الوسط ($T$ و $\\mu$) فقط."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_43",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "Why does longitudinal sound travel **much faster** through a solid steel rail than through air?",
+    "options": [
+      "Because steel has a much lower density than air",
+      "Because steel waves are transverse while air waves are longitudinal",
+      "Because steel has a much higher stiffness-to-density ratio ($Y/\\rho \\gg B_{\\text{air}}/\\rho_{\\text{air}}$)",
+      "Because frequency increases automatically inside steel"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave",
+      "Young's modulus",
+      "bulk modulus"
+    ],
+    "explanation": "سرعة الموجات الطولية في الصلب هي $\\sqrt{Y/\\rho}$ وفي الموائع $\\sqrt{B/\\rho}$. رغم أن الفولاذ أثقل من الهواء، فإن صلابته ($Y \\approx 2\\times 10^{11}\\text{ Pa}$) ضخمة جداً فتكون سرعة الصوت فيه $\\approx 5000\\text{ m/s}$ مقارنة بـ $340\\text{ m/s}$ في الهواء.",
+    "whyWrong": [
+      "كثافة الفولاذ أكبر بكثير من الهواء، لكن معامل مرونته ($Y$) أكبر بمليارات المرات، فالنسبة $Y/\\rho$ هائلة!",
+      "الصوت في كليهما موجات طولية (تضاغطات وتخلخلات).",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "التردد يحدده المصدر ويبقى ثابتاً عند عبور الموجة من وسط لآخر؛ ما يتغير هو السرعة والطول الموجي."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_44",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "If the distance $r$ from a point source emitting spherical sound waves is **tripled** ($r_2 = 3 r_1$), how do the wave intensity $I$ and wave amplitude $A$ change?",
+    "options": [
+      "Both intensity and amplitude become $1/9$ of their original values",
+      "Intensity becomes $I_1 / 3$, while amplitude becomes $A_1 / 9$",
+      "Intensity becomes $9 I_1$ and amplitude becomes $3 A_1$",
+      "Intensity becomes $I_1 / 9$, while amplitude becomes $A_1 / 3$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "spherical wave",
+      "intensity",
+      "amplitude"
+    ],
+    "explanation": "للموجة الكروية: $I = P/(4\\pi r^2) \\propto 1/r^2$، وبما أن $I \\propto A^2$ فإن $A \\propto 1/r$. لذا عند $3r$ تصبح الشدة $\\frac{1}{9}$ وتصبح السعة $\\frac{1}{3}$ فقط.",
+    "whyWrong": [
+      "فخ! السعة $A$ تتناسب عكسياً مع $r$ فقط ($1/3$) وليس مع $r^2$!",
+      "عكست العلاقتين: الشدة هي التي تتبع التربيع العكسي $1/r^2$.",
+      "كلما ابتعدنا عن المصدر تتوزع الطاقة على كرة أكبر فتقل الشدة والسعة.",
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103."
+    ],
+    "lessonSlideRef": "ch11_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "theory_45",
+    "chapter": 11,
+    "category": "theory_memorization",
+    "type": "theory",
+    "stem": "When calculating the distance $d$ to an obstacle or seabed using a **sonar echo** received after time $t$, why must we use $d = v t / 2$ instead of $d = v t$?",
+    "options": [
+      "Because during time $t$ the sound pulse travels the distance $d$ twice (round-trip: there and back)",
+      "Because reflected sound travels at half the emitted speed",
+      "Because bulk modulus halves upon reflection",
+      "Because half of the wave energy is absorbed by the obstacle"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "echo",
+      "reflection",
+      "wave speed"
+    ],
+    "explanation": "كلمة **echo / reflection** هي فخ مشهور: الصوت يقطع المسافة $d$ من المصدر إلى الهدف، ثم يعود نفس المسافة $d$ للمستقبل، إذن المسافة الكلية المقطوعة هي $2d = vt \\implies d = vt/2$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق المفاهيم والوحدات المعتمدة في فيزياء 103.",
+      "سرعة الصوت في نفس الوسط ثابتة ذهاباً وإياباً ($v$).",
+      "معامل الحجم $B$ خاصية للوسط ولا يتغير بالانعكاس.",
+      "الزمن $t$ يتعلق بالمسافة والسرعة ($2d = vt$) وليس بنقصان الطاقة."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  }
+]

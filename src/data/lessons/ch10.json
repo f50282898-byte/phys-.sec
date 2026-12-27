@@ -1,0 +1,314 @@
+{
+  "chapter": "ch10",
+  "titleAr": "الفصل 10: الموائع",
+  "titleEn": "Chapter 10: Fluids",
+  "slides": [
+    {
+      "id": "ch10_s1",
+      "titleAr": "الكثافة والوزن النوعي (Density & Specific Gravity)",
+      "titleEn": "Density & Specific Gravity",
+      "intuition": "الموائع (fluids) تشمل السوائل والغازات لأنها لا تحافظ على شكل ثابت بل تأخذ شكل الوعاء. الكثافة $\\rho$ تخبرنا كم كيلوغرامًا محشورًا داخل متر مكعب واحد من المادة. والوزن النوعي (Specific Gravity = $SG$) هو ببساطة نسبة كثافة المادة إلى كثافة الماء ($1000\\text{ kg/m}^3$).",
+      "imagePath": "./assets/images/ch10/ch10_p01_fluid_shapes.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\rho = \\frac{m}{V} \\; [\\text{kg/m}^3], \\qquad SG = \\frac{\\rho_{\\text{obj}}}{\\rho_{\\text{water}}}$$",
+          "meaning": "احفظ كثافة الماء دائمًا: $\\rho_{\\text{water}} = 1000\\text{ kg/m}^3 = 1\\text{ g/cm}^3$، وحجم الكرة $V = \\frac{4}{3}\\pi r^3$."
+        }
+      ],
+      "doctorTrap": "تمرين سلايد 1 المتكرر جدًا: إذا ضغطنا كرة نصف قطرها $R$ (بنفس الكتلة) حتى أصبح نصف قطرها $R/2$، كم تصبح كثافتها؟ الحجم يتناسب مع $R^3$ إذن يقل إلى $(1/2)^3 = 1/8$، وبما أن $\\rho = m/V$ فإن الكثافة تزداد **8 أضعاف** ($8\\rho$) وليس $2\\rho$!",
+      "workedMiniExample": {
+        "promptEn": "Find the mass of an iron cube of side $10\\text{ cm}$ if its specific gravity is $SG = 7.8$.",
+        "stepsAr": "1) الكثافة من الوزن النوعي: $\\rho = SG \\times 1000 = 7.8 \\times 1000 = 7800\\text{ kg/m}^3$.\n2) الحجم بالمتر المكعب: $V = (0.10\\text{ m})^3 = 1.0 \\times 10^{-3}\\text{ m}^3$.\n3) الكتلة: $$m = \\rho V = 7800 \\times 10^{-3} = 7.8\\text{ kg}$$"
+      },
+      "keywords": ["specific gravity"],
+      "relatedBankTags": ["ch10_density_sg"]
+    },
+    {
+      "id": "ch10_s2",
+      "titleAr": "الضغط، الضغط الجوي، وضغط المقياس (Gauge Pressure)",
+      "titleEn": "Pressure, Atmospheric Pressure & Gauge Pressure",
+      "intuition": "لماذا يغوص الكعب الرفيع في الرمل بينما الحذاء العريض لا يغوص رغم أن وزن الشخص نفسه؟ لأن الضغط هو القوة موزّعة على المساحة ($P = F/A$): كلما صغرت المساحة تضاعف الضغط! كما أننا نعيش في قاع محيط من الهواء يضغط علينا بضغط جوي $1\\text{ atm} = 1.013 \\times 10^5\\text{ Pa}$، بينما عداد الإطارات يقيس الزيادة فوق الضغط الجوي وتُسمى ضغط المقياس ($P_G$).",
+      "imagePath": "./assets/images/ch10/ch10_p03_tire_gauge.png",
+      "formulaBoard": [
+        {
+          "formula": "$$P = \\frac{F}{A} \\; [\\text{N/m}^2 = \\text{Pa}], \\qquad 1\\text{ atm} = 1.013 \\times 10^5\\text{ Pa} = 760\\text{ mm Hg}$$",
+          "meaning": "وحدة الضغط الباسكال ($\\text{Pa}$)، وتُستخدم $\\text{mm Hg}$ لضغط الدم."
+        },
+        {
+          "formula": "$$P_G = P - P_{\\text{atm}} \\implies P = P_G + P_{\\text{atm}}$$",
+          "meaning": "$P$ هو الضغط المطلق (absolute/total pressure)، و$P_G$ هو ضغط المقياس (gauge pressure)."
+        }
+      ],
+      "doctorTrap": "في مثال الشخص الواقف على قدمين مقابل قدم واحدة (سلايد 2): إذا وقف على قدم واحدة تنخفض المساحة إلى **النصف** فيتضاعف الضغط إلى **الضعف**! ولا تنسَ $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$.",
+      "workedMiniExample": {
+        "promptEn": "(a) A $70\\text{ kg}$ person stands on one foot of area $200\\text{ cm}^2$ ($g = 10\\text{ m/s}^2$). Find the pressure. (b) If a tire gauge reads $2.0 \\times 10^5\\text{ Pa}$, find the absolute pressure.",
+        "stepsAr": "أ) $A = 200 \\times 10^{-4} = 0.02\\text{ m}^2$ و$F = 70 \\times 10 = 700\\text{ N}$، إذن: $$P = \\frac{700}{0.02} = 35000\\text{ Pa}$$\nب) الضغط المطلق: $$P_{\\text{abs}} = 2.0 \\times 10^5 + 1.013 \\times 10^5 = 3.013 \\times 10^5\\text{ Pa}$$"
+      },
+      "keywords": ["gauge pressure"],
+      "relatedBankTags": ["ch10_pressure_gauge"]
+    },
+    {
+      "id": "ch10_s3",
+      "titleAr": "الضغط مع العمق وخواص الموائع وأنبوب U (Manometer)",
+      "titleEn": "Pressure with Depth, Fluid Properties & Open U-Tube Manometer",
+      "intuition": "كلما غصت أعمق في البحر زاد وزن عمود الماء فوق رأسك، فيزداد الضغط بمقدار $\\rho_f g h$. وفي المائع الساكن يؤثر الضغط بالتساوي في كل الاتجاهات وعموديًا دائمًا على الجدران. أما في أنبوب U المفتوح (U-tube manometer)، فالنقطتان على نفس المستوى الأفقي داخل نفس السائل لهما **نفس الضغط بالضبط**!",
+      "imagePath": "./assets/images/ch10/ch10_p04_pool_swimmer.png",
+      "formulaBoard": [
+        {
+          "formula": "$$P_b = P_a + \\rho_f g h$$",
+          "meaning": "الضغط عند عمق $h$ أسفل النقطة $a$. عند سطح البحر أو المسبح يكون $P_a = P_{\\text{atm}} \\approx 1.01 \\times 10^5\\text{ Pa}$."
+        },
+        {
+          "formula": "$$P_{\\text{gas}} = P_{\\text{atm}} + \\rho g h \\quad (\\text{when open side is higher by } h)$$",
+          "meaning": "في أنبوب U: إذا دفع الغاز السائل للأعلى في الطرف المفتوح بمقدار $h$ فإن ضغط الغاز أكبر من الجوي بـ $\\rho g h$."
+        }
+      ],
+      "doctorTrap": "سؤال سنوات مضمون (صفحة 6 وصفحة 15): انتبه لقيمة $P_{\\text{atm}}$ المعطاة في السؤال ($1.01 \\times 10^5$ أو $1.013 \\times 10^5$)، ولا تنسَ تحويل ارتفاع العمود من سنتيمتر إلى متر ($15\\text{ cm} = 0.15\\text{ m}$)، ولا تنسَ إضافة $P_{\\text{atm}}$ عند طلب الضغط الكلي لا المقياس!",
+      "workedMiniExample": {
+        "promptEn": "Find the absolute pressure $20\\text{ m}$ below the surface of fresh water ($\\rho = 1000\\text{ kg/m}^3$, $P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, $g = 10\\text{ m/s}^2$).",
+        "stepsAr": "نضيف ضغط عمود الماء إلى الضغط الجوي:\n$$P = 1.01 \\times 10^5 + (1000)(10)(20) = 1.01 \\times 10^5 + 2.00 \\times 10^5 = 3.01 \\times 10^5\\text{ Pa}$$"
+      },
+      "keywords": ["gauge pressure"],
+      "relatedBankTags": ["ch10_depth_pressure", "ch10_utube", "ch10_past_pressure"],
+      "checkQuestionId": "lesson_ch10_check_01"
+    },
+    {
+      "id": "ch10_s4",
+      "titleAr": "مبدأ أرخميدس للأجسام المغمورة كليًا (Buoyant Force)",
+      "titleEn": "Archimedes Principle for Fully Submerged Objects",
+      "intuition": "لماذا تشعر أن جسمك أخف داخل المسبح؟ لأن الماء يضغط من أسفل الجسم بقوة أكبر من ضغطه من أعلى، فتتولّد قوة دفع للأعلى تُسمى قوة الطفو ($F_B$ = buoyant force). واكتشف أرخميدس أن $F_B$ تساوي دائمًا **وزن السائل الذي أزاحه الجسم**! فإذا غُمر الجسم كليًا كان حجم السائل المزاح مساويًا لحجم الجسم ($V_{df} = V_{\\text{obj}}$).",
+      "imagePath": "./assets/images/ch10/ch10_p08_displaced_fluid.png",
+      "formulaBoard": [
+        {
+          "formula": "$$F_B = w_{df} = \\rho_f V_{df} g = \\rho_f V_{\\text{obj}} g \\quad (\\text{fully submerged})$$",
+          "meaning": "انتبه: الكثافة هنا هي كثافة **المائع** $\\rho_f$ (وليس كثافة الجسم!)، والحجم هو حجم الجزء المغمور."
+        },
+        {
+          "formula": "$$\\rho_{\\text{obj}} > \\rho_f \\text{ (sinks)} \\; | \\; \\rho_{\\text{obj}} < \\rho_f \\text{ (floats partially)} \\; | \\; \\rho_{\\text{obj}} = \\rho_f \\text{ (floats fully)}$$",
+          "meaning": "الحالات الثلاث للغمر والطفو حسب مقارنة كثافة الجسم بكثافة المائع."
+        }
+      ],
+      "doctorTrap": "سؤال تمرين سلايد 9 الشهير: قطعة ألمنيوم $10\\text{ kg}$ وقطعة رصاص $10\\text{ kg}$ في قاع بحيرة، أيهما عليه قوة طفو أكبر؟ الرصاص أكثف إذن حجمه أصغر، والألمنيوم أقل كثافة إذن **حجمه أكبر**، وبما أن $F_B = \\rho_f V_{\\text{obj}} g$ فإن **الألمنيوم** يتلقى قوة طفو أكبر!",
+      "workedMiniExample": {
+        "promptEn": "A solid block of volume $4.0 \\times 10^{-3}\\text{ m}^3$ is completely submerged in water ($\\rho_f = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$). Find the buoyant force $F_B$.",
+        "stepsAr": "بما أنه مغمور كليًا فإن $V_{df} = V_{\\text{obj}}$:\n$$F_B = \\rho_f V_{\\text{obj}} g = 1000 \\times 4.0 \\times 10^{-3} \\times 10 = 40\\text{ N}$$"
+      },
+      "keywords": ["buoyant force", "submerged"],
+      "relatedBankTags": ["ch10_archimedes_submerged"]
+    },
+    {
+      "id": "ch10_s5",
+      "titleAr": "الوزن الظاهري والشد في الحبل داخل السائل ($w', m', T'$)",
+      "titleEn": "Apparent Weight, Apparent Mass & Tension in a Fluid",
+      "intuition": "إذا علّقت قطعة معدن بخيط في الهواء فالخيط يحمل وزنها الحقيقي كاملًا ($T = w = mg$). الآن أنزِل القطعة داخل الماء: الماء يساعد الخيط للأعلى بقوة الطفو $F_B$، فتقل قراءة الشد في الخيط إلى $T' = w' = mg - F_B$. ومن الفرق بين الوزنين ($w - w' = F_B$) يمكنك إيجاد حجم وكثافة المعدن فورًا!",
+      "imagePath": "./assets/images/ch10/ch10_p12_after_submersion.png",
+      "formulaBoard": [
+        {
+          "formula": "$$w' = T' = mg - F_B = (\\rho_{\\text{obj}} - \\rho_f) V_{\\text{obj}} g$$",
+          "meaning": "قانون سريع ذهبي لأسئلة السنوات (مثل صفحة 14): الشد داخل السائل يساوي الفرق بين الكثافتين مضروبًا في $V g$!"
+        },
+        {
+          "formula": "$$V_{\\text{obj}} = \\frac{w - w'}{\\rho_f g} = \\frac{m - m'}{\\rho_f}, \\qquad \\rho_{\\text{obj}} = \\frac{w}{w - w'}\\rho_f = \\frac{m}{m - m'}\\rho_f$$",
+          "meaning": "علاقات مباشرة لحساب الحجم والكثافة من الوزن الظاهري $w'$ أو الكتلة الظاهرية $m'$."
+        }
+      ],
+      "doctorTrap": "لا تنسَ أن الوزن في الهواء $w$ دائمًا **أكبر** من الوزن الظاهري $w'$ داخل الماء؛ فالمقام في قانون الكثافة هو $(w - w')$ وليس $w'$ وحده!",
+      "workedMiniExample": {
+        "promptEn": "A metal piece has tension $10\\text{ N}$ in air and $8\\text{ N}$ when submerged in water ($1000\\text{ kg/m}^3$). Find the density of a similar piece weighing $20\\text{ N}$ in air and $16\\text{ N}$ in water.",
+        "stepsAr": "نستخدم قانون الكثافة من الوزن الظاهري مباشرة:\n$$\\rho_{\\text{obj}} = \\frac{w}{w - w'}\\rho_f = \\frac{20}{20 - 16} \\times 1000 = 5 \\times 1000 = 5000\\text{ kg/m}^3$$"
+      },
+      "keywords": ["apparent weight", "buoyant force", "submerged"],
+      "relatedBankTags": ["ch10_apparent_weight", "ch10_past_tension"],
+      "checkQuestionId": "lesson_ch10_check_02"
+    },
+    {
+      "id": "ch10_s6",
+      "titleAr": "الأجسام الطافية وفخ نسبة «فوق الماء» مقابل «المغمور»",
+      "titleEn": "Floating Objects: Submerged Fraction vs Above-Water Trap",
+      "intuition": "عندما يطفو جسم خشبي أو جبل جليدي على سطح الماء، فهو لا يغرق ولا يرتفع ($F_{\\text{net},y} = 0$)؛ إذن قوة الطفو تساوي وزنه تمامًا ($F_B = mg$). ومن مساواة $\\rho_f V_s g = \\rho_{\\text{obj}} V_{\\text{obj}} g$ نحصل على أجمل نسبة في الفصل العاشر: نسبة الجزء **المغمور** من الحجم تساوي نسبة كثافة الجسم إلى كثافة السائل!",
+      "imagePath": "./assets/images/ch10/ch10_p13_floating_fbd.png",
+      "formulaBoard": [
+        {
+          "formula": "$$F_B = mg \\quad (\\text{for ANY floating object: partially or fully submerged})$$",
+          "meaning": "قانون عام مهم: إذا طفا الجسم فإن قوة الطفو تساوي وزنه $mg$ مباشرة!"
+        },
+        {
+          "formula": "$$\\frac{V_s}{V_{\\text{obj}}} = \\frac{\\rho_{\\text{obj}}}{\\rho_f}$$",
+          "meaning": "حيث $V_s$ هو الحجم **المغمور** (submerged) فقط!"
+        }
+      ],
+      "doctorTrap": "فخ أسئلة السنوات (صفحة 10: «21% of its volume ABOVE water»): القانون يستخدم نسبة الجزء **المغمور (submerged)** وليس الجزء الظاهر فوق الماء (above water)! فإذا كان $21\\%$ فوق الماء، فإن المغمور هو $100\\% - 21\\% = 79\\%$، فتكون الكثافة $0.79 \\times 1000 = 790\\text{ kg/m}^3$ وليس $210\\text{ kg/m}^3$!",
+      "workedMiniExample": {
+        "promptEn": "A wooden block floats in fresh water ($1000\\text{ kg/m}^3$) with $35\\%$ of its volume above water. Find the density of the wood.",
+        "stepsAr": "1) نطرح الجزء الظاهر من $100\\%$ لنجد الجزء المغمور: $\\frac{V_s}{V_{\\text{obj}}} = 1 - 0.35 = 0.65$.\n2) نحسب كثافة الخشب: $$\\rho_{\\text{wood}} = 0.65 \\times 1000 = 650\\text{ kg/m}^3$$"
+      },
+      "keywords": ["above water", "submerged", "buoyant force"],
+      "relatedBankTags": ["ch10_floating", "ch10_past_floating"],
+      "checkQuestionId": "lesson_ch10_check_03"
+    },
+    {
+      "id": "ch10_s7",
+      "titleAr": "معدل التدفق وتحويل اللترات ($Q = \\Delta V / \\Delta t = Av$)",
+      "titleEn": "Volume Flow Rate & Liters-to-Cubic-Meters Conversion",
+      "intuition": "معدل التدفق $Q$ يجيب عن سؤال واحد: كم مترًا مكعبًا من الماء يخرج من الأنبوب في كل ثانية؟ ويمكن حسابه إما بقسمة الحجم الكلي للخزان على الزمن، أو بضرب مساحة مقطع الأنبوب في سرعة الماء داخله ($Av$).",
+      "imagePath": "./assets/images/ch10/ch10_p16_flow_rate_pipe.png",
+      "formulaBoard": [
+        {
+          "formula": "$$Q = \\frac{\\Delta V}{\\Delta t} = A v \\quad [\\text{m}^3/\\text{s}]$$",
+          "meaning": "احفظ التحويل الإلزامي للخزانات: $1\\text{ Liter} = 10^{-3}\\text{ m}^3$ (أي $1000\\text{ L} = 1\\text{ m}^3$)."
+        }
+      ],
+      "doctorTrap": "انتبه لتحويلين معًا في مسائل ملء الخزان (سلايد 16): اللترات إلى $\\text{m}^3$ (بالضرب في $10^{-3}$)، والدقائق إلى ثوانٍ (بالضرب في $60$)، ونصف القطر من $\\text{cm}$ إلى $\\text{m}$ قبل تربيعه في $A = \\pi r^2$.",
+      "workedMiniExample": {
+        "promptEn": "A hose fills a $600\\text{ Liter}$ tank in $2.0\\text{ min}$. Find the volume flow rate $Q$ in $\\text{m}^3/\\text{s}$.",
+        "stepsAr": "نحول الحجم $\\Delta V = 600 \\times 10^{-3} = 0.60\\text{ m}^3$ والزمن $\\Delta t = 2.0 \\times 60 = 120\\text{ s}$:\n$$Q = \\frac{0.60}{120} = 5.0 \\times 10^{-3}\\text{ m}^3/\\text{s}$$"
+      },
+      "keywords": ["incompressible"],
+      "relatedBankTags": ["ch10_flow_rate"]
+    },
+    {
+      "id": "ch10_s8",
+      "titleAr": "معادلة الاستمرارية وتضيّق الأنابيب ($A_1 v_1 = A_2 v_2$)",
+      "titleEn": "Equation of Continuity & Radius-Squared Scaling",
+      "intuition": "عندما تضع إبهامك على فوهة خرطوم الحديقة، لماذا يندفع الماء بسرعة أكبر بكثير؟ لأن الماء غير قابل للانضغاط (incompressible)، فكمية الماء الداخلة كل ثانية يجب أن تساوي الكمية الخارجة! لذا عندما تضيق المساحة تزداد السرعة فورًا — وإذا قلّ نصف القطر إلى النصف، تقل المساحة إلى الربع فتتضاعف السرعة **4 مرات**!",
+      "imagePath": "./assets/images/ch10/ch10_p17_continuity_pipe.png",
+      "formulaBoard": [
+        {
+          "formula": "$$A_1 v_1 = A_2 v_2 \\implies v_2 = \\left(\\frac{r_1}{r_2}\\right)^2 v_1$$",
+          "meaning": "للأنابيب الدائرية تختصر $\\pi$ من الطرفين ويبقى مربع نسبة أنصاف الأقطار $(r_1/r_2)^2$."
+        },
+        {
+          "formula": "$$A v = N A_{\\text{small}} v_{\\text{small}}$$",
+          "meaning": "عندما يتفرّع أنبوب رئيسي إلى $N$ أنابيب صغيرة متساوية (مثل سلايد 19: 4 أنابيب)، نضرب في عدد الفروع $N$."
+        }
+      ],
+      "doctorTrap": "أشهر خطأ في الاستمرارية هو نسيان **التربيع** على نسبة أنصاف الأقطار $(r_1/r_2)^2$! إذا نقص نصف القطر من $0.06\\text{ m}$ إلى $0.03\\text{ m}$ فإن السرعة تُضرب في $2^2 = 4$ وليست في $2$!",
+      "workedMiniExample": {
+        "promptEn": "Water flows at $1.5\\text{ m/s}$ in a pipe of radius $6.0\\text{ cm}$ that narrows to radius $3.0\\text{ cm}$. Find the new flow speed $v_2$.",
+        "stepsAr": "بما أن النسبة لا تتأثر بتحويل الـ $\\text{cm}$ (تُختصر الوحدات):\n$$v_2 = \\left(\\frac{6.0}{3.0}\\right)^2 (1.5) = 2^2 \\times 1.5 = 4 \\times 1.5 = 6.0\\text{ m/s}$$"
+      },
+      "keywords": ["incompressible"],
+      "relatedBankTags": ["ch10_continuity", "ch10_split_pipes"]
+    },
+    {
+      "id": "ch10_s9",
+      "titleAr": "معادلة برنولي وفرق الضغط في الأنبوب الأفقي",
+      "titleEn": "Bernoulli's Equation & Horizontal Pipe Pressure Drop",
+      "intuition": "معادلة برنولي هي ببساطة «قانون حفظ الطاقة للموائع»! وتكشف حقيقة مدهشة في الأنبوب الأفقي ($y_1 = y_2$): في المقطع الضيق تزداد سرعة الماء، ولكي تبقى الطاقة الكلية ثابتة **ينخفض الضغط**! أي أن الضغط يكون **أكبر** في المقطع الواسع البطيء وأصغر في المقطع الضيق السريع.",
+      "imagePath": "./assets/images/ch10/ch10_p20_bernoulli_pipe.png",
+      "formulaBoard": [
+        {
+          "formula": "$$P_1 + \\frac{1}{2}\\rho v_1^2 + \\rho g y_1 = P_2 + \\frac{1}{2}\\rho v_2^2 + \\rho g y_2$$",
+          "meaning": "معادلة برنولي العامة لأي نقطتين في أنبوب مائع غير قابل للانضغاط."
+        },
+        {
+          "formula": "$$P_1 - P_2 = \\frac{1}{2}\\rho (v_2^2 - v_1^2) \\quad (\\text{horizontal pipe: } y_1 = y_2)$$",
+          "meaning": "صيغة امتحان التكنو الذهبية للأنبوب الأفقي المتضيّق (سؤال سنوات صفحة 7): نجد $v_2$ من الاستمرارية أولًا ثم نعوض هنا!"
+        }
+      ],
+      "doctorTrap": "سؤال سنوات صفحة 7 يجمع القانونين معًا في خطوتين: أولًا استمرارية $v_2 = (r_1/r_2)^2 v_1$، وثانيًا برنولي $P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2)$. ولا تنسَ أن $(v_2^2 - v_1^2)$ يختلف تمامًا عن $(v_2 - v_1)^2$!",
+      "workedMiniExample": {
+        "promptEn": "Water ($\\rho = 1000\\text{ kg/m}^3$) flows in a horizontal pipe at $P_1 = 2.0 \\times 10^5\\text{ Pa}$ and $v_1 = 2.0\\text{ m/s}$. In a narrower section $v_2 = 6.0\\text{ m/s}$. Find $P_2$.",
+        "stepsAr": "في أنبوب أفقي ($y_1 = y_2$):\n$$P_2 = P_1 - \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 2.0 \\times 10^5 - 500(36 - 4) = 2.0 \\times 10^5 - 16000 = 1.84 \\times 10^5\\text{ Pa}$$"
+      },
+      "keywords": ["incompressible"],
+      "relatedBankTags": ["ch10_bernoulli", "ch10_past_pipe"],
+      "checkQuestionId": "lesson_ch10_check_04"
+    }
+  ],
+  "checkQuestions": [
+    {
+      "id": "lesson_ch10_check_01",
+      "chapter": "ch10",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "gValue": 10,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch10",
+      "stem": "In the open U-tube manometer shown below, the liquid has density $\\rho = 2000\\text{ kg/m}^3$ and the level in the open right arm is $25\\text{ cm}$ higher than in the left arm connected to the gas. If $P_{\\text{atm}} = 1.01 \\times 10^5\\text{ Pa}$, what is the absolute pressure of the gas? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$9.60 \\times 10^4\\text{ Pa}$",
+        "$1.06 \\times 10^5\\text{ Pa}$",
+        "$1.51 \\times 10^5\\text{ Pa}$",
+        "$5.00 \\times 10^3\\text{ Pa}$"
+      ],
+      "correctIndex": 1,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"#FFFFFF\"/><rect x=\"25\" y=\"48\" width=\"82\" height=\"62\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"66\" y=\"84\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"15\" font-weight=\"bold\" fill=\"#111827\">Gas</text><path d=\"M 107,74 L 165,74 L 165,145 A 28,28 0 0 0 221,145 L 221,24\" fill=\"none\" stroke=\"#111827\" stroke-width=\"16\" stroke-linecap=\"butt\"/><path d=\"M 107,74 L 165,74 L 165,145 A 28,28 0 0 0 221,145 L 221,24\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"12\"/><path d=\"M 165,112 L 165,145 A 28,28 0 0 0 221,145 L 221,42\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"12\"/><line x1=\"150\" y1=\"112\" x2=\"260\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"248\" y1=\"42\" x2=\"248\" y2=\"112\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"242\" y1=\"42\" x2=\"254\" y2=\"42\" stroke=\"#111827\" stroke-width=\"1.8\"/><line x1=\"242\" y1=\"112\" x2=\"254\" y2=\"112\" stroke=\"#111827\" stroke-width=\"1.8\"/><text x=\"262\" y=\"82\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">25 cm</text><text x=\"221\" y=\"16\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">open (P_atm)</text></svg>",
+      "explanationAr": "لأن مستوى السائل في الطرف المفتوح أعلى من جهة الغاز بمقدار $h = 25\\text{ cm} = 0.25\\text{ m}$، فهذا يعني أن ضغط الغاز أكبر من الضغط الجوي بمقدار ضغط عمود السائل $\\rho g h$. نحسب أولًا $\\rho g h = 2000 \\times 10 \\times 0.25 = 5000\\text{ Pa} = 0.05 \\times 10^5\\text{ Pa}$. ثم نجمعه مع الضغط الجوي: $$P_{\\text{gas}} = P_{\\text{atm}} + \\rho g h = 1.01 \\times 10^5 + 0.05 \\times 10^5 = 1.06 \\times 10^5\\text{ Pa}$$",
+      "whyWrong": {
+        "0": "هذا ناتج طرح $\\rho g h$ من الضغط الجوي ($1.01 \\times 10^5 - 5000$)؛ نطرح فقط لو كان الطرف المفتوح أخفض من جهة الغاز.",
+        "2": "هذا ناتج خطأ تحويل $25\\text{ cm}$ إلى $2.5\\text{ m}$ بدل $0.25\\text{ m}$.",
+        "3": "هذا هو ضغط المقياس ($P_G = \\rho g h = 5000\\text{ Pa}$) فقط، مع نسيان إضافة الضغط الجوي $P_{\\text{atm}}$!"
+      }
+    },
+    {
+      "id": "lesson_ch10_check_02",
+      "chapter": "ch10",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "gValue": 10,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch10",
+      "stem": "A piece of metal with volume $V = 5.0 \\times 10^{-5}\\text{ m}^3$ and density $\\rho_{\\text{metal}} = 2400\\text{ kg/m}^3$ is completely suspended in water ($\\rho_w = 1000\\text{ kg/m}^3$) by a string as shown. What is the tension $T$ in the string? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$0.50\\text{ N}$",
+        "$0.70\\text{ N}$",
+        "$1.20\\text{ N}$",
+        "$1.70\\text{ N}$"
+      ],
+      "correctIndex": 1,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 185\" width=\"220\" height=\"185\"><rect width=\"220\" height=\"185\" fill=\"#FFFFFF\"/><line x1=\"55\" y1=\"20\" x2=\"165\" y2=\"20\" stroke=\"#111827\" stroke-width=\"3\"/><rect x=\"45\" y=\"76\" width=\"130\" height=\"92\" fill=\"#E0F2FE\"/><polyline points=\"45,56 45,168 175,168 175,56\" fill=\"none\" stroke=\"#111827\" stroke-width=\"2.5\"/><line x1=\"45\" y1=\"76\" x2=\"175\" y2=\"76\" stroke=\"#0284C7\" stroke-width=\"1.5\" stroke-dasharray=\"6,4\"/><line x1=\"110\" y1=\"20\" x2=\"110\" y2=\"118\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"122\" y=\"52\" font-family=\"Segoe UI, Arial\" font-size=\"15\" font-weight=\"bold\" fill=\"#0284C7\">T</text><rect x=\"80\" y=\"118\" width=\"60\" height=\"28\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"110\" y=\"136\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">metal</text></svg>",
+      "explanationAr": "القوى الرأسية المتزنة على المعدن المغمور هي: الشد $T$ وقوة الطفو $F_B$ للأعلى، والوزن $mg$ للأسفل. إذن $T = mg - F_B$. نحسب كلًا منهما:\n- الوزن الحقيقي: $mg = \\rho_{\\text{metal}} V g = 2400 \\times 5.0 \\times 10^{-5} \\times 10 = 1.20\\text{ N}$.\n- قوة الطفو: $F_B = \\rho_w V g = 1000 \\times 5.0 \\times 10^{-5} \\times 10 = 0.50\\text{ N}$.\n- الشد في الخيط: $$T = 1.20 - 0.50 = 0.70\\text{ N}$$",
+      "whyWrong": {
+        "0": "هذا مقدار قوة الطفو $F_B = 0.50\\text{ N}$ وحدها وليس الشد في الخيط.",
+        "2": "هذا الوزن الحقيقي في الهواء $mg = 1.20\\text{ N}$ مع نسيان طرح قوة الطفو $F_B$.",
+        "3": "هذا ناتج جمع الوزن وقوة الطفو ($1.20 + 0.50 = 1.70\\text{ N}$) بالخطأ بينما قوة الطفو للأعلى وتخفّف الشد."
+      }
+    },
+    {
+      "id": "lesson_ch10_check_03",
+      "chapter": "ch10",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch10",
+      "stem": "A wooden block floats in seawater ($\\rho = 1020\\text{ kg/m}^3$) with $25\\%$ of its volume above the surface. What is the density of the wooden block?",
+      "options": [
+        "$255\\text{ kg/m}^3$",
+        "$765\\text{ kg/m}^3$",
+        "$816\\text{ kg/m}^3$",
+        "$1020\\text{ kg/m}^3$"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "احذر من كلمة (above the surface = فوق السطح)! قانون الطفو يربط الكثافة بنسبة الجزء **المغمور (submerged)** فقط. بما أن $25\\%$ فوق سطح الماء، فإن النسبة المغمورة هي $100\\% - 25\\% = 75\\% = 0.75$. الآن نطبق العلاقة: $$\\rho_{\\text{block}} = \\frac{V_s}{V_{\\text{obj}}}\\rho_{\\text{seawater}} = 0.75 \\times 1020 = 765\\text{ kg/m}^3$$",
+      "whyWrong": {
+        "0": "هذا ناتج ضرب نسبة الجزء الظاهر فوق الماء ($0.25 \\times 1020 = 255$) مباشرة دون طرحها من 1!",
+        "2": "هذا ناتج خطأ في النسبة المئوية ($0.80 \\times 1020$) وليس $0.75$.",
+        "3": "لو كانت كثافة الخشب $1020\\text{ kg/m}^3$ لكان مغمورًا بالكامل ($100\\%$) وليس طافيًا بنسبة $25\\%$ فوق السطح."
+      }
+    },
+    {
+      "id": "lesson_ch10_check_04",
+      "chapter": "ch10",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4b.py::verify_ch10",
+      "stem": "Water ($\\rho = 1000\\text{ kg/m}^3$) flows at $v_1 = 2.0\\text{ m/s}$ through the horizontal pipe shown below as its radius decreases from $r_1 = 0.08\\text{ m}$ to $r_2 = 0.04\\text{ m}$. What is the pressure difference $P_1 - P_2$ between the wider and narrower sections?",
+      "options": [
+        "$6.0 \\times 10^3\\text{ Pa}$",
+        "$1.8 \\times 10^4\\text{ Pa}$",
+        "$3.0 \\times 10^4\\text{ Pa}$",
+        "$6.0 \\times 10^4\\text{ Pa}$"
+      ],
+      "correctIndex": 2,
+      "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 140\" width=\"380\" height=\"140\"><rect width=\"380\" height=\"140\" fill=\"#FFFFFF\"/><polygon points=\"55,24 175,24 235,48 330,48 330,92 235,92 175,116 55,116\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><ellipse cx=\"55\" cy=\"70\" rx=\"12\" ry=\"46\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><ellipse cx=\"330\" cy=\"70\" rx=\"7\" ry=\"22\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><line x1=\"90\" y1=\"70\" x2=\"150\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"160,70 148,64 148,76\" fill=\"#0284C7\"/><line x1=\"250\" y1=\"70\" x2=\"302\" y2=\"70\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"312,70 300,64 300,76\" fill=\"#0284C7\"/><text x=\"118\" y=\"56\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">v1 = 2.0 m/s</text><text x=\"118\" y=\"132\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">r1 = 0.08 m</text><text x=\"282\" y=\"112\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" fill=\"#475569\">r2 = 0.04 m</text></svg>",
+      "explanationAr": "نحل المسألة في خطوتين مضمونتين:\n1) معادلة الاستمرارية (مع التربيع على نسبة أنصاف الأقطار): $v_2 = \\left(\\frac{r_1}{r_2}\\right)^2 v_1 = \\left(\\frac{0.08}{0.04}\\right)^2 (2.0) = 4 \\times 2.0 = 8.0\\text{ m/s}$.\n2) معادلة برنولي للأنبوب الأفقي ($y_1 = y_2$): $$P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = \\frac{1}{2}(1000)(8.0^2 - 2.0^2) = 500(64 - 4) = 30000\\text{ Pa} = 3.0 \\times 10^4\\text{ Pa}$$",
+      "whyWrong": {
+        "0": "هذا ناتج نسيان التربيع في الاستمرارية ($v_2 = 4.0\\text{ m/s}$ بدل $8.0\\text{ m/s}$، فيعطي $500(16-4)=6000\\text{ Pa}$)!",
+        "1": "هذا ناتج الخطأ الجبري $\\frac{1}{2}\\rho(v_2 - v_1)^2 = 500(8-2)^2 = 18000\\text{ Pa}$ بدل $(v_2^2 - v_1^2)$.",
+        "3": "هذا ناتج نسيان عامل $\\frac{1}{2}$ في معادلة برنولي ($1000 \\times 60 = 6.0 \\times 10^4\\text{ Pa}$)."
+      }
+    }
+  ]
+}

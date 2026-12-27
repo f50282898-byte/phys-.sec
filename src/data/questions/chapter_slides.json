@@ -1,0 +1,1738 @@
+[
+  {
+    "id": "slide_ch4_01",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A $30\\text{ N}$ block is resting on a flat rough horizontal surface as shown. If a horizontal force of $10\\text{ N}$ is applied to the block and the block remains at rest, what is the static friction force?",
+    "options": [
+      "$0\\text{ N}$",
+      "$10\\text{ N}$",
+      "$20\\text{ N}$",
+      "$30\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p01_case1_rest_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "at rest",
+      "rough surface"
+    ],
+    "explanation": "مفتاح السؤال هو (remains at rest = يبقى ساكنًا). عندما يبقى الجسم ساكنًا يكون التسارع صفرًا ومجموع القوى الأفقية صفرًا، فيتساوى الاحتكاك السكوني مع القوة المطبقة تمامًا: $$f_s = |\\vec{F}_{\\text{app}}| = 10\\text{ N}$$ باتجاه معاكس للقوة المطبقة.",
+    "whyWrong": [
+      "الاحتكاك لا يكون صفرًا لأن هناك قوة دفع $10\\text{ N}$ على سطح خشن لا بد أن يعادلها الاحتكاك ليبقى الجسم ساكنًا.",
+      "إجابة صحيحة: بما أن الجسم ساكن فإن $f_s = F_{\\text{app}} = 10\\text{ N}$.",
+      "هذه قيمة قوة بدء الانزلاق في الجزء الثاني من المثال وليست القوة المطبقة هنا.",
+      "هذا وزن الجسم $w = 30\\text{ N}$ (القوة العمودية $N$) وليس قوة الاحتكاك."
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_02",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A $30\\text{ N}$ block resting on a flat horizontal surface starts to slide when a horizontal force of $20\\text{ N}$ is applied as shown. What is the coefficient of static friction $\\mu_s$?",
+    "options": [
+      "$0.33$",
+      "$0.50$",
+      "$0.67$",
+      "$1.50$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch4/ch4_p02_static_block_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "on the verge of motion",
+      "coefficient of static friction"
+    ],
+    "explanation": "لحظة بدء الانزلاق (starts to slide) تصل قوة الاحتكاك السكوني إلى قيمتها العظمى $f_{s,\\max} = 20\\text{ N}$. وعلى سطح أفقي دون قوى مائلة فإن $N = w = 30\\text{ N}$. نعوّض مباشرة:\n$$\\mu_s = \\frac{f_{s,\\max}}{N} = \\frac{20}{30} = 0.67$$",
+    "whyWrong": [
+      "هذا ناتج $10/30 = 0.33$ باستخدام قوة $10\\text{ N}$ بدل قوة بدء الانزلاق $20\\text{ N}$.",
+      "قيمة خاطئة تعادل $15/30 = 0.50$.",
+      "إجابة صحيحة: $\\mu_s = 20 / 30 = 0.67$.",
+      "هذا ناتج قلب الكسر ($30/20 = 1.50$) بقسمة القوة العمودية على الاحتكاك!"
+    ],
+    "lessonSlideRef": "ch4_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_03",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, if the coefficient of static friction between the block and the inclined plane is $\\mu_s = 0.75$, at what angle $\\theta$ does the block start slipping?",
+    "options": [
+      "$26.6^\\circ$",
+      "$36.9^\\circ$",
+      "$48.6^\\circ$",
+      "$53.1^\\circ$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p03_incline_static_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "incline",
+      "starts slipping",
+      "coefficient of static friction"
+    ],
+    "explanation": "لحظة بدء الانزلاق (starts slipping) يتساوى مركّب الوزن الموازي للسطح مع أقصى احتكاك سكوني:\n$$mg\\sin\\theta = \\mu_s mg\\cos\\theta \\implies \\tan\\theta = \\mu_s = 0.75$$\nبأخذ معكوس الظل: $$\\theta = \\tan^{-1}(0.75) = 36.9^\\circ \\approx 37^\\circ$$",
+    "whyWrong": [
+      "هذا ناتج $\\tan^{-1}(0.50) = 26.6^\\circ$ وليس $0.75$.",
+      "إجابة صحيحة: $\\theta = \\tan^{-1}(0.75) = 36.9^\\circ$.",
+      "هذا ناتج $\\sin^{-1}(0.75) = 48.6^\\circ$ بدل $\\tan^{-1}(0.75)$!",
+      "هذا ناتج $\\tan^{-1}(1/0.75) = 53.1^\\circ$ بعد قلب $\\sin$ و$\\cos$ بالخطأ!"
+    ],
+    "lessonSlideRef": "ch4_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_04",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "According to the friction force versus applied force graph shown, which statement correctly compares static and kinetic friction between two surfaces?",
+    "options": [
+      "$f_k > f_{s,\\max}$ and $\\mu_k > \\mu_s$",
+      "$f_k < f_{s,\\max}$ and $\\mu_k < \\mu_s$",
+      "$f_k = f_{s,\\max}$ and $\\mu_k = \\mu_s$",
+      "Kinetic friction increases linearly as the applied force increases"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p04_friction_vs_applied_graph.png",
+    "svgDiagram": null,
+    "keywords": [
+      "coefficient of kinetic friction",
+      "coefficient of static friction"
+    ],
+    "explanation": "من المنحنى نرى بوضوح أن الاحتكاك السكوني يرتفع خطيًا حتى يصل قمته $f_{s,\\max}$، ثم يهبط فور بدء الحركة ويستقر عند قيمة ثابتة أصغر هي الاحتكاك الحركي $f_k$. ولذلك يكون دائمًا $f_k < f_{s,\\max}$ وبالتالي $\\mu_k < \\mu_s$.",
+    "whyWrong": [
+      "عكس الحقيقة الفيزيائية: تحريك جسم ساكن أصعب من إبقائه متحركًا، لذا $\\mu_s$ أكبر دائمًا.",
+      "إجابة صحيحة: الاحتكاك الحركي ومعامله أصغر دائمًا من أقصى احتكاك سكوني ومعامله.",
+      "المنحنى يظهر هبوطًا واضحًا بعد القمة، لذا لا يتساويان.",
+      "الاحتكاك السكوني هو الذي يزداد خطيًا مع القوة المطبقة، أما الاحتكاك الحركي فيبقى ثابتًا أفقيًا."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_05",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a block of mass $m = 4\\text{ kg}$ is pulled horizontally by $|\\vec{F}| = 24\\text{ N}$ across a rough surface with $\\mu_k = 0.2$. What is the acceleration of the block? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$2.0\\text{ m/s}^2$",
+      "$4.0\\text{ m/s}^2$",
+      "$6.0\\text{ m/s}^2$",
+      "$8.0\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p05_kinetic_block_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "rough surface",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "نطبّق قانون نيوتن الثاني على المحور الأفقي باتجاه الحركة:\n1) القوة العمودية: $N = mg = 4 \\times 10 = 40\\text{ N}$.\n2) الاحتكاك الحركي: $f_k = \\mu_k N = 0.2 \\times 40 = 8.0\\text{ N}$.\n3) التسارع: $$a = \\frac{F - f_k}{m} = \\frac{24 - 8.0}{4} = \\frac{16}{4} = 4.0\\text{ m/s}^2$$",
+    "whyWrong": [
+      "هذا ناتج خطأ حسابي في الاحتكاك كأن $f_k = 16\\text{ N}$ بدل $8\\text{ N}$.",
+      "إجابة صحيحة: $a = (24 - 8)/4 = 4.0\\text{ m/s}^2$.",
+      "هذا ناتج $24 / 4 = 6.0\\text{ m/s}^2$ مع نسيان طرح قوة الاحتكاك الحركي $f_k$!",
+      "هذا ناتج جمع الاحتكاك مع القوة بالخطأ ($(24 + 8)/4 = 8.0\\text{ m/s}^2$)."
+    ],
+    "lessonSlideRef": "ch4_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_06",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a $4\\text{ kg}$ block moves at constant velocity when pulled by $|\\vec{F}| = 20\\text{ N}$ at an angle $\\theta = 53^\\circ$ above the horizontal. Find the coefficient of kinetic friction $\\mu_k$. ($g = 10\\text{ m/s}^2$, $\\cos 53^\\circ = 0.6$, $\\sin 53^\\circ = 0.8$)",
+    "options": [
+      "$0.30$",
+      "$0.50$",
+      "$0.67$",
+      "$0.21$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p06_pull_angle_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "بما أن السرعة ثابتة (constant velocity) فإن $F_{\\text{net},x} = 0$ و$F_{\\text{net},y} = 0$:\n1) القوة الأفقية تعادل الاحتكاك: $f_k = F\\cos 53^\\circ = 20 \\times 0.6 = 12.0\\text{ N}$.\n2) السحب للأعلى يقلّل القوة العمودية: $N = mg - F\\sin 53^\\circ = 40 - 20(0.8) = 24.0\\text{ N}$.\n3) معامل الاحتكاك: $$\\mu_k = \\frac{f_k}{N} = \\frac{12.0}{24.0} = 0.50$$",
+    "whyWrong": [
+      "هذا ناتج افتراض $N = mg = 40\\text{ N}$ دون طرح $F\\sin 53^\\circ$ ($12/40 = 0.30$)!",
+      "إجابة صحيحة: $\\mu_k = 12.0 / (40 - 16) = 0.50$.",
+      "هذا ناتج استخدام $\\sin 53^\\circ$ في البسط مكان $\\cos 53^\\circ$ ($16 / 24 = 0.67$).",
+      "هذا ناتج جمع $F\\sin 53^\\circ$ بدل طرحها في المقام ($12 / 56 = 0.21$) كأنه دفع للأسفل!"
+    ],
+    "lessonSlideRef": "ch4_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_07",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a $1000\\text{ N}$ object is pushed at constant velocity by a force $|\\vec{F}| = 300\\text{ N}$ directed at $\\theta = 20^\\circ$ below the horizontal. What is the coefficient of kinetic friction $\\mu_k$ between the object and the floor?",
+    "options": [
+      "$0.256$",
+      "$0.282$",
+      "$0.314$",
+      "$0.093$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch4/ch4_p07_push_angle_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "constant velocity",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "الوزن جاهز $mg = 1000\\text{ N}$ والسرعة ثابتة ($a = 0$):\n1) الدفع للأسفل يزيد القوة العمودية: $N = mg + F\\sin 20^\\circ = 1000 + 300(0.3420) = 1102.6\\text{ N}$.\n2) الاحتكاك يعادل المركبة الأفقية: $f_k = F\\cos 20^\\circ = 300(0.9397) = 281.9\\text{ N}$.\n3) معامل الاحتكاك: $$\\mu_k = \\frac{281.9}{1102.6} = 0.256$$",
+    "whyWrong": [
+      "إجابة صحيحة: $\\mu_k = 300\\cos 20^\\circ / (1000 + 300\\sin 20^\\circ) = 0.256$.",
+      "هذا ناتج نسيان زيادة $N$ وافتراض $N = 1000\\text{ N}$ ($281.9 / 1000 = 0.282$)!",
+      "هذا ناتج طرح $F\\sin 20^\\circ$ بدل جمعها في المقام ($281.9 / 897.4 = 0.314$) كأنه سحب للأعلى!",
+      "هذا ناتج تبديل $\\sin 20^\\circ$ في البسط بدل $\\cos 20^\\circ$ ($102.6 / 1102.6 = 0.093$)."
+    ],
+    "lessonSlideRef": "ch4_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_08",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, an object slides down an incline that is $45^\\circ$ above the horizontal. If the coefficient of kinetic friction is $\\mu_k = 0.6$, find the acceleration of the object. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$2.77\\text{ m/s}^2$",
+      "$6.93\\text{ m/s}^2$",
+      "$4.16\\text{ m/s}^2$",
+      "$11.1\\text{ m/s}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch4/ch4_p08_incline_kinetic_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "incline",
+      "coefficient of kinetic friction"
+    ],
+    "explanation": "نطبّق قانون نيوتن الثاني بموازاة السطح المائل نحو الأسفل ونختصر الكتلة $m$:\n$$mg\\sin 45^\\circ - \\mu_k mg\\cos 45^\\circ = ma \\implies a = g(\\sin 45^\\circ - \\mu_k\\cos 45^\\circ)$$\nبالتعويض ($g = 9.8\\text{ m/s}^2$): $$a = 9.8(0.7071 - 0.6 \\times 0.7071) = 9.8(0.2828) = 2.77\\text{ m/s}^2 \\approx 2.8\\text{ m/s}^2$$",
+    "whyWrong": [
+      "إجابة صحيحة: $a = 9.8(\\sin 45^\\circ - 0.6\\cos 45^\\circ) = 2.77\\text{ m/s}^2$.",
+      "هذا تسارع السطح الأملس $g\\sin 45^\\circ = 6.93\\text{ m/s}^2$ مع تجاهل الاحتكاك تمامًا!",
+      "هذا مقدار مركّبة الاحتكاك وحدها $\\mu_k g\\cos 45^\\circ = 4.16\\text{ m/s}^2$.",
+      "هذا ناتج جمع الاحتكاك بدل طرحه ($9.8(\\sin 45^\\circ + 0.6\\cos 45^\\circ) = 11.1\\text{ m/s}^2$)."
+    ],
+    "lessonSlideRef": "ch4_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_09",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, two blocks of masses $m_1 = 5\\text{ kg}$ and $m_2 = 10\\text{ kg}$ are connected by a rope of negligible mass on a horizontal surface with $\\mu_k = 0.1$ and pulled by $|\\vec{F}| = 45\\text{ N}$. Find the acceleration of $m_1$. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$1.0\\text{ m/s}^2$",
+      "$2.0\\text{ m/s}^2$",
+      "$3.0\\text{ m/s}^2$",
+      "$4.0\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p09_two_blocks_tension.png",
+    "svgDiagram": null,
+    "keywords": [
+      "negligible mass",
+      "tension"
+    ],
+    "explanation": "نطبّق قانون نيوتن الثاني على النظام كاملًا فيلغي الشد $T$ نفسه داخليًا:\n1) الكتلة الكلية: $M = m_1 + m_2 = 5 + 10 = 15\\text{ kg}$.\n2) الاحتكاك الكلي: $f_{\\text{tot}} = \\mu_k(m_1 + m_2)g = 0.1 \\times 15 \\times 10 = 15\\text{ N}$.\n3) التسارع: $$a = \\frac{F - f_{\\text{tot}}}{m_1 + m_2} = \\frac{45 - 15}{15} = 2.0\\text{ m/s}^2$$",
+    "whyWrong": [
+      "ينتج هذا عن احتكاك مضاعف بالخطأ ($f = 30\\text{ N}$ بدل $15\\text{ N}$).",
+      "إجابة صحيحة: $a = (45 - 15)/15 = 2.0\\text{ m/s}^2$.",
+      "هذا ناتج $45/15 = 3.0\\text{ m/s}^2$ مع نسيان طرح قوة الاحتكاك $15\\text{ N}$!",
+      "هذا ناتج إضافة الاحتكاك بدل طرحه ($(45 + 15)/15 = 4.0\\text{ m/s}^2$)."
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch4_10",
+    "chapter": 4,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, $m_1 = m_2 = 5\\text{ kg}$, the pulley is smooth, the string has negligible mass, and the coefficient of kinetic friction on the table is $\\mu_k = 0.2$. Find the tension $T$ in the string. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$19.6\\text{ N}$",
+      "$29.4\\text{ N}$",
+      "$39.2\\text{ N}$",
+      "$49.0\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch4/ch4_p10_table_pulley_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "tension",
+      "smooth",
+      "negligible mass"
+    ],
+    "explanation": "نحسب تسارع النظام أولًا ثم نعزل الكتلة المعلّقة $m_2$:\n1) $a = \\frac{m_2 g - \\mu_k m_1 g}{m_1 + m_2} = \\frac{5(9.8) - 0.2(5)(9.8)}{5 + 5} = \\frac{49.0 - 9.8}{10} = 3.92\\text{ m/s}^2$.\n2) نعزل $m_2$: $m_2 g - T = m_2 a$, ومنه: $$T = m_2(g - a) = 5(9.8 - 3.92) = 29.4\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج $m_2 a = 5 \\times 3.92 = 19.6\\text{ N}$ وليس الشد $m_2(g - a)$.",
+      "إجابة صحيحة: $a = 3.92\\text{ m/s}^2$ ومنه $T = 29.4\\text{ N}$.",
+      "هذا ناتج القوة المحصّلة على النظام $m_2 g - f_{1k} = 39.2\\text{ N}$ وليس الشد.",
+      "هذا وزن الكتلة المعلّقة $m_2 g = 49.0\\text{ N}$ ويكون صحيحًا فقط لو كان النظام ساكنًا ($a = 0$)."
+    ],
+    "lessonSlideRef": "ch4_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_01",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a constant force $|\\vec{F}| = 100\\text{ N}$ at $60^\\circ$ above the horizontal pulls a $50\\text{ kg}$ object $40\\text{ m}$ along a horizontal floor. What is the work done by the force $\\vec{F}$?",
+    "options": [
+      "$2000\\text{ J}$",
+      "$3464\\text{ J}$",
+      "$4000\\text{ J}$",
+      "$1000\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch6/ch6_p03_work_example_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "work done"
+    ],
+    "explanation": "نطبّق قانون شغل القوة الثابتة مباشرة مع $\\cos 60^\\circ = 0.5$:\n$$W_F = |\\vec{F}|\\,|\\Delta\\vec{x}|\\cos 60^\\circ = 100 \\times 40 \\times 0.5 = 2000\\text{ J}$$",
+    "whyWrong": [
+      "إجابة صحيحة: $W_F = 100 \\times 40 \\times \\cos 60^\\circ = 2000\\text{ J}$.",
+      "هذا ناتج استخدام $\\sin 60^\\circ = 0.866$ بدل $\\cos 60^\\circ$ في قانون الشغل!",
+      "هذا ناتج $100 \\times 40 = 4000\\text{ J}$ مع نسيان ضرب $\\cos 60^\\circ$.",
+      "هذا هو الشغل الكلي بعد طرح الاحتكاك وليس شغل القوة $\\vec{F}$ وحدها."
+    ],
+    "lessonSlideRef": "ch6_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_02",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a force $|\\vec{F}| = 100\\text{ N}$ at $60^\\circ$ pulls a $50\\text{ kg}$ block $40\\text{ m}$ along a horizontal floor against a constant friction force $f_k = 25\\text{ N}$. What is the total work done on the block?",
+    "options": [
+      "$-1000\\text{ J}$",
+      "$1000\\text{ J}$",
+      "$2000\\text{ J}$",
+      "$3000\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch6/ch6_p03_work_example_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "net work",
+      "work done"
+    ],
+    "explanation": "نجمع شغل جميع القوى المؤثرة:\n1) $W_F = 100 \\times 40 \\times \\cos 60^\\circ = +2000\\text{ J}$.\n2) شغل الاحتكاك سالب ($\\theta = 180^\\circ$): $W_{f_k} = 25 \\times 40 \\times (-1) = -1000\\text{ J}$.\n3) شغل الوزن والعمودية صفر ($\\theta = 90^\\circ$): $W_g = 0, W_N = 0$.\nإذن: $$W_{\\text{tot}} = 2000 - 1000 + 0 + 0 = 1000\\text{ J}$$",
+    "whyWrong": [
+      "هذا شغل قوة الاحتكاك وحدها ($-1000\\text{ J}$) وليس الشغل الكلي.",
+      "إجابة صحيحة: $W_{\\text{tot}} = 2000 - 1000 = 1000\\text{ J}$.",
+      "هذا شغل القوة $\\vec{F}$ وحدها مع نسيان شغل الاحتكاك السالب.",
+      "هذا ناتج جمع شغل الاحتكاك بإشارة موجبة ($2000 + 1000 = 3000\\text{ J}$) بالخطأ!"
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_03",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A worker pushes an object with a horizontal force of $40\\text{ N}$ over a horizontal distance of $6\\text{ m}$. If a frictional force of $24\\text{ N}$ acts opposite to the worker's force, what net work is done on the object?",
+    "options": [
+      "$240\\text{ J}$",
+      "$216\\text{ J}$",
+      "$144\\text{ J}$",
+      "$96\\text{ J}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "net work",
+      "work done"
+    ],
+    "explanation": "القوة المحصلة الأفقية هي $F_{\\text{net}} = 40 - 24 = 16\\text{ N}$ باتجاه الإزاحة. إذن الشغل المحصّل هو:\n$$W_{\\text{net}} = F_{\\text{net}}\\Delta x = 16 \\times 6 = 96\\text{ J}$$",
+    "whyWrong": [
+      "هذا شغل العامل وحده ($40 \\times 6 = 240\\text{ J}$) دون طرح شغل الاحتكاك.",
+      "هذا ناتج خطأ حسابي ($240 - 24 = 216$) بطرح القوة من الشغل!",
+      "هذا مقدار شغل الاحتكاك وحده ($24 \\times 6 = 144\\text{ J}$).",
+      "إجابة صحيحة: $W_{\\text{net}} = (40 - 24) \\times 6 = 96\\text{ J}$."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_04",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A $1200\\text{ N}$ crate rests on the floor. How much work is required to move it at constant speed $5\\text{ m}$ along the floor against a friction force of $230\\text{ N}$?",
+    "options": [
+      "$-1150\\text{ J}$",
+      "$1150\\text{ J}$",
+      "$2300\\text{ J}$",
+      "$6000\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "constant speed",
+      "work done"
+    ],
+    "explanation": "بما أن الحركة بسرعة ثابتة (constant speed) فإن قوة الدفع المطلوبة تساوي قوة الاحتكاك: $F = f_k = 230\\text{ N}$ بنفس اتجاه الحركة ($\\theta = 0^\\circ$). إذن الشغل المطلوب بذله هو:\n$$W = F\\Delta x\\cos 0^\\circ = 230 \\times 5 = +1150\\text{ J}$$",
+    "whyWrong": [
+      "هذه إشارة شغل الاحتكاك ($-1150\\text{ J}$)، بينما السؤال يطلب الشغل المطلوب من الدافع وهو موجب.",
+      "إجابة صحيحة: $W = 230 \\times 5 = 1150\\text{ J}$.",
+      "قيمة مضاعفة بالخطأ عن الشغل الحقيقي.",
+      "هذا ناتج ضرب وزن الصندوق في المسافة الأفقية ($1200 \\times 5 = 6000\\text{ J}$)، والوزن لا علاقة له بالشغل الأفقي."
+    ],
+    "lessonSlideRef": "ch6_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_05",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, a $50\\text{ kg}$ object is pulled $10\\text{ m}$ up along a $30^\\circ$ inclined plane. What is the work done by the gravitational force on the object? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$-4900\\text{ J}$",
+      "$-2450\\text{ J}$",
+      "$+2450\\text{ J}$",
+      "$-4244\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch6/ch6_p06_ramp_gravity_work.png",
+    "svgDiagram": null,
+    "keywords": [
+      "potential energy",
+      "work done",
+      "incline"
+    ],
+    "explanation": "نحسب الارتفاع الرأسي أولًا من المثلث القائم: $y_i = 0$ و$y_f = 10\\sin 30^\\circ = 5.0\\text{ m}$. ثم نعوّض في قانون شغل الجاذبية:\n$$W_g = -mg(y_f - y_i) = -50 \\times 9.8 \\times (5.0 - 0) = -2450\\text{ J}$$",
+    "whyWrong": [
+      "هذا ناتج استخدام طول المنحدر $10\\text{ m}$ بدل الارتفاع الرأسي $5.0\\text{ m}$!",
+      "إجابة صحيحة: $W_g = -50 \\times 9.8 \\times 5 = -2450\\text{ J}$.",
+      "الإشارة موجبة بالخطأ؛ لأن الجسم يصعد للأعلى (up) فشغل الجاذبية سالب دائمًا.",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ لحساب الارتفاع!"
+    ],
+    "lessonSlideRef": "ch6_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_06",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a constant horizontal force of $5\\text{ N}$ is applied to a $0.1\\text{ kg}$ object initially at rest through a distance of $1\\text{ m}$ along a frictionless path. What is the final speed of the object?",
+    "options": [
+      "$5.0\\text{ m/s}$",
+      "$7.07\\text{ m/s}$",
+      "$10.0\\text{ m/s}$",
+      "$100\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch6/ch6_p08_work_ke_horizontal_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "frictionless",
+      "kinetic energy"
+    ],
+    "explanation": "1) السطح أملس (frictionless)، وشغل $N$ و$mg$ صفر، إذن الشغل الكلي $W_{\\text{tot}} = 5 \\times 1 = 5\\text{ J}$.\n2) بمبرهنة الشغل والطاقة مع $v_i = 0$: $$5 = \\frac{1}{2}(0.1)v_f^2 \\implies v_f^2 = 100 \\implies v_f = 10.0\\text{ m/s}$$",
+    "whyWrong": [
+      "هذا قيمة الشغل $5\\text{ J}$ أو ناتج خطأ في القسمة على $0.1$.",
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في الطاقة الحركية ($\\sqrt{5/0.1} = 7.07\\text{ m/s}$)!",
+      "إجابة صحيحة: $v_f = \\sqrt{2 \\times 5 / 0.1} = 10.0\\text{ m/s}$.",
+      "هذا مربع السرعة $v_f^2 = 100$ مع نسيان أخذ الجذر التربيعي!"
+    ],
+    "lessonSlideRef": "ch6_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_07",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, a $3\\text{ kg}$ object slides from rest down a $0.5\\text{ m}$ high ramp. If the work done by friction is $-5\\text{ J}$, what is the speed of the object at the bottom of the ramp? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$1.80\\text{ m/s}$",
+      "$2.54\\text{ m/s}$",
+      "$3.13\\text{ m/s}$",
+      "$3.62\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch6/ch6_p09_ramp_friction_ke.png",
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "net work",
+      "kinetic energy"
+    ],
+    "explanation": "نجمع شغل القوى الثلاث:\n1) $W_N = 0$ و$W_f = -5\\text{ J}$.\n2) شغل الجاذبية عند النزول: $W_g = -3(9.8)(0 - 0.5) = +14.7\\text{ J}$.\n3) $W_{\\text{tot}} = 14.7 - 5 = 9.7\\text{ J} = \\frac{1}{2}(3)v_f^2 \\implies v_f = \\sqrt{\\frac{2 \\times 9.7}{3}} = 2.54\\text{ m/s}$.",
+    "whyWrong": [
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ عند حساب السرعة ($\\sqrt{9.7/3} = 1.80\\text{ m/s}$).",
+      "إجابة صحيحة: $v_f = \\sqrt{2(9.7)/3} = 2.54\\text{ m/s}$.",
+      "هذا ناتج تجاهل شغل الاحتكاك تمامًا ($\\sqrt{2 \\times 9.8 \\times 0.5} = 3.13\\text{ m/s}$)!",
+      "هذا ناتج إضافة $5\\text{ J}$ بدل طرحها ($\\sqrt{2(19.7)/3} = 3.62\\text{ m/s}$)."
+    ],
+    "lessonSlideRef": "ch6_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_08",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "An object is dropped from rest from a $3\\text{ m}$ high building as shown. Neglecting air resistance, what is the object's speed when it has fallen to $1\\text{ m}$ above the ground? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$4.43\\text{ m/s}$",
+      "$6.26\\text{ m/s}$",
+      "$7.67\\text{ m/s}$",
+      "$19.6\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch6/ch6_p11_dropped_building.png",
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "conservative force"
+    ],
+    "explanation": "نطبّق حفظ الطاقة الميكانيكية ($E_f = E_i$) ونختصر الكتلة $m$ مع $v_i = 0$ و$y_i = 3\\text{ m}$ و$y_f = 1\\text{ m}$:\n$$\\frac{1}{2}v_f^2 = g(y_i - y_f) = 9.8(3 - 1) = 19.6 \\implies v_f = \\sqrt{39.2} = 6.26\\text{ m/s} \\approx 6.3\\text{ m/s}$$",
+    "whyWrong": [
+      "هذا ناتج حساب السقوط لارتفاع $1\\text{ m}$ فقط ($\\sqrt{2 \\times 9.8 \\times 1} = 4.43\\text{ m/s}$) بدل فرق الارتفاع $2\\text{ m}$!",
+      "إجابة صحيحة: $v_f = \\sqrt{2 \\times 9.8 \\times 2} = 6.26\\text{ m/s}$.",
+      "هذا السرعة عند سطح الأرض ($y_f = 0$: $\\sqrt{2 \\times 9.8 \\times 3} = 7.67\\text{ m/s}$) وليس عند ارتفاع $1\\text{ m}$.",
+      "هذا ناتج نسيان أخذ الجذر والضرب في $2$."
+    ],
+    "lessonSlideRef": "ch6_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_09",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A simple pendulum of mass $m = 2\\text{ kg}$ is released from rest when its height is $0.5\\text{ m}$ above its lowest point as shown. Neglecting friction, what is its speed at the lowest point? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$2.24\\text{ m/s}$",
+      "$3.16\\text{ m/s}$",
+      "$4.47\\text{ m/s}$",
+      "$10.0\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch6/ch6_p12_simple_pendulum.png",
+    "svgDiagram": null,
+    "keywords": [
+      "from rest",
+      "frictionless"
+    ],
+    "explanation": "شغل الشد في خيط البندول صفر دائمًا لأنه عمودي على الحركة. بحفظ الطاقة مع $y_i = 0.5\\text{ m}$ و$y_f = 0$:\n$$\\frac{1}{2}mv_f^2 = mgy_i \\implies v_f = \\sqrt{2 g y_i} = \\sqrt{2 \\times 10 \\times 0.5} = \\sqrt{10} = 3.16\\text{ m/s}$$",
+    "whyWrong": [
+      "هذا ناتج نسيان عامل $2$ داخل الجذر ($\\sqrt{10 \\times 0.5} = 2.24\\text{ m/s}$).",
+      "إجابة صحيحة: $v_f = \\sqrt{2 \\times 10 \\times 0.5} = 3.16\\text{ m/s}$.",
+      "هذا ناتج ضرب الكتلة $2\\text{ kg}$ داخل الجذر دون اختصارها ($\\sqrt{20} = 4.47\\text{ m/s}$)!",
+      "هذا مربع السرعة $v_f^2 = 10$ مع نسيان أخذ الجذر التربيعي!"
+    ],
+    "lessonSlideRef": "ch6_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch6_10",
+    "chapter": 6,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, a $60\\text{ kg}$ person runs up a flight of stairs of vertical height $4.5\\text{ m}$ in $4.0\\text{ s}$. What is the person's minimum average power output in watts? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$661.5\\text{ W}$",
+      "$675.0\\text{ W}$",
+      "$2646\\text{ W}$",
+      "$147.0\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch6/ch6_p14_power_stairs.png",
+    "svgDiagram": null,
+    "keywords": [
+      "average power",
+      "work done"
+    ],
+    "explanation": "1) الحد الأدنى للشغل المطلوب يساوي سالب شغل الجاذبية: $W_F = mgh = 60 \\times 9.8 \\times 4.5 = 2646\\text{ J}$.\n2) القدرة المتوسطة هي الشغل مقسومًا على الزمن: $$P_{\\text{avg}} = \\frac{W_F}{\\Delta t} = \\frac{2646}{4.0} = 661.5\\text{ W}$$ (ويعادل $0.89\\text{ hp}$ بالقسمة على $746$).",
+    "whyWrong": [
+      "إجابة صحيحة: $P_{\\text{avg}} = (60 \\times 9.8 \\times 4.5) / 4.0 = 661.5\\text{ W}$.",
+      "هذا الناتج لو استخدمت $g = 10\\text{ m/s}^2$ بدل $g = 9.8\\text{ m/s}^2$ المطلوبة في السؤال!",
+      "هذا مقدار الشغل الكلي بالجول ($2646\\text{ J}$) مع نسيان القسمة على الزمن $4.0\\text{ s}$!",
+      "هذا ناتج نسيان ضرب الارتفاع $4.5\\text{ m}$ ($60 \\times 9.8 / 4 = 147$)."
+    ],
+    "lessonSlideRef": "ch6_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_01",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "When studying rotational motion of a cylinder, board, or human bone, how do we model the object?",
+    "options": [
+      "As a point-like particle with zero dimensions",
+      "As a rigid object whose size and shape do not change",
+      "As a fluid that takes the shape of its container",
+      "As a massless string with constant tension"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "rigid object"
+    ],
+    "explanation": "في الحركة الانتقالية كنا نعامل الجسم كنقطة مادية (point-like object)، أما في الحركة الدورانية فلا بد أن نعرف أين تؤثر القوة وبُعدها عن محور الدوران، لذا نعامله كجسم جاسئ (rigid object) ثابت الشكل والأبعاد.",
+    "whyWrong": [
+      "الجسيم النقطي يُستخدم للحركة الانتقالية فقط، ولا يمكنه وصف الدوران حول محور.",
+      "إجابة صحيحة: في الحركة الدورانية نعامل الجسم كجسم جاسئ (rigid object).",
+      "هذا تعريف المائع (fluid) في الفصل العاشر وليس الجسم الجاسئ.",
+      "الحبل مهمل الكتلة ليس نموذجًا لوصف الأجسام الصلبة الدوارة."
+    ],
+    "lessonSlideRef": "ch8_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_02",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "In the figure shown, a force $\\vec{F}$ acting on a pivoted rod is decomposed into a parallel component $F_\\parallel$ and a perpendicular component $F_\\perp$. Which component produces rotation about the pivot?",
+    "options": [
+      "Only the parallel component $F_\\parallel$",
+      "Only the perpendicular component $F_\\perp$",
+      "Both $F_\\parallel$ and $F_\\perp$ equally",
+      "Neither component unless the force is at the pivot"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch8/ch8_p02_torque_components.png",
+    "svgDiagram": null,
+    "keywords": [
+      "torque",
+      "pivot"
+    ],
+    "explanation": "المركبة الموازية للذراع $F_\\parallel$ تشد القضيب أو تضغطه باتجاه المحور فقط ولا تسبب أي دوران ($\\tau_\\parallel = 0$). وحدها المركبة العمودية $F_\\perp$ تُنتج عزم دوران مقداره $|\\tau| = r F_\\perp$.",
+    "whyWrong": [
+      "المركبة الموازية تمر بامتداد المحور ($\\theta = 0^\\circ$ أو $180^\\circ$) وعزمها يساوي صفرًا دائمًا.",
+      "إجابة صحيحة: المركبة العمودية $F_\\perp$ فقط هي التي تصنع عزم الدوران.",
+      "لا يشاركان معًا؛ عزم المركبة الموازية صفر دائمًا.",
+      "التأثير عند المحور يجعل $r = 0$ فيُلغي العزم تمامًا بدل أن يصنعه!"
+    ],
+    "lessonSlideRef": "ch8_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_03",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "As illustrated in the figure shown, when a force tends to rotate a rod counterclockwise about the pivot, what are the sign and direction of the torque vector?",
+    "options": [
+      "Positive and out of the page ($\\odot$)",
+      "Positive and into the page ($\\otimes$)",
+      "Negative and out of the page ($\\odot$)",
+      "Negative and into the page ($\\otimes$)"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch8/ch8_p04_torque_sign_ccw.png",
+    "svgDiagram": null,
+    "keywords": [
+      "counterclockwise",
+      "torque"
+    ],
+    "explanation": "حسب اتفاق الإشارات في سلايد 4 من الفصل الثامن: الدوران **عكس عقارب الساعة (counterclockwise)** يعطي عزمًا **موجبًا ($+$)** ويكون اتجاه متجه العزم **خارجًا من الصفحة** ويُرمز له بدائرة داخلها نقطة ($\\odot$).",
+    "whyWrong": [
+      "إجابة صحيحة: عكس عقارب الساعة = موجب وخارج من الصفحة ($\\odot$).",
+      "داخل إلى الصفحة ($\\otimes$) يخص الدوران مع عقارب الساعة السالب وليس الموجب.",
+      "الإشارة سالبة بالخطأ؛ عكس عقارب الساعة موجب دائمًا.",
+      "هذا يصف الدوران مع عقارب الساعة (clockwise) وليس عكس عقارب الساعة."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_04",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "As illustrated in the figure shown, when a force tends to rotate a rod clockwise about the pivot, what are the sign and direction of the torque vector?",
+    "options": [
+      "Positive and out of the page ($\\odot$)",
+      "Positive and into the page ($\\otimes$)",
+      "Negative and out of the page ($\\odot$)",
+      "Negative and into the page ($\\otimes$)"
+    ],
+    "correctIndex": 3,
+    "imagePath": "./assets/images/ch8/ch8_p04_torque_sign_cw.png",
+    "svgDiagram": null,
+    "keywords": [
+      "clockwise",
+      "torque"
+    ],
+    "explanation": "حسب اتفاق الإشارات في سلايد 4 من الفصل الثامن: الدوران **مع عقارب الساعة (clockwise)** يعطي عزمًا **سالبًا ($-$)** ويكون اتجاه متجه العزم **داخلًا إلى الصفحة** ويُرمز له بدائرة داخلها إشارة ضرب ($\\otimes$).",
+    "whyWrong": [
+      "هذا يصف الدوران عكس عقارب الساعة (counterclockwise).",
+      "الدوران مع عقارب الساعة لا يكون موجبًا أبدًا في هذا الاتفاق.",
+      "متجه العزم السالب يكون داخلًا إلى الصفحة ($\\otimes$) وليس خارجًا منها.",
+      "إجابة صحيحة: مع عقارب الساعة = سالب وداخل إلى الصفحة ($\\otimes$)."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_05",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "In the figure shown, a non-zero force $\\vec{F}$ is applied to a rod at a distance $r > 0$ from the pivot, yet the resulting torque is zero. Why is $\\tau = 0$?",
+    "options": [
+      "Because the force is perpendicular to $\\vec{r}$ ($\\theta = 90^\\circ$)",
+      "Because the force is parallel to $\\vec{r}$ ($\\theta = 0^\\circ$ or $180^\\circ$), so $\\sin\\theta = 0$",
+      "Because the rod is massless",
+      "Because the force is smaller than the rod's weight"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch8/ch8_p05_torque_zero_parallel.png",
+    "svgDiagram": null,
+    "keywords": [
+      "torque",
+      "pivot"
+    ],
+    "explanation": "من قانون العزم $|\\tau| = r F \\sin\\theta$: بما أن $r > 0$ و$F > 0$، فالطريقة الوحيدة ليصبح العزم صفرًا هي أن تكون الزاوية $\\theta = 0^\\circ$ أو $180^\\circ$ (أي أن القوة موازية للمتجه $\\vec{r}$ ويمر خط عملها بالمحور) فيكون $\\sin\\theta = 0$.",
+    "whyWrong": [
+      "عند $\\theta = 90^\\circ$ يكون $\\sin 90^\\circ = 1$ ويعطي **أقصى عزم ممكن** وليس صفرًا!",
+      "إجابة صحيحة: القوة الموازية للذراع تحقق $\\sin\\theta = 0$ فيكون عزمها صفرًا.",
+      "كون القضيب مهمل الكتلة يلغي عزم الوزن فقط ولا يلغي عزم القوة الخارجية.",
+      "حتى القوة الصغيرة تصنع عزمًا إذا كانت لها مركبة عمودية و$r > 0$."
+    ],
+    "lessonSlideRef": "ch8_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_06",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a force $|\\vec{F}| = 50\\text{ N}$ acts at $2\\text{ m}$ from the pivot at an angle of $30^\\circ$ with the vertical rod. What is the torque $\\vec{\\tau}$ about the pivot?",
+    "options": [
+      "$-50\\text{ N}\\cdot\\text{m}$",
+      "$+50\\text{ N}\\cdot\\text{m}$",
+      "$+86.6\\text{ N}\\cdot\\text{m}$",
+      "$+100\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch8/ch8_p06_torque_example_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "torque",
+      "pivot",
+      "counterclockwise"
+    ],
+    "explanation": "1) المركبة العمودية على القضيب هي $F_\\perp = F\\sin 30^\\circ = 50 \\times 0.5 = 25\\text{ N}$ نحو اليمين.\n2) المقدار: $|\\tau| = r F_\\perp = 2 \\times 25 = 50\\text{ N}\\cdot\\text{m}$.\n3) الدفع نحو اليمين أسفل المحور يُدير القضيب **عكس عقارب الساعة** (موجب $+$ وخارج من الصفحة): $$\\tau = +50\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "الإشارة سالبة بالخطأ؛ القوة تدفع الطرف السفلي يمينًا فتدير القضيب عكس عقارب الساعة ($+$).",
+      "إجابة صحيحة: $\\tau = +2 \\times 50 \\sin 30^\\circ = +50\\text{ N}\\cdot\\text{m}$.",
+      "هذا ناتج استخدام $\\cos 30^\\circ$ بدل $\\sin 30^\\circ$ ($2 \\times 50 \\times 0.866 = 86.6$)!",
+      "هذا ناتج $2 \\times 50 = 100$ مع نسيان ضرب $\\sin 30^\\circ$."
+    ],
+    "lessonSlideRef": "ch8_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_07",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "In the figure shown, four forces $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3, \\vec{F}_4$ act on a pivoted vertical rod where $\\vec{F}_1$ is applied directly at the pivot. Which force contributes ZERO torque about the pivot?",
+    "options": [
+      "$\\vec{F}_1$ only",
+      "$\\vec{F}_2$ only",
+      "$\\vec{F}_3$ only",
+      "$\\vec{F}_4$ only"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch8/ch8_p07_vector_nature_torque.png",
+    "svgDiagram": null,
+    "keywords": [
+      "pivot",
+      "torque"
+    ],
+    "explanation": "من الرسم نلاحظ أن القوة $\\vec{F}_1$ تؤثر مباشرة عند نقطة الارتكاز (pivot)، وبالتالي بُعدها عن المحور $r_1 = 0$ وعزمها يساوي صفرًا فورًا ($\\tau_1 = 0$). أما القوى $F_2, F_3, F_4$ فلها ذراع غير صفري ومركبة عمودية.",
+    "whyWrong": [
+      "إجابة صحيحة: $F_1$ تؤثر عند الـ pivot مباشرة إذن $r_1 = 0$ وعزمها صفر.",
+      "القوة $F_2$ تؤثر بزاوية بعيدًا عن المحور ولها مركبة عمودية تصنع عزمًا موجبًا.",
+      "القوة $F_3$ تؤثر بعيدًا عن المحور ولها مركبة عمودية لليسار تصنع عزمًا سالبًا.",
+      "القوة $F_4$ عمودية بالكامل وبعيدة عن المحور وتصنع عزمًا موجبًا كبيرًا."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_08",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "In the figure shown, a uniform board rests on a fulcrum at its center with normal force $\\vec{N}$, weight $m\\vec{g}$, and external forces $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3, \\vec{F}_4$. Which two forces have ZERO torque about the fulcrum?",
+    "options": [
+      "$\\vec{F}_1$ and $\\vec{F}_2$",
+      "$\\vec{F}_3$ and $\\vec{F}_4$",
+      "$\\vec{N}$ and $m\\vec{g}$",
+      "$\\vec{N}$ and $\\vec{F}_1$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch8/ch8_p08_board_fulcrum.png",
+    "svgDiagram": null,
+    "keywords": [
+      "pivot",
+      "torque"
+    ],
+    "explanation": "لأن اللوح منتظم ويرتكز عند منتصفه بالضبط، فإن كلاً من وزن اللوح $mg$ والقوة العمودية من نقطة الارتكاز $N$ يؤثران عند نقطة الارتكاز نفسها ($r = 0$)، لذا فإن $\\tau_N = 0$ و$\\tau_{mg} = 0$.",
+    "whyWrong": [
+      "القوتان $F_1$ و$F_2$ تؤثران على طرف اللوح بعيدًا عن المحور وتصنعان عزومًا غير صفرية.",
+      "القوتان $F_3$ و$F_4$ تؤثران على الطرف الآخر بعيدًا عن المحور وتصنعان عزومًا.",
+      "إجابة صحيحة: $N$ و$mg$ يمران بالمحور المركزي فيكون عزمهما صفرًا.",
+      "عزم $N$ صفر لكن $F_1$ بعيدة عن المحور ولها عزم."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_09",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a $5\\text{ kg}$ rod is pivoted at its center. If $|\\vec{F}_1| = |\\vec{F}_2| = 5\\text{ N}$ act at $30^\\circ$ at distances $4\\text{ m}$ (right) and $2\\text{ m}$ (left), what is the magnitude of the net torque about the pivot?",
+    "options": [
+      "$5.0\\text{ N}\\cdot\\text{m}$",
+      "$10.0\\text{ N}\\cdot\\text{m}$",
+      "$15.0\\text{ N}\\cdot\\text{m}$",
+      "$30.0\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch8/ch8_p09_pivoted_board_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "pivot",
+      "torque",
+      "counterclockwise"
+    ],
+    "explanation": "1) عزم $N$ وعزم وزن اللوح $mg$ يساويان صفرًا لأنهما عند المنتصف (pivot).\n2) القوة $F_1$ على اليمين تدفع للأعلى (عكس العقارب $+$): $\\tau_1 = +4 \\times 5\\sin 30^\\circ = +10.0\\text{ N}\\cdot\\text{m}$.\n3) القوة $F_2$ على اليسار تدفع للأسفل (عكس العقارب $+$ أيضًا!): $\\tau_2 = +2 \\times 5\\sin 30^\\circ = +5.0\\text{ N}\\cdot\\text{m}$.\n4) المجموع: $$\\tau_{\\text{net}} = 10.0 + 5.0 = 15.0\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "هذا ناتج طرح العزمين ($10 - 5 = 5.0$) بالخطأ! لاحظ أن كلتا القوتين تديران اللوح **عكس عقارب الساعة** فتُجمعان!",
+      "هذا عزم $F_1$ وحدها ($10.0\\text{ N}\\cdot\\text{m}$) مع تجاهل $F_2$.",
+      "إجابة صحيحة: كلا العزمين موجبان عكس العقارب ($10.0 + 5.0 = 15.0\\text{ N}\\cdot\\text{m}$).",
+      "هذا ناتج نسيان ضرب $\\sin 30^\\circ$ ($4 \\times 5 + 2 \\times 5 = 30.0$)."
+    ],
+    "lessonSlideRef": "ch8_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch8_10",
+    "chapter": 8,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a massless $4\\text{ m}$ rod is pivoted at its left end. If $|\\vec{F}_1| = 10\\text{ N}$ ($20^\\circ$ below horizontal at $4\\text{ m}$), $|\\vec{F}_2| = 25\\text{ N}$ ($30^\\circ$ from vertical at $2\\text{ m}$), and $|\\vec{F}_3| = 30\\text{ N}$ acts at the pivot, what is the net torque about the left end?",
+    "options": [
+      "$-13.7\\text{ N}\\cdot\\text{m}$",
+      "$+11.3\\text{ N}\\cdot\\text{m}$",
+      "$+29.6\\text{ N}\\cdot\\text{m}$",
+      "$+57.0\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch8/ch8_p10_massless_rod_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "massless",
+      "pivot",
+      "torque",
+      "clockwise",
+      "counterclockwise"
+    ],
+    "explanation": "1) القضيب massless إذن $mg = 0$، والقوة $F_3$ عند المحور إذن $\\tau_3 = 0$ فورًا.\n2) القوة $F_1$ للأسفل عند $4\\text{ m}$ (مع العقارب $-$): $\\tau_1 = -4(10)\\sin 20^\\circ = -13.68\\text{ N}\\cdot\\text{m}$.\n3) القوة $F_2$ زاويتها $30^\\circ$ مع **العمودي** إذن مركبتها العمودية $25\\cos 30^\\circ$ للأعلى (عكس العقارب $+$): $\\tau_2 = +2(25)\\cos 30^\\circ = +43.30\\text{ N}\\cdot\\text{m}$.\n4) المجموع: $$\\tau_{\\text{net}} = -13.68 + 43.30 = +29.6\\text{ N}\\cdot\\text{m}$$",
+    "whyWrong": [
+      "هذا عزم $F_1$ وحدها ($-13.7\\text{ N}\\cdot\\text{m}$) دون إضافة عزم $F_2$.",
+      "هذا ناتج استخدام $\\sin 30^\\circ$ بدل $\\cos 30^\\circ$ للقوة $F_2$ ($-13.7 + 25 = +11.3$)!",
+      "إجابة صحيحة: $\\tau_{\\text{net}} = -13.68 + 43.30 = +29.6\\text{ N}\\cdot\\text{m}$.",
+      "هذا ناتج جمع المقدارين ($13.7 + 43.3 = 57.0$) دون احترام إشارة السالب لـ $\\tau_1$!"
+    ],
+    "lessonSlideRef": "ch8_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_01",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "In the figure shown, two equal and opposite forces $\\vec{F}$ act tangentially at opposite edges of a disk. Which statement is TRUE about the disk?",
+    "options": [
+      "It is in complete static equilibrium ($\\vec{F}_{\\text{net}} = 0$ and $\\vec{\\tau}_{\\text{net}} = 0$)",
+      "It is in translational equilibrium only ($\\vec{F}_{\\text{net}} = 0$), but NOT rotational equilibrium ($\\vec{\\tau}_{\\text{net}} \\ne 0$)",
+      "It is in rotational equilibrium only ($\\vec{\\tau}_{\\text{net}} = 0$), but NOT translational equilibrium",
+      "Neither $\\vec{F}_{\\text{net}}$ nor $\\vec{\\tau}_{\\text{net}}$ is zero"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch9/ch9_p01_couple_disk.png",
+    "svgDiagram": null,
+    "keywords": [
+      "static equilibrium",
+      "torque"
+    ],
+    "explanation": "القوتان متساويتان مقدارًا ومتعاكستان اتجاهًا فتلغيان بعضهما في القوة المحصلة ($\\vec{F}_{\\text{net}} = 0$: اتزان انتقالي)، لكنهما يديران القرص في **نفس الاتجاه** (كلتاهما مع عقارب الساعة)، إذن $\\vec{\\tau}_{\\text{net}} \\ne 0$ وبالتالي لا يوجد اتزان دوراني ولا اتزان سكوني كامل.",
+    "whyWrong": [
+      "الاتزان السكوني الكامل يشترط تحقق الشرطين معًا، وهنا العزم المحصّل ليس صفرًا.",
+      "إجابة صحيحة: القوى متزنة لكن العزمين في نفس الاتجاه فيدور القرص.",
+      "الوضع معكوس تمامًا: القوة المحصلة هي الصفر والعزم هو غير الصفر.",
+      "بما أن القوتين متساويتان ومتعاكستان فإن $\\vec{F}_{\\text{net}} = 0$ حتمًا."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_02",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "Two objects of weights $w_1 = 200\\text{ N}$ and $w_2 = 400\\text{ N}$ are balanced on a massless board pivoted about its center as shown. What is the normal force $N$ exerted by the pivot on the board?",
+    "options": [
+      "$200\\text{ N}$",
+      "$400\\text{ N}$",
+      "$600\\text{ N}$",
+      "$800\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch9/ch9_p02_balanced_board_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "static equilibrium",
+      "massless",
+      "pivot"
+    ],
+    "explanation": "من شرط الاتزان الانتقالي الرأسي ($F_{\\text{net},y} = 0$) وبما أن اللوح مهمل الكتلة (massless):\n$$N - w_1 - w_2 = 0 \\implies N = w_1 + w_2 = 200 + 400 = 600\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج طرح الوزنين ($400 - 200 = 200\\text{ N}$)؛ نقطة الارتكاز تحمل الوزنين معًا!",
+      "هذا وزن الجسم الثاني وحده مع تجاهل $w_1$.",
+      "إجابة صحيحة: $N = w_1 + w_2 = 600\\text{ N}$.",
+      "قيمة أكبر من مجموع الأوزان الكلية ولا تحقق الاتزان الرأسي."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_03",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, two weights $w_1 = 200\\text{ N}$ and $w_2 = 400\\text{ N}$ are balanced on a massless board pivoted about its center. If $x_1 = 1.0\\text{ m}$, what is the distance $x_2$?",
+    "options": [
+      "$0.25\\text{ m}$",
+      "$0.50\\text{ m}$",
+      "$1.00\\text{ m}$",
+      "$2.00\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch9/ch9_p02_balanced_board_setup.png",
+    "svgDiagram": null,
+    "keywords": [
+      "static equilibrium",
+      "massless",
+      "pivot"
+    ],
+    "explanation": "من شرط الاتزان الدوراني ($\\tau_{\\text{net}} = 0$) حول المحور:\n$$+w_1 x_1 - w_2 x_2 = 0 \\implies 200(1.0) = 400 x_2 \\implies x_2 = \\frac{200}{400} = 0.50\\text{ m}$$",
+    "whyWrong": [
+      "قيمة تساوي نصف المسافة الصحيحة.",
+      "إجابة صحيحة: $x_2 = 200 / 400 = 0.50\\text{ m}$.",
+      "لو جلس الوزن الأثقل على نفس المسافة $1.0\\text{ m}$ لمال اللوح نحو اليمين.",
+      "هذا ناتج قلب النسبة ($400 / 200 = 2.00\\text{ m}$)!"
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_04",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "Two children are balanced on a seesaw of negligible mass as shown. The first child has mass $26\\text{ kg}$ and sits $1.60\\text{ m}$ from the pivot. If the second child has mass $32\\text{ kg}$, how far is she from the pivot? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$1.10\\text{ m}$",
+      "$1.30\\text{ m}$",
+      "$1.60\\text{ m}$",
+      "$1.97\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch9/ch9_p03_seesaw_children.png",
+    "svgDiagram": null,
+    "keywords": [
+      "static equilibrium",
+      "negligible mass",
+      "pivot"
+    ],
+    "explanation": "من اتزان العزوم حول المحور تختصر $g$ من الطرفين:\n$$m_1 x_1 = m_2 x_2 \\implies 26(1.60) = 32 x_2 \\implies x_2 = \\frac{41.6}{32} = 1.30\\text{ m}$$",
+    "whyWrong": [
+      "قيمة أقل من اللازم لا تحقق تساوي العزمين.",
+      "إجابة صحيحة: $x_2 = (26 \\times 1.60)/32 = 1.30\\text{ m}$.",
+      "لا يمكن للطفلة الأثقل ($32\\text{ kg}$) أن تجلس على نفس المسافة.",
+      "هذا ناتج قلب النسبة ($32 \\times 1.60 / 26 = 1.97\\text{ m}$)!"
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_05",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "Two children of masses $26\\text{ kg}$ and $32\\text{ kg}$ are balanced on a seesaw of negligible mass as shown. What is the magnitude of the upward force exerted by the pivot on the board? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$58.0\\text{ N}$",
+      "$58.8\\text{ N}$",
+      "$568\\text{ N}$",
+      "$580\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch9/ch9_p03_seesaw_children.png",
+    "svgDiagram": null,
+    "keywords": [
+      "static equilibrium",
+      "pivot",
+      "negligible mass"
+    ],
+    "explanation": "بشرط الاتزان الرأسي ($F_{\\text{net},y} = 0$) تحمل نقطة الارتكاز وزن الطفلين معًا:\n$$N = (m_1 + m_2) g = (26 + 32) \\times 9.8 = 58 \\times 9.8 = 568.4\\text{ N} \\approx 568\\text{ N}$$",
+    "whyWrong": [
+      "هذا مجموع الكتلتين ($58\\text{ kg}$) مع نسيان الضرب في $g = 9.8\\text{ m/s}^2$!",
+      "هذا فرق الوزنين ($(32 - 26) \\times 9.8 = 58.8\\text{ N}$) بدل مجموعهما.",
+      "إجابة صحيحة: $N = 58 \\times 9.8 = 568\\text{ N}$.",
+      "هذا ناتج استخدام $g = 10\\text{ m/s}^2$ بدل $g = 9.8\\text{ m/s}^2$ المطلوبة في السؤال!"
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_06",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, a bar has dimensions $1\\text{ cm} \\times 1\\text{ cm} \\times 20\\text{ cm}$ and is subjected to a $10000\\text{ N}$ tension force along its $20\\text{ cm}$ length. What is the tensile stress on the bar?",
+    "options": [
+      "$1.0 \\times 10^4\\text{ N/m}^2$",
+      "$1.0 \\times 10^6\\text{ N/m}^2$",
+      "$1.0 \\times 10^8\\text{ N/m}^2$",
+      "$5.0 \\times 10^6\\text{ N/m}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch9/ch9_p05_bar_tension_dimensions.png",
+    "svgDiagram": null,
+    "keywords": [
+      "stress"
+    ],
+    "explanation": "مساحة المقطع العرضي العمودي على القوة هي $1\\text{ cm} \\times 1\\text{ cm} = 0.01\\text{ m} \\times 0.01\\text{ m} = 1.0 \\times 10^{-4}\\text{ m}^2$. نعوّض في قانون الإجهاد:\n$$\\sigma = \\frac{F}{A} = \\frac{10000}{1.0 \\times 10^{-4}} = 1.0 \\times 10^8\\text{ N/m}^2$$",
+    "whyWrong": [
+      "هذا ناتج القسمة على $1\\text{ cm}^2$ دون تحويله إلى متر مربع ($10^{-4}\\text{ m}^2$)!",
+      "هذا ناتج خطأ تحويل $1\\text{ cm}^2 = 10^{-2}\\text{ m}^2$ بدل $10^{-4}\\text{ m}^2$!",
+      "إجابة صحيحة: $\\sigma = 10000 / 10^{-4} = 1.0 \\times 10^8\\text{ N/m}^2$.",
+      "هذا ناتج استخدام المساحة الجانبية $1\\text{ cm} \\times 20\\text{ cm}$ بدل مساحة المقطع العرضي $1\\text{ cm} \\times 1\\text{ cm}$."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_07",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A bar of length $20\\text{ cm}$ (shown in the figure) stretches by $0.01\\text{ cm}$ under tension. What is the strain of the bar?",
+    "options": [
+      "$5.0 \\times 10^{-4}$",
+      "$5.0 \\times 10^{-2}$",
+      "$2.0 \\times 10^{-3}$",
+      "$2000$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch9/ch9_p05_bar_tension_dimensions.png",
+    "svgDiagram": null,
+    "keywords": [
+      "strain"
+    ],
+    "explanation": "الانفعال هو التغير في الطول مقسومًا على الطول الأصلي (بما أن كليهما بوحدة $\\text{cm}$ تُختصر الوحدة مباشرة):\n$$\\epsilon = \\frac{\\Delta l}{l_0} = \\frac{0.01\\text{ cm}}{20\\text{ cm}} = 5.0 \\times 10^{-4}$$ والانفعال ليس له وحدة قياس.",
+    "whyWrong": [
+      "إجابة صحيحة: $\\epsilon = 0.01 / 20 = 5.0 \\times 10^{-4}$.",
+      "هذا ناتج تحويل واحد فقط من الطولين دون الآخر (خطأ بـ $10^2$).",
+      "قيمة خاطئة تنتج عن ضرب $0.01 \\times 0.20$.",
+      "هذا مقلوب الانفعال ($l_0 / \\Delta l = 20 / 0.01 = 2000$)!"
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_08",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, a $1.6\\text{ m}$ long cylindrical wire has a diameter of $0.2\\text{ cm}$ and Young's modulus $Y = 2 \\times 10^{11}\\text{ N/m}^2$. What tension force stretches it by $0.25\\text{ cm}$?",
+    "options": [
+      "$982\\text{ N}$",
+      "$3927\\text{ N}$",
+      "$9.82 \\times 10^4\\text{ N}$",
+      "$491\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch9/ch9_p08_wire_diameter_length.png",
+    "svgDiagram": null,
+    "keywords": [
+      "young's modulus",
+      "tension"
+    ],
+    "explanation": "1) نقسم القطر على 2 ونحوّل للمتر: $r = 0.1\\text{ cm} = 1.0 \\times 10^{-3}\\text{ m}$، إذن $A = \\pi r^2 = \\pi \\times 10^{-6}\\text{ m}^2$.\n2) نحول التمدد للمتر: $\\Delta l = 0.25\\text{ cm} = 2.5 \\times 10^{-3}\\text{ m}$.\n3) القوة: $$F = \\frac{A \\Delta l Y}{l_0} = \\frac{\\pi \\times 10^{-6} \\times 2.5 \\times 10^{-3} \\times 2 \\times 10^{11}}{1.6} = 981.7\\text{ N} \\approx 982\\text{ N}$$ (قرّبها السلايد إلى $980\\text{ N}$).",
+    "whyWrong": [
+      "إجابة صحيحة: $F = 981.7 \\approx 982\\text{ N}$.",
+      "هذا ناتج تعويض القطر $0.2\\text{ cm}$ بدل نصف القطر $0.1\\text{ cm}$ مما يضرب الجواب في 4!",
+      "هذا ناتج نسيان تحويل $\\Delta l$ من $\\text{cm}$ إلى متر (خطأ بـ $100$ ضعف)!",
+      "هذا نصف الجواب الصحيح ناتج عن خطأ حسابي."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_09",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "If the minimum cross-sectional area of the human femur bone shown is $A_{\\min} = 6 \\times 10^{-4}\\text{ m}^2$ and the fracture stress is $\\sigma_{\\text{fracture}} = 17 \\times 10^7\\text{ N/m}^2$, what is the force at which fracture occurs?",
+    "options": [
+      "$2.83 \\times 10^{11}\\text{ N}$",
+      "$1.02 \\times 10^5\\text{ N}$",
+      "$1.02 \\times 10^4\\text{ N}$",
+      "$3.53 \\times 10^{-12}\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch9/ch9_p09_femur_bone_area.png",
+    "svgDiagram": null,
+    "keywords": [
+      "fracture",
+      "stress"
+    ],
+    "explanation": "من تعريف الإجهاد $\\sigma_{\\text{fracture}} = \\frac{F}{A_{\\min}}$ نضرب الطرفين في $A_{\\min}$:\n$$F = \\sigma_{\\text{fracture}} A_{\\min} = (17 \\times 10^7)(6 \\times 10^{-4}) = 102 \\times 10^3 = 1.02 \\times 10^5\\text{ N}$$",
+    "whyWrong": [
+      "هذا ناتج قسمة الإجهاد على المساحة بدل ضربهما!",
+      "إجابة صحيحة: $F = 17 \\times 10^7 \\times 6 \\times 10^{-4} = 1.02 \\times 10^5\\text{ N}$.",
+      "خطأ في الأس بمقدار $10$.",
+      "هذا ناتج قسمة المساحة على الإجهاد بالخطأ."
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch9_10",
+    "chapter": 9,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A steel wire $2.3\\text{ mm}$ in diameter stretches by $3\\%$ when a mass $m$ is suspended from it as shown. If Young's modulus is $Y = 2 \\times 10^{11}\\text{ N/m}^2$, how large is the mass $m$? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$2543\\text{ kg}$",
+      "$1.02 \\times 10^4\\text{ kg}$",
+      "$2.49 \\times 10^4\\text{ kg}$",
+      "$2.54 \\times 10^5\\text{ kg}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch9/ch9_p10_suspended_mass_wire.png",
+    "svgDiagram": null,
+    "keywords": [
+      "young's modulus",
+      "strain"
+    ],
+    "explanation": "1) نصف القطر: $r = 2.3/2 = 1.15\\text{ mm} = 1.15 \\times 10^{-3}\\text{ m}$، والانفعال $\\frac{\\Delta l}{l_0} = 3\\% = 0.03$.\n2) من $mg = \\pi r^2 Y (\\Delta l / l_0)$ نجد الكتلة: $$m = \\frac{\\pi (1.15 \\times 10^{-3})^2 (2 \\times 10^{11})(0.03)}{9.8} \\approx 2543\\text{ kg}$$ (قرّبها السلايد إلى $2500\\text{ kg}$).",
+    "whyWrong": [
+      "إجابة صحيحة: $m \\approx 2543\\text{ kg}$.",
+      "هذا ناتج تعويض القطر $2.3\\text{ mm}$ مكان نصف القطر $r$ (مما يكبّر الكتلة 4 مرات)!",
+      "هذا الوزن بالنيوتن $F = mg = 2.49 \\times 10^4\\text{ N}$ مع نسيان القسمة على $g = 9.8$!",
+      "هذا ناتج تعويض $3$ بدل $0.03$ للنسبة المئوية $3\\%$!"
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_01",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "What is the mass of a solid iron sphere of radius $18\\text{ cm}$ if the density of iron is $7800\\text{ kg/m}^3$?",
+    "options": [
+      "$19.1\\text{ kg}$",
+      "$190.5\\text{ kg}$",
+      "$63.5\\text{ kg}$",
+      "$571.6\\text{ kg}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "specific gravity"
+    ],
+    "explanation": "نحوّل نصف القطر إلى متر: $r = 18\\text{ cm} = 0.18\\text{ m}$. ثم نحسب حجم الكرة:\n$$V = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi (0.18)^3 = 0.02443\\text{ m}^3$$\nثم الكتلة: $$m = \\rho V = 7800 \\times 0.02443 = 190.5\\text{ kg}$$ (في السلايد تم تقريب الحجم إلى $0.024\\text{ m}^3$ فنتج $187\\text{ kg}$).",
+    "whyWrong": [
+      "قيمة أصغر بـ 10 مرات بسبب خطأ في الفاصلة العشرية.",
+      "إجابة صحيحة: $m = 7800 \\times \\frac{4}{3}\\pi(0.18)^3 = 190.5\\text{ kg}$.",
+      "قيمة تساوي ثلث الجواب الصحيح بسبب خطأ في معامل حجم الكرة.",
+      "هذا ناتج نسيان القسمة على $3$ في قانون حجم الكرة ($4\\pi r^3$)."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_02",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "A solid sphere of radius $R$ has density $\\rho$. If the sphere is compressed without losing any mass until its radius becomes $R/2$, what is the new density?",
+    "options": [
+      "$2\\rho$",
+      "$4\\rho$",
+      "$8\\rho$",
+      "$\\rho$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "specific gravity"
+    ],
+    "explanation": "حجم الكرة يتناسب مع مكعب نصف القطر ($V = \\frac{4}{3}\\pi R^3$). عندما يقل نصف القطر إلى النصف ($R/2$) يقل الحجم إلى $(1/2)^3 = 1/8$ من الحجم الأصلي. وبما أن الكتلة $m$ ثابتة فإن الكثافة الجديدة:\n$$\\rho_{\\text{new}} = \\frac{m}{V/8} = 8\\rho$$",
+    "whyWrong": [
+      "هذا خطأ افتراض تناسب خطي مع $R$ بدل $R^3$.",
+      "هذا خطأ التناسب مع المساحة $R^2$ بدل الحجم $R^3$.",
+      "إجابة صحيحة: يقل الحجم للثمن فتتضاعف الكثافة $8$ مرات.",
+      "الكثافة لا تبقى ثابتة لأن نفس الكتلة حُشرت في حجم أصغر بـ 8 مرات."
+    ],
+    "lessonSlideRef": "ch10_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_03",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A $60\\text{ kg}$ person's two feet together cover a total area of $500\\text{ cm}^2$. If the person stands on ONE foot only, what is the pressure exerted on the ground under that foot? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$11760\\text{ Pa}$",
+      "$23520\\text{ Pa}$",
+      "$24000\\text{ Pa}$",
+      "$2.35\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure"
+    ],
+    "explanation": "1) القوة هي الوزن: $F = mg = 60 \\times 9.8 = 588\\text{ N}$.\n2) مساحة القدمين معًا $500\\text{ cm}^2 = 0.05\\text{ m}^2$، إذن مساحة **قدم واحدة** هي النصف: $A = 0.025\\text{ m}^2$.\n3) الضغط: $$P = \\frac{F}{A} = \\frac{588}{0.025} = 23520\\text{ Pa}$$",
+    "whyWrong": [
+      "هذا الضغط على القدمين معًا ($588 / 0.05 = 11760\\text{ Pa}$) وليس على قدم واحدة!",
+      "إجابة صحيحة: $P = 588 / 0.025 = 23520\\text{ Pa}$.",
+      "هذا الناتج لو استخدمت $g = 10\\text{ m/s}^2$ بدل $g = 9.8\\text{ m/s}^2$ المحددة في السؤال!",
+      "هذا ناتج نسيان تحويل $\\text{cm}^2$ إلى $\\text{m}^2$ ($588 / 250 = 2.35$)."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_04",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, the pressure at the surface of a swimming pool is $1\\text{ atm}$ ($1.013 \\times 10^5\\text{ Pa}$). Find the absolute pressure on a swimmer $5\\text{ m}$ below the surface of the pool if the density of water is $1000\\text{ kg/m}^3$. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$4.90 \\times 10^4\\text{ Pa}$",
+      "$1.50 \\times 10^5\\text{ Pa}$",
+      "$1.06 \\times 10^5\\text{ Pa}$",
+      "$5.91 \\times 10^5\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch10/ch10_p04_pool_swimmer.png",
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure"
+    ],
+    "explanation": "نجمع الضغط الجوي عند السطح مع ضغط عمود الماء على عمق $h = 5\\text{ m}$:\n$$P_b = P_a + \\rho g h = 1.013 \\times 10^5 + (1000)(9.8)(5) = 1.013 \\times 10^5 + 0.49 \\times 10^5 = 1.503 \\times 10^5 \\approx 1.50 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "هذا ضغط المقياس ($\\rho g h = 4.90 \\times 10^4\\text{ Pa}$) فقط مع نسيان إضافة الضغط الجوي!",
+      "إجابة صحيحة: $P_b = 1.013 \\times 10^5 + 4.9 \\times 10^4 = 1.50 \\times 10^5\\text{ Pa}$.",
+      "خطأ في الأس عند جمع $4.9 \\times 10^4$ مع $1.013 \\times 10^5$.",
+      "خطأ في إضافة صفر زائد لعمود الماء ($4.9 \\times 10^5$ بدل $4.9 \\times 10^4$)."
+    ],
+    "lessonSlideRef": "ch10_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_05",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a fluid at a pressure of $10\\text{ atm}$ fills a cubical container of side $0.1\\text{ m}$ while the outside pressure is $1\\text{ atm}$ ($1\\text{ atm} = 1.013 \\times 10^5\\text{ Pa}$). What is the net outward force on one wall of the container?",
+    "options": [
+      "$9.12 \\times 10^3\\text{ N}$",
+      "$1.01 \\times 10^4\\text{ N}$",
+      "$1.11 \\times 10^4\\text{ N}$",
+      "$9.12 \\times 10^4\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch10/ch10_p06_cube_pressure_diff.png",
+    "svgDiagram": null,
+    "keywords": [
+      "gauge pressure"
+    ],
+    "explanation": "1) مساحة الجدار الواحد: $A = 0.1 \\times 0.1 = 0.01\\text{ m}^2$.\n2) فرق الضغط: $\\Delta P = P_{\\text{in}} - P_{\\text{out}} = (10 - 1)\\text{ atm} = 9 \\times 1.013 \\times 10^5 = 9.117 \\times 10^5\\text{ Pa}$.\n3) القوة الصافية للخارج: $$F_{\\text{outward}} = A \\Delta P = 0.01 \\times 9.117 \\times 10^5 = 9.12 \\times 10^3\\text{ N}$$",
+    "whyWrong": [
+      "إجابة صحيحة: $F = 0.01 \\times 9 \\times 1.013 \\times 10^5 = 9.12 \\times 10^3\\text{ N}$.",
+      "هذا ناتج نسيان طرح الضغط الجوي الخارجي ($10\\text{ atm}$ بدل $9\\text{ atm}$)!",
+      "هذا ناتج جمع الضغطين ($11\\text{ atm}$) بالخطأ بدل طرحهما.",
+      "هذا ناتج ضرب في الضلع $0.1\\text{ m}$ بدل المساحة $0.01\\text{ m}^2$."
+    ],
+    "lessonSlideRef": "ch10_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_06",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, a $70\\text{ kg}$ object of volume $3 \\times 10^4\\text{ cm}^3$ lies at the bottom of the sea ($\\rho = 1025\\text{ kg/m}^3$). What upward force $F$ is needed to lift it without acceleration? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$301\\text{ N}$",
+      "$385\\text{ N}$",
+      "$686\\text{ N}$",
+      "$987\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch10/ch10_p09_lift_submerged_fbd.png",
+    "svgDiagram": null,
+    "keywords": [
+      "buoyant force",
+      "submerged"
+    ],
+    "explanation": "1) نحوّل الحجم إلى متر مكعب ($1\\text{ cm}^3 = 10^{-6}\\text{ m}^3$): $V = 3 \\times 10^4 \\times 10^{-6} = 0.03\\text{ m}^3$.\n2) قوة الطفو للأعلى: $F_B = \\rho_f V g = 1025 \\times 0.03 \\times 9.8 = 301.35\\text{ N}$.\n3) الوزن للأسفل: $mg = 70 \\times 9.8 = 686\\text{ N}$.\n4) بدون تسارع ($F + F_B = mg$): $$F = 686 - 301.35 = 384.65 \\approx 385\\text{ N}$$",
+    "whyWrong": [
+      "هذه قيمة قوة الطفو $F_B = 301\\text{ N}$ وحدها وليست قوة الرفع $F$.",
+      "إجابة صحيحة: $F = mg - F_B = 686 - 301.35 = 385\\text{ N}$.",
+      "هذا الوزن الكامل في الهواء ($686\\text{ N}$) مع تجاهل مساعدة قوة الطفو $F_B$!",
+      "هذا ناتج جمع قوة الطفو والوزن ($686 + 301 = 987\\text{ N}$) بالخطأ."
+    ],
+    "lessonSlideRef": "ch10_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_07",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "When an object of mass $14.7\\text{ kg}$ is completely submerged in water ($\\rho_w = 1000\\text{ kg/m}^3$), an underwater scale reads an apparent mass of $13.4\\text{ kg}$. What is the density of the object?",
+    "options": [
+      "$9.12 \\times 10^2\\text{ kg/m}^3$",
+      "$1.10 \\times 10^3\\text{ kg/m}^3$",
+      "$1.13 \\times 10^4\\text{ kg/m}^3$",
+      "$1.03 \\times 10^4\\text{ kg/m}^3$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "apparent weight",
+      "submerged"
+    ],
+    "explanation": "نستخدم قانون الكثافة بدلالة الكتلة الحقيقية $m$ والكتلة الظاهرية $m'$ مباشرة:\n$$\\rho_{\\text{obj}} = \\frac{m}{m - m'}\\rho_f = \\frac{14.7}{14.7 - 13.4} \\times 1000 = \\frac{14.7}{1.3} \\times 1000 = 1.13 \\times 10^4\\text{ kg/m}^3$$",
+    "whyWrong": [
+      "هذا ناتج قسمة $m'/m \\times 1000$ بالخطأ.",
+      "هذا ناتج قسمة $m / m' \\times 1000$ دون طرح $(m - m')$ في المقام!",
+      "إجابة صحيحة: $\\rho = (14.7 / 1.3) \\times 1000 = 1.13 \\times 10^4\\text{ kg/m}^3$.",
+      "هذا ناتج وضع $m' = 13.4$ في البسط بدل $m = 14.7$ ($13.4/1.3 \\times 1000$)."
+    ],
+    "lessonSlideRef": "ch10_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_08",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A water pipe of radius $2\\text{ cm}$ (as illustrated in the figure) fills a tank of capacity $1000\\text{ Liters}$ in $10\\text{ minutes}$. What is the flow velocity of water in the pipe?",
+    "options": [
+      "$1.33\\text{ m/s}$",
+      "$0.022\\text{ m/s}$",
+      "$79.6\\text{ m/s}$",
+      "$0.33\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch10/ch10_p16_flow_rate_pipe.png",
+    "svgDiagram": null,
+    "keywords": [
+      "incompressible"
+    ],
+    "explanation": "نحوّل جميع الوحدات للنظام الدولي:\n1) $r = 2\\text{ cm} = 0.02\\text{ m} \\implies A = \\pi r^2 = \\pi(0.02)^2 = 1.257 \\times 10^{-3}\\text{ m}^2$.\n2) $\\Delta V = 1000\\text{ L} = 1000 \\times 10^{-3} = 1.0\\text{ m}^3$ و$\\Delta t = 10 \\times 60 = 600\\text{ s}$.\n3) من $Q = \\frac{\\Delta V}{\\Delta t} = A v$: $$v = \\frac{1.0}{600 \\times 1.257 \\times 10^{-3}} = 1.33\\text{ m/s}$$",
+    "whyWrong": [
+      "إجابة صحيحة: $v = 1 / (600 \\times \\pi \\times 0.02^2) = 1.33\\text{ m/s}$.",
+      "قيمة أصغر بـ 60 مرة ناتجة عن خطأ في تحويل الزمن.",
+      "هذا ناتج نسيان تحويل الدقائق إلى ثوانٍ ($1 / (10 \\times A) = 79.6\\text{ m/s}$)!",
+      "هذا ناتج استخدام القطر $0.04\\text{ m}$ بدل نصف القطر $0.02\\text{ m}$ في المساحة!"
+    ],
+    "lessonSlideRef": "ch10_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_09",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a water pipe of radius $r$ splits into four identical smaller pipes, each of radius $r/3$. If the average velocity in the larger pipe is $1.0\\text{ m/s}$, what is the average velocity in each smaller pipe?",
+    "options": [
+      "$0.75\\text{ m/s}$",
+      "$2.25\\text{ m/s}$",
+      "$3.00\\text{ m/s}$",
+      "$9.00\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch10/ch10_p19_split_four_pipes.png",
+    "svgDiagram": null,
+    "keywords": [
+      "incompressible"
+    ],
+    "explanation": "بمعادلة الاستمرارية يتوزع التدفق بالتساوي على $4$ أنابيب صغيرة ($A v = 4 A_1 v_1$):\n$$\\pi r^2 (1.0) = 4 \\pi \\left(\\frac{r}{3}\\right)^2 v_1 \\implies 1.0 = \\frac{4}{9} v_1 \\implies v_1 = \\frac{9}{4} = 2.25\\text{ m/s}$$",
+    "whyWrong": [
+      "هذا ناتج نسيان تربيع $(r/3)$ في المساحة ($3/4 = 0.75\\text{ m/s}$)!",
+      "إجابة صحيحة: $v_1 = (9/4) \\times 1.0 = 2.25\\text{ m/s}$.",
+      "قيمة خاطئة تتجاهل عدد الفروع الأربعة وتتربع خطأً.",
+      "هذا لو ضاق الأنبوب إلى أنبوب **واحد** فقط بنصف قطر $r/3$ دون تفرعه إلى $4$ أنابيب!"
+    ],
+    "lessonSlideRef": "ch10_s8",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch10_10",
+    "chapter": 10,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "Water ($\\rho = 1000\\text{ kg/m}^3$) at pressure $3.5 \\times 10^5\\text{ Pa}$ flows at $5\\text{ m/s}$ in a wide horizontal pipe of area $A_1$ as shown. If the area narrows to $A_1 / 3$, what is the water pressure in the narrower section?",
+    "options": [
+      "$1.50 \\times 10^5\\text{ Pa}$",
+      "$2.50 \\times 10^5\\text{ Pa}$",
+      "$3.00 \\times 10^5\\text{ Pa}$",
+      "$4.50 \\times 10^5\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch10/ch10_p22_bernoulli_horizontal_pipe.png",
+    "svgDiagram": null,
+    "keywords": [
+      "incompressible"
+    ],
+    "explanation": "1) من الاستمرارية: $A_1(5) = (A_1/3)v_2 \\implies v_2 = 15\\text{ m/s}$.\n2) من برنولي لأنبوب أفقي ($y_1 = y_2$): $$P_2 = P_1 + \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 3.5 \\times 10^5 + 500(25 - 225)$$\n$$P_2 = 3.5 \\times 10^5 - 1.0 \\times 10^5 = 2.50 \\times 10^5\\text{ Pa}$$",
+    "whyWrong": [
+      "هذا ناتج نسيان عامل $\\frac{1}{2}$ في معادلة برنولي ($3.5 \\times 10^5 - 2.0 \\times 10^5 = 1.5 \\times 10^5$)!",
+      "إجابة صحيحة: $P_2 = 3.5 \\times 10^5 - 1.0 \\times 10^5 = 2.50 \\times 10^5\\text{ Pa}$.",
+      "هذا ناتج الخطأ الجبري $(15 - 5)^2 = 100$ بدل $(15^2 - 5^2) = 200$!",
+      "هذا ناتج جمع الحد الحركي بدل طرحه؛ في المقطع الضيق تزداد السرعة فيقل الضغط!"
+    ],
+    "lessonSlideRef": "ch10_s9",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_01",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "As a mechanical wave travels along the stretched spring shown, what is actually transported from one end to the other?",
+    "options": [
+      "Both energy and the particles of the spring travel permanently to the far end",
+      "Energy only, with no net displacement of the medium particles",
+      "Only the mass of the medium without energy",
+      "Neither energy nor particles"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p01_transverse_wave.png",
+    "svgDiagram": null,
+    "keywords": [
+      "transverse wave"
+    ],
+    "explanation": "من أهم القواعد النظرية في الفصل الحادي عشر (سلايد 1): الموجة تنقل **الطاقة فقط** عبر الوسط دون انتقال صافي لجزيئات الوسط (الجزيئات تهتز حول موضع اتزانها وتعود لمكانها).",
+    "whyWrong": [
+      "الجزيئات لا تنتقل مع الموجة إلى الطرف الآخر بل تهتز موضعيًا فقط.",
+      "إجابة صحيحة: الموجة تنقل الطاقة فقط دون إزاحة صافية للجزيئات.",
+      "العكس تمامًا: الموجة تنقل الطاقة لا الكتلة.",
+      "الموجة تنقل طاقة حقيقية (مثل طاقة الصوت أو الزلزال)."
+    ],
+    "lessonSlideRef": "ch11_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_02",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "For the longitudinal wave shown traveling along a spring (such as a sound wave), how do the particles of the medium vibrate relative to the direction of wave motion?",
+    "options": [
+      "Perpendicular to the direction of wave motion",
+      "Parallel to (along) the direction of wave motion",
+      "In circles around the source only",
+      "Particles do not vibrate at all"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p01_longitudinal_wave.png",
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave"
+    ],
+    "explanation": "في الموجة الطولية (longitudinal wave) مثل موجات الصوت وتضاغطات الزنبرك، تهتز جزيئات الوسط ذهابًا وإيابًا **بموازاة (parallel to)** اتجاه انتشار الموجة.",
+    "whyWrong": [
+      "الاهتزاز العمودي (perpendicular) يميز الموجة المستعرضة (transverse) وليس الطولية.",
+      "إجابة صحيحة: في الموجة الطولية يكون الاهتزاز موازيًا لاتجاه الانتشار.",
+      "هذا ليس تعريف الموجة الطولية في سلايدات الفصل الحادي عشر.",
+      "لا بد أن تهتز الجزيئات لتنقل الطاقة الميكانيكية."
+    ],
+    "lessonSlideRef": "ch11_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_03",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "theory",
+    "stem": "On the periodic wave graph shown, what does the wavelength $\\lambda$ represent?",
+    "options": [
+      "The maximum displacement $A$ from equilibrium",
+      "The time interval between two successive crests",
+      "The distance between two successive crests (or two successive troughs)",
+      "The number of complete cycles per second"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch11/ch11_p02_periodic_wave.png",
+    "svgDiagram": null,
+    "keywords": [
+      "crest",
+      "trough"
+    ],
+    "explanation": "الطول الموجي $\\lambda$ (wavelength) هو **المسافة** بين أي قمتين متتاليتين (two successive crests) أو قاعين متتاليين (two successive troughs) ويقاس بالمتر.",
+    "whyWrong": [
+      "أقصى إزاحة عن الاتزان هي السعة (amplitude $A$) وليست الطول الموجي.",
+      "الفاصل الزمني بين قمتين متتاليتين هو الزمن الدوري (period $T$) وليس الطول الموجي.",
+      "إجابة صحيحة: الطول الموجي هو المسافة بين قمتين أو قاعين متتاليين.",
+      "عدد الدورات في الثانية هو التردد (frequency $f$) وليس الطول الموجي."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_04",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "As shown in the figure, two children stand at opposite ends of an iron pipe and one strikes the pipe with a stone. Given $v_{\\text{air}} = 344\\text{ m/s}$ and $v_{\\text{iron}} = 5120\\text{ m/s}$, what is the time ratio $t_{\\text{air}} / t_{\\text{iron}}$ for the sound to reach the second child?",
+    "options": [
+      "$0.067$",
+      "$14.9$",
+      "$1.76 \\times 10^6$",
+      "$4776$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p03_sound_iron_pipe.png",
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave"
+    ],
+    "explanation": "بما أن الصوت يقطع نفس طول الأنبوب $l$ في الوسطين فإن $t = l/v$ وتختصر $l$ في النسبة:\n$$\\frac{t_{\\text{air}}}{t_{\\text{iron}}} = \\frac{l / v_{\\text{air}}}{l / v_{\\text{iron}}} = \\frac{v_{\\text{iron}}}{v_{\\text{air}}} = \\frac{5120}{344} = 14.88 \\approx 14.9$$",
+    "whyWrong": [
+      "هذا مقلوب النسبة ($v_{\\text{air}}/v_{\\text{iron}} = 0.067$)؛ الصوت في الهواء أبطأ فيأخذ زمنًا أطول بـ 15 مرة!",
+      "إجابة صحيحة: $t_{\\text{air}}/t_{\\text{iron}} = 5120 / 344 = 14.9$.",
+      "هذا ناتج ضرب السرعتين بالخطأ.",
+      "هذا ناتج طرح السرعتين ($5120 - 344$)."
+    ],
+    "lessonSlideRef": "ch11_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_05",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A transverse wave travels down a $300\\text{ m}$ long wire of total mass $15\\text{ kg}$ under a tension of $1000\\text{ N}$ as illustrated in the figure. What is the speed of the wave?",
+    "options": [
+      "$8.16\\text{ m/s}$",
+      "$141\\text{ m/s}$",
+      "$20000\\text{ m/s}$",
+      "$258\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p04_wave_on_string.png",
+    "svgDiagram": null,
+    "keywords": [
+      "transverse wave",
+      "tension"
+    ],
+    "explanation": "1) الكثافة الطولية: $\\mu = \\frac{m}{l} = \\frac{15}{300} = 0.05\\text{ kg/m}$.\n2) سرعة الموجة على الوتر: $$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{1000}{0.05}} = \\sqrt{20000} = 141.4 \\approx 141\\text{ m/s}$$ (قرّبها السلايد إلى $140\\text{ m/s}$).",
+    "whyWrong": [
+      "هذا ناتج تعويض الكتلة الكلية $15\\text{ kg}$ بدل $\\mu = 0.05\\text{ kg/m}$ ($\\sqrt{1000/15} = 8.16$)!",
+      "إجابة صحيحة: $v = \\sqrt{1000/0.05} = 141\\text{ m/s}$.",
+      "هذا مربع السرعة $v^2 = 20000$ مع نسيان أخذ الجذر التربيعي!",
+      "قيمة خاطئة ناتجة عن خطأ في حساب $\\mu$."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_06",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "For the $300\\text{ m}$ wire of mass $15\\text{ kg}$ under $1000\\text{ N}$ tension shown, if the wavelength of the transverse wave is $\\lambda = 0.30\\text{ m}$, what is its frequency $f$?",
+    "options": [
+      "$42.4\\text{ Hz}$",
+      "$236\\text{ Hz}$",
+      "$471\\text{ Hz}$",
+      "$943\\text{ Hz}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": "./assets/images/ch11/ch11_p04_wave_on_string.png",
+    "svgDiagram": null,
+    "keywords": [
+      "transverse wave",
+      "tension"
+    ],
+    "explanation": "بعد حساب السرعة $v = \\sqrt{1000 / 0.05} = 141.42\\text{ m/s}$، نطبق $v = \\lambda f$:\n$$f = \\frac{v}{\\lambda} = \\frac{141.42}{0.30} = 471.4 \\approx 471\\text{ Hz}$$ (قرّبها السلايد إلى $470\\text{ Hz}$).",
+    "whyWrong": [
+      "هذا ناتج ضرب السرعة في الطول الموجي ($141.4 \\times 0.30 = 42.4$) بدل القسمة!",
+      "هذا نصف التردد الصحيح ناتج عن خطأ حسابي.",
+      "إجابة صحيحة: $f = 141.42 / 0.30 = 471\\text{ Hz}$.",
+      "هذا ضعف التردد الصحيح."
+    ],
+    "lessonSlideRef": "ch11_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_07",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "A dolphin in seawater emits a longitudinal sound pulse as shown. Given seawater bulk modulus $B = 2.0 \\times 10^9\\text{ N/m}^2$ and density $\\rho = 1025\\text{ kg/m}^3$, what is the speed of sound in seawater?",
+    "options": [
+      "$1.40 \\times 10^3\\text{ m/s}$",
+      "$1.95 \\times 10^6\\text{ m/s}$",
+      "$4.42 \\times 10^2\\text{ m/s}$",
+      "$2.80 \\times 10^3\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": "./assets/images/ch11/ch11_p06_dolphin_echo.png",
+    "svgDiagram": null,
+    "keywords": [
+      "longitudinal wave"
+    ],
+    "explanation": "سرعة الموجة الطولية في سائل تُحسب من قانون معامل الحجم $B$ والكثافة $\\rho$:\n$$v = \\sqrt{\\frac{B}{\\rho}} = \\sqrt{\\frac{2.0 \\times 10^9}{1025}} = \\sqrt{1.951 \\times 10^6} = 1397\\text{ m/s} \\approx 1.40 \\times 10^3\\text{ m/s}$$",
+    "whyWrong": [
+      "إجابة صحيحة: $v = \\sqrt{2.0 \\times 10^9 / 1025} \\approx 1.40 \\times 10^3\\text{ m/s}$.",
+      "هذا ناتج $B/\\rho = 1.95 \\times 10^6$ مع نسيان أخذ الجذر التربيعي!",
+      "قيمة خاطئة ناتجة عن خطأ في أس $B$ أو $\\rho$.",
+      "هذا ضعف السرعة الحقيقية للصوت في ماء البحر."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_08",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "In the figure shown, a dolphin emits a sound pulse in seawater ($B = 2.0 \\times 10^9\\text{ N/m}^2$, $\\rho = 1025\\text{ kg/m}^3$) toward an object $100\\text{ m}$ away. How long after emitting the wave does the dolphin detect its reflection?",
+    "options": [
+      "$0.072\\text{ s}$",
+      "$0.143\\text{ s}$",
+      "$0.286\\text{ s}$",
+      "$1.43\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p06_dolphin_echo.png",
+    "svgDiagram": null,
+    "keywords": [
+      "reflection",
+      "longitudinal wave"
+    ],
+    "explanation": "انتبه لفخ الانعكاس (reflection)! الموجة تقطع $100\\text{ m}$ ذهابًا إلى الهدف و$100\\text{ m}$ إيابًا إلى الدولفين، إذن المسافة الكلية $2d = 200\\text{ m}$. وبسرعة $v = 1397\\text{ m/s}$:\n$$t = \\frac{200}{1397} = 0.143\\text{ s}$$",
+    "whyWrong": [
+      "هذا زمن الذهاب فقط ($100 / 1397 = 0.072\\text{ s}$) مع نسيان أن الصدى ذهاب وإياب ($2d$)!",
+      "إجابة صحيحة: $t = 200 / 1397 = 0.143\\text{ s}$.",
+      "هذا ضعف زمن الصدى (كأن المسافة $400\\text{ m}$).",
+      "خطأ في الفاصلة العشرية بمقدار $10$."
+    ],
+    "lessonSlideRef": "ch11_s4",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_09",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "The intensity of a spherical earthquake wave (as illustrated in the figure) detected $100\\text{ km}$ from the source is $1.0 \\times 10^6\\text{ W/m}^2$. What is its intensity $400\\text{ km}$ from the source?",
+    "options": [
+      "$2.50 \\times 10^5\\text{ W/m}^2$",
+      "$6.25 \\times 10^4\\text{ W/m}^2$",
+      "$4.00 \\times 10^6\\text{ W/m}^2$",
+      "$1.60 \\times 10^7\\text{ W/m}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p07_spherical_wave.png",
+    "svgDiagram": null,
+    "keywords": [
+      "spherical wave"
+    ],
+    "explanation": "في الموجة الكروية (spherical wave) تتناسب الشدة عكسيًا مع مربع المسافة:\n$$I_2 = I_1\\left(\\frac{r_1}{r_2}\\right)^2 = (1.0 \\times 10^6)\\left(\\frac{100}{400}\\right)^2 = \\frac{1.0 \\times 10^6}{16} = 6.25 \\times 10^4\\text{ W/m}^2$$",
+    "whyWrong": [
+      "هذا ناتج القسمة على $4$ فقط دون تربيع ($10^6 / 4 = 2.5 \\times 10^5$)!",
+      "إجابة صحيحة: $I_2 = 10^6 / 16 = 6.25 \\times 10^4\\text{ W/m}^2$.",
+      "هذا ناتج الضرب في $4$ بدل القسمة؛ الشدة تقل كلما ابتعدنا عن المصدر.",
+      "هذا ناتج قلب النسبة $(400/100)^2 = 16$ بالضرب بدل القسمة!"
+    ],
+    "lessonSlideRef": "ch11_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "slide_ch11_10",
+    "chapter": 11,
+    "category": "chapter_slides",
+    "type": "calculation",
+    "stem": "What is the ratio of the amplitudes $A_2 / A_1$ of a spherical earthquake wave (whose periodic profile is shown) detected at $r_1 = 15\\text{ km}$ and $r_2 = 45\\text{ km}$ from the source?",
+    "options": [
+      "$0.11$",
+      "$0.33$",
+      "$3.00$",
+      "$9.00$"
+    ],
+    "correctIndex": 1,
+    "imagePath": "./assets/images/ch11/ch11_p08_intensity_amplitude_wave.png",
+    "svgDiagram": null,
+    "keywords": [
+      "spherical wave"
+    ],
+    "explanation": "بما أن $I \\propto A^2$ و$I \\propto 1/r^2$ للموجة الكروية، نأخذ الجذر للطرفين فتتناسب السعة عكسيًا مع المسافة بدون تربيع:\n$$\\frac{A_2}{A_1} = \\frac{r_1}{r_2} = \\frac{15}{45} = \\frac{1}{3} \\approx 0.33$$",
+    "whyWrong": [
+      "هذه نسبة **الشدة** $I_2 / I_1 = (15/45)^2 = 0.11$ وليست نسبة السعة $A_2 / A_1$!",
+      "إجابة صحيحة: $A_2 / A_1 = r_1 / r_2 = 15 / 45 = 0.33$.",
+      "هذا مقلوب النسبة ($45 / 15 = 3.00$)؛ السعة عند النقطة الأبعد يجب أن تكون أصغر.",
+      "هذا مقلوب نسبة الشدة $(45/15)^2 = 9.00$!"
+    ],
+    "lessonSlideRef": "ch11_s6",
+    "verifiedByPython": true
+  }
+]

@@ -1,0 +1,279 @@
+{
+  "chapter": "ch6",
+  "titleAr": "الفصل 6: الشغل والطاقة",
+  "titleEn": "Chapter 6: Work and Energy",
+  "slides": [
+    {
+      "id": "ch6_s1",
+      "titleAr": "الشغل المبذول بقوة ثابتة وحالات الزاوية الثلاث",
+      "titleEn": "Work Done by a Constant Force & The Three Angle Cases",
+      "intuition": "في الفيزياء، الشغل (work done) لا يعني مجرد التعب! إذا حملت حقيبة ومشيت بها أفقيًا، يدك تشد للأعلى والحركة للأمام (الزاوية $90^\\circ$)، إذن يدك لا تبذل أي شغل فيزيائي ($W = 0$)! الشغل يحدث فقط بقدر الجزء من القوة الذي يدفع مع الحركة ($+$) أو يعاكسها ($-$).",
+      "imagePath": "./assets/images/ch6/ch6_p01_work_angle_general.png",
+      "formulaBoard": [
+        {
+          "formula": "$$W = |\\vec{F}|\\,|\\Delta\\vec{x}|\\cos\\theta$$",
+          "meaning": "الشغل كمية قياسية وحدته الجول ($\\text{J} = \\text{N}\\cdot\\text{m}$)، و$\\theta$ هي الزاوية بين اتجاه القوة $\\vec{F}$ واتجاه الإزاحة $\\Delta\\vec{x}$."
+        },
+        {
+          "formula": "$$\\theta = 0^\\circ \\Rightarrow W = +F\\Delta x, \\quad \\theta = 90^\\circ \\Rightarrow W = 0, \\quad \\theta = 180^\\circ \\Rightarrow W = -F\\Delta x$$",
+          "meaning": "الحالات الثلاث الذهبية: نفس الاتجاه (موجب)، عمودي (صفر مثل $N$ و$mg$ على أرض أفقية)، عكس الاتجاه (سالب مثل الاحتكاك)."
+        }
+      ],
+      "doctorTrap": "إشارة السالب في الشغل ليست مجرد تفاصيل شكلية! شغل قوة الاحتكاك الحركي دائمًا سالب لأن $\\theta = 180^\\circ$ ($\\cos 180^\\circ = -1$)، وفي أسئلة الاختيار من متعدد يوجد دائمًا خيار موجب بنفس الرقم كفخ!",
+      "workedMiniExample": {
+        "promptEn": "A constant force of $80\\text{ N}$ pulls a crate $15\\text{ m}$ horizontally at an angle of $60^\\circ$ above the floor. Find the work done by this force.",
+        "stepsAr": "نطبّق قانون الشغل مباشرة مع $\\cos 60^\\circ = 0.5$:\n$$W = F\\Delta x \\cos 60^\\circ = 80 \\times 15 \\times 0.5 = 600\\text{ J}$$"
+      },
+      "keywords": ["work done"],
+      "relatedBankTags": ["ch6_work_constant_force"]
+    },
+    {
+      "id": "ch6_s2",
+      "titleAr": "الشغل الكلي والشغل المحصّل ($W_{\\text{tot}} = W_{\\text{net}}$)",
+      "titleEn": "Total Work vs Net Work & The Constant Velocity Rule",
+      "intuition": "عندما تؤثر عدة قوى معًا على صندوق (قوة سحب، احتكاك، وزن، قوة عمودية)، يمكنك حساب الشغل الكلي بطريقتين تعطيان نفس النتيجة تمامًا: إما أن تحسب شغل كل قوة لوحدها وتجمعها بإشاراتها ($W_1 + W_2 + \\dots$)، أو تحسب القوة المحصلة $F_{\\text{net}}$ أولًا ثم تضربها في الإزاحة.",
+      "imagePath": "./assets/images/ch6/ch6_p03_work_example_setup.png",
+      "formulaBoard": [
+        {
+          "formula": "$$W_{\\text{tot}} = W_1 + W_2 + W_3 + \\dots = W_{\\text{net}} = |\\vec{F}_{\\text{net}}|\\,|\\Delta\\vec{x}|\\cos\\theta$$",
+          "meaning": "الشغل الكلي يساوي دائمًا الشغل المحصّل، وفي الحركة الأفقية يكون $W_N = 0$ و$W_{mg} = 0$."
+        }
+      ],
+      "doctorTrap": "انتبه للسؤالين المتشابهين جدًا في سلايدات الفصل السادس: إذا سألك «what is the NET work» والجسم يتحرك بسرعة ثابتة (constant velocity) فالجواب فورًا **صفر** ($W_{\\text{net}} = 0$)! أما إذا سألك «how much work is REQUIRED by the worker» ضد الاحتكاك بسرعة ثابتة، فالمطلوب شغل العامل وحده ($W_F = +f_k \\Delta x$) وليس الشغل المحصّل!",
+      "workedMiniExample": {
+        "promptEn": "A worker pushes a box horizontally with $F = 50\\text{ N}$ over $5.0\\text{ m}$ against a friction force of $18\\text{ N}$. Find the net work done on the box.",
+        "stepsAr": "القوة المحصلة الأفقية: $F_{\\text{net}} = 50 - 18 = 32\\text{ N}$ بنفس اتجاه الإزاحة.\nإذن الشغل المحصّل: $$W_{\\text{net}} = 32 \\times 5.0 = 160\\text{ J}$$"
+      },
+      "keywords": ["net work", "constant velocity", "work done"],
+      "relatedBankTags": ["ch6_net_work", "ch6_slide_exercises"],
+      "checkQuestionId": "lesson_ch6_check_01"
+    },
+    {
+      "id": "ch6_s3",
+      "titleAr": "طاقة الوضع الجاذبية وشغل الجاذبية ($W_g = -\\Delta U$)",
+      "titleEn": "Gravitational Potential Energy & Work Done by Gravity",
+      "intuition": "الجاذبية تسحب دائمًا نحو الأرض. لذلك عندما يسقط جسم للأسفل تساعده الجاذبية فيكون شغلها **موجبًا** (تتحول طاقة الوضع إلى حركة). أما عندما ترفع جسمًا للأعلى أو تسحبه صعودًا على منحدر، فالجاذبية تقاومك فيكون شغلها **سالبًا**. والأجمل أن الجاذبية لا يهمها طول المنحدر ولا شكل المسار، يهمها فقط فرق الارتفاع الرأسي $(y_f - y_i)$!",
+      "imagePath": "./assets/images/ch6/ch6_p06_ramp_gravity_work.png",
+      "formulaBoard": [
+        {
+          "formula": "$$U = m g y$$",
+          "meaning": "طاقة الوضع الجاذبية (بوحدة $\\text{J}$) عند ارتفاع رأسي $y$ فوق مستوى مرجعي (reference level)."
+        },
+        {
+          "formula": "$$W_g = -\\Delta U = -(U_f - U_i) = -mg(y_f - y_i)$$",
+          "meaning": "شغل قوة الجاذبية: يعتمد فقط على الارتفاع الابتدائي $y_i$ والنهائي $y_f$. عند السقوط $y_f < y_i$ فيصبح الناتج موجبًا."
+        }
+      ],
+      "doctorTrap": "سؤال السنوات المشهور (تكرر في صفحتين من ملف السنوات!): «A 0.5 kg object falls a distance of 2 m, what is the work done by gravity?». لأن الجسم **يسقط** (falls) فالجواب **موجب** $+10\\text{ J}$ وليس $-10\\text{ J}$! تأكّد دائمًا: سقوط = موجب، صعود = سالب.",
+      "workedMiniExample": {
+        "promptEn": "A $4.0\\text{ kg}$ object is lifted vertically from $y_i = 2.0\\text{ m}$ to $y_f = 7.0\\text{ m}$ ($g = 10\\text{ m/s}^2$). Find $W_g$.",
+        "stepsAr": "نطبّق قانون شغل الجاذبية مباشرة مع الحفاظ على إشارة السالب:\n$$W_g = -mg(y_f - y_i) = -4.0 \\times 10 \\times (7.0 - 2.0) = -200\\text{ J}$$"
+      },
+      "keywords": ["potential energy", "work done", "conservative force"],
+      "relatedBankTags": ["ch6_gravity_work", "ch6_past_gravity"],
+      "checkQuestionId": "lesson_ch6_check_02"
+    },
+    {
+      "id": "ch6_s4",
+      "titleAr": "الطاقة الحركية ومبرهنة الشغل والطاقة ($W_{\\text{net}} = \\Delta K$)",
+      "titleEn": "Kinetic Energy & The Work-Kinetic Energy Theorem",
+      "intuition": "الطاقة الحركية هي «رصيد السرعة» الذي يمتلكه أي جسم متحرك. كلما بذلت قوة محصلة شغلًا موجبًا على الجسم زاد رصيده الحركي فتزداد سرعته، وإذا بذلت الفرامل أو الاحتكاك شغلًا سالبًا ينقص رصيده حتى يتوقف (stop) عند $K_f = 0$.",
+      "imagePath": "./assets/images/ch6/ch6_p08_work_ke_horizontal_fbd.png",
+      "formulaBoard": [
+        {
+          "formula": "$$K = \\frac{1}{2} m v^2$$",
+          "meaning": "الطاقة الحركية (بوحدة $\\text{J}$)، ولاحظ أن السرعة مربّعة ($v^2$) ولا بد أن تكون بوحدة $\\text{m/s}$."
+        },
+        {
+          "formula": "$$W_{\\text{net}} = W_{\\text{tot}} = \\Delta K = K_f - K_i = \\frac{1}{2} m v_f^2 - \\frac{1}{2} m v_i^2$$",
+          "meaning": "مبرهنة الشغل والطاقة: الترتيب دائمًا النهائي ناقص الابتدائي ($v_f^2 - v_i^2$)."
+        }
+      ],
+      "doctorTrap": "فخ سرعة السيارات في أسئلة السنوات: تُعطى السرعة بـ $\\text{km/hr}$ (مثل $95\\text{ km/hr}$). يجب قسمتها على $3.6$ أولًا قبل التربيع! وإذا طُلب الشغل اللازم لإيقاف السيارة (to stop) فإن $v_f = 0$ وبالتالي الناتج **سالب** دائمًا.",
+      "workedMiniExample": {
+        "promptEn": "Find the net work required to accelerate a $2.0\\text{ kg}$ object from $v_i = 4.0\\text{ m/s}$ to $v_f = 10.0\\text{ m/s}$.",
+        "stepsAr": "نستخدم مبرهنة الشغل والطاقة:\n$$W_{\\text{net}} = \\frac{1}{2}m(v_f^2 - v_i^2) = \\frac{1}{2}(2.0)(10^2 - 4^2) = 1.0 \\times (100 - 16) = 84\\text{ J}$$"
+      },
+      "keywords": ["kinetic energy", "net work", "from rest", "stop"],
+      "relatedBankTags": ["ch6_work_ke", "ch6_past_car_stop"]
+    },
+    {
+      "id": "ch6_s5",
+      "titleAr": "مبرهنة الشغل والطاقة مع وجود الاحتكاك على منحدر",
+      "titleEn": "Work-Energy Theorem with Friction on a Ramp",
+      "intuition": "ماذا لو انزلق جسم على منحدر **خشن** (يوجد احتكاك)؟ هنا لا تُحفظ الطاقة الميكانيكية، لكن مبرهنة الشغل والطاقة ما زالت تعمل بقوة! كل ما عليك فعله هو جمع شغل القوى الثلاث: شغل القوة العمودية $W_N = 0$، شغل الجاذبية $W_g = +mgh$ (لأنه نزل)، وشغل الاحتكاك السالب $W_f$، ثم تساوي المجموع بـ $\\Delta K$.",
+      "imagePath": "./assets/images/ch6/ch6_p09_ramp_friction_ke.png",
+      "formulaBoard": [
+        {
+          "formula": "$$W_{\\text{tot}} = W_{\\text{friction}} + W_N + W_{mg} = \\Delta K$$",
+          "meaning": "دائمًا $W_N = 0$ لأن القوة العمودية عمودية على المنحدر، و$W_{\\text{friction}}$ سالب دائمًا."
+        }
+      ],
+      "doctorTrap": "لا تحاول استخدام حفظ الطاقة $E_f = E_i$ إذا أعطاك السؤال شغل احتكاك $W_f$ أو معامل احتكاك $\\mu_k$! وجود الاحتكاك يعني وجود قوة غير محافظة تسرق جزءًا من الطاقة.",
+      "workedMiniExample": {
+        "promptEn": "A $2.0\\text{ kg}$ block slides from rest down a $2.0\\text{ m}$ high ramp ($g = 10\\text{ m/s}^2$). If friction does $W_f = -15\\text{ J}$ of work, find the speed at the bottom.",
+        "stepsAr": "1) شغل الجاذبية عند النزول: $W_g = -2.0(10)(0 - 2.0) = +40\\text{ J}$.\n2) الشغل الكلي: $W_{\\text{tot}} = 40 + (-15) + 0 = 25\\text{ J}$.\n3) نساوي بـ $\\Delta K$ مع $v_i = 0$: $$25 = \\frac{1}{2}(2.0)v_f^2 \\implies v_f = \\sqrt{25} = 5.0\\text{ m/s}$$"
+      },
+      "keywords": ["from rest", "net work", "kinetic energy"],
+      "relatedBankTags": ["ch6_ramp_friction"],
+      "checkQuestionId": "lesson_ch6_check_03"
+    },
+    {
+      "id": "ch6_s6",
+      "titleAr": "القوى المحافظة وحفظ الطاقة الميكانيكية ($E_f = E_i$)",
+      "titleEn": "Conservative Forces & Conservation of Mechanical Energy",
+      "intuition": "القوة المحافظة (conservative force) مثل الجاذبية تحفظ طاقتك مثل «حصّالة أمينة»: كلما نزل الجسم قلّت طاقة وضعه وزادت طاقة حركته بنفس المقدار بالضبط، دون ضياع جول واحد — بشرط أن يكون السطح أملس (smooth / frictionless) بدون احتكاك!",
+      "imagePath": "./assets/images/ch6/ch6_p11_dropped_building.png",
+      "formulaBoard": [
+        {
+          "formula": "$$E = U + K = mgy + \\frac{1}{2}mv^2$$",
+          "meaning": "الطاقة الميكانيكية الكلية هي مجموع طاقة الوضع وطاقة الحركة."
+        },
+        {
+          "formula": "$$U_f + K_f = U_i + K_i \\implies mgy_f + \\frac{1}{2}mv_f^2 = mgy_i + \\frac{1}{2}mv_i^2$$",
+          "meaning": "تُستخدم فقط عندما تكون القوى المؤثرة محافظة (لا احتكاك $f_k = 0$). ويمكن اختصار الكتلة $m$ من جميع الحدود!"
+        }
+      ],
+      "doctorTrap": "سؤال السنوات (صفحة 8: المتزلج عند النقطة A بطاقة حركية $8000\\text{ J}$): هنا أعطاك $K_i = 8000\\text{ J}$ جاهزة بدل السرعة! وعند أقصى ارتفاع (maximum height) تكون $v_f = 0$ إذن $mgh = K_i$ مباشرة، فتحسب $h = K_i / (mg)$ في خطوة واحدة!",
+      "workedMiniExample": {
+        "promptEn": "An object is dropped from rest from a height of $6.0\\text{ m}$. Find its speed when it reaches $1.0\\text{ m}$ above the ground ($g = 10\\text{ m/s}^2$).",
+        "stepsAr": "نختصر الكتلة $m$ من معادلة حفظ الطاقة مع $v_i = 0$:\n$gy_f + \\frac{1}{2}v_f^2 = gy_i \\implies \\frac{1}{2}v_f^2 = g(y_i - y_f) = 10(6.0 - 1.0) = 50$.\nإذن: $$v_f = \\sqrt{100} = 10.0\\text{ m/s}$$"
+      },
+      "keywords": ["conservative force", "frictionless", "smooth", "maximum height", "from rest"],
+      "relatedBankTags": ["ch6_conservation_energy", "ch6_past_ski"]
+    },
+    {
+      "id": "ch6_s7",
+      "titleAr": "البندول البسيط (حفظ الطاقة دون احتكاك)",
+      "titleEn": "The Simple Pendulum",
+      "intuition": "في البندول البسيط (simple pendulum)، قد تقلق من قوة الشد $T$ في الخيط، لكن الشد دائمًا عمودي على قوس الحركة الدائري، لذلك شغله يساوي صفرًا طوال الوقت! فتبقى الجاذبية وحدها تبذل شغلًا وتنطبق معادلة حفظ الطاقة الميكانيكية تمامًا.",
+      "imagePath": "./assets/images/ch6/ch6_p12_simple_pendulum.png",
+      "formulaBoard": [
+        {
+          "formula": "$$\\frac{1}{2}m v_f^2 = m g y_i \\implies v_f = \\sqrt{2 g y_i}$$",
+          "meaning": "سرعة الكرة عند أخفض نقطة (lowest point حيث $y_f = 0$) عند إفلاتها من السكون ($v_i = 0$) من ارتفاع رأسي $y_i$ فوق أخفض نقطة."
+        }
+      ],
+      "doctorTrap": "سرعة البندول عند أخفض نقطة لا تعتمد على كتلته $m$! إذا ضاعف الدكتور كتلة البندول من $2\\text{ kg}$ إلى $4\\text{ kg}$ مع نفس الارتفاع $y_i$ فإن السرعة عند أخفض نقطة تبقى كما هي بالضبط.",
+      "workedMiniExample": {
+        "promptEn": "A simple pendulum bob is released from rest from a height of $0.80\\text{ m}$ above its lowest point ($g = 10\\text{ m/s}^2$). Find its speed at the lowest point.",
+        "stepsAr": "باستخدام حفظ الطاقة واختصار الكتلة:\n$$v_f = \\sqrt{2 g y_i} = \\sqrt{2 \\times 10 \\times 0.80} = \\sqrt{16} = 4.0\\text{ m/s}$$"
+      },
+      "keywords": ["from rest", "frictionless"],
+      "relatedBankTags": ["ch6_pendulum"]
+    },
+    {
+      "id": "ch6_s8",
+      "titleAr": "القدرة المتوسطة والوحدات ($\\text{W}$ و $\\text{hp}$)",
+      "titleEn": "Average Power, Watt & Horsepower",
+      "intuition": "تخيّل شخصين بنفس الوزن يصعدان نفس الدرج؛ الأول يصعده في 4 ثوانٍ والثاني في 20 ثانية. كلاهما بذل نفس الشغل بالضبط ($W = mgh$)، لكن الأول بذله أسرع بـ 5 مرات، أي أن قدرته (power) أكبر بـ 5 مرات! القدرة إذن هي «سرعة بذل الشغل».",
+      "imagePath": "./assets/images/ch6/ch6_p14_power_stairs.png",
+      "formulaBoard": [
+        {
+          "formula": "$$P_{\\text{avg}} = \\frac{W}{\\Delta t} = \\frac{E}{\\Delta t} = |\\vec{F}|\\,|\\vec{v}_{\\text{avg}}|\\cos\\theta$$",
+          "meaning": "القدرة المتوسطة بوحدة الواط ($1\\text{ W} = 1\\text{ J/s}$)، وتُقاس أيضًا بالحصان الميكانيكي حيث $1\\text{ hp} = 746\\text{ W}$."
+        }
+      ],
+      "doctorTrap": "فخان شائعان جدًا في القدرة: (1) إعطاء الزمن بالدقائق (`min`) فيجب ضربه في $60$ لتحويله إلى ثوانٍ؛ (2) الخلط بين تحويل $\\text{W} \\to \\text{hp}$ (نقسم على $746$) وتحويل $\\text{hp} \\to \\text{W}$ (نضرب في $746$).",
+      "workedMiniExample": {
+        "promptEn": "A $70\\text{ kg}$ person runs up stairs of vertical height $6.0\\text{ m}$ in $5.0\\text{ s}$ ($g = 10\\text{ m/s}^2$). Find the average power in watts and horsepower.",
+        "stepsAr": "1) الشغل اللازم لصعود الدرج: $W = mgh = 70 \\times 10 \\times 6.0 = 4200\\text{ J}$.\n2) القدرة بالواط: $$P = \\frac{4200}{5.0} = 840\\text{ W}$$\n3) بالحصان: $$P_{\\text{hp}} = \\frac{840}{746} \\approx 1.13\\text{ hp}$$"
+      },
+      "keywords": ["average power", "work done"],
+      "relatedBankTags": ["ch6_power"],
+      "checkQuestionId": "lesson_ch6_check_04"
+    }
+  ],
+  "checkQuestions": [
+    {
+      "id": "lesson_ch6_check_01",
+      "chapter": "ch6",
+      "source": "lesson_check",
+      "isNumerical": false,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch6",
+      "stem": "A $400\\text{ N}$ crate is pulled $12\\text{ m}$ across a rough horizontal floor at constant velocity by a horizontal force of $90\\text{ N}$. What is the net work done on the crate during this process?",
+      "options": [
+        "$0\\text{ J}$",
+        "$1080\\text{ J}$",
+        "$3720\\text{ J}$",
+        "$4800\\text{ J}$"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "كلمة السر في السؤال هي (constant velocity = سرعة ثابتة)! عندما تكون السرعة ثابتة فإن التسارع يساوي صفرًا ($a = 0$)، وبالتالي القوة المحصلة تساوي صفرًا ($F_{\\text{net}} = 0$) والتغير في الطاقة الحركية يساوي صفرًا ($\\Delta K = 0$). لذلك فإن الشغل المحصّل (net work) يساوي صفرًا فورًا دون الحاجة لأي ضرب: $$W_{\\text{net}} = F_{\\text{net}} \\Delta x = 0\\text{ J}$$",
+      "whyWrong": {
+        "1": "هذا هو شغل قوة السحب وحدها ($90 \\times 12 = 1080\\text{ J}$)، لكن الاحتكاك يبذل $-1080\\text{ J}$ فيلغيان بعضهما في الشغل المحصّل.",
+        "2": "هذا ناتج طرح غير فيزيائي بين الوزن وقوة السحب، بينما الوزن عمودي على الإزاحة وشغله صفر.",
+        "3": "هذا ناتج ضرب الوزن في المسافة الأفقية ($400 \\times 12$) وهو خطأ لأن الوزن عمودي على الإزاحة ($\\cos 90^\\circ = 0$)."
+      }
+    },
+    {
+      "id": "lesson_ch6_check_02",
+      "chapter": "ch6",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "gValue": 10,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch6",
+      "stem": "A $2.5\\text{ kg}$ block is pushed $6.0\\text{ m}$ up a $30^\\circ$ inclined plane. What is the work done by the gravitational force on the block? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$-150.0\\text{ J}$",
+        "$-75.0\\text{ J}$",
+        "$+75.0\\text{ J}$",
+        "$+150.0\\text{ J}$"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "لإيجاد شغل الجاذبية نحتاج الارتفاع الرأسي الذي صعده الجسم فقط (وليس المسافة المائلة $6.0\\text{ m}$). نحسب الارتفاع النهائي من المثلث القائم: $y_f = 6.0 \\sin 30^\\circ = 6.0 \\times 0.5 = 3.0\\text{ m}$ بينما $y_i = 0$. الآن نطبق قانون شغل الجاذبية: $$W_g = -mg(y_f - y_i) = -2.5 \\times 10 \\times (3.0 - 0) = -75.0\\text{ J}$$ الإشارة السالبة منطقية جدًا لأن الجسم يصعد عكس الجاذبية.",
+      "whyWrong": {
+        "0": "هنا تم ضرب الوزن في طول المنحدر كاملًا ($6.0\\text{ m}$) دون أخذ الارتفاع الرأسي $6.0\\sin 30^\\circ = 3.0\\text{ m}$.",
+        "2": "المقدار صحيح لكن الإشارة موجبة بالخطأ؛ لأن الجسم يصعد للأعلى (up) فشغل الجاذبية يجب أن يكون سالبًا.",
+        "3": "هنا خطآن معًا: تجاهل $\\sin 30^\\circ$ وإشارة موجبة خاطئة أثناء الصعود."
+      }
+    },
+    {
+      "id": "lesson_ch6_check_03",
+      "chapter": "ch6",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch6",
+      "stem": "How much net work must be done to stop an $800\\text{ kg}$ car traveling at $72\\text{ km/h}$?",
+      "options": [
+        "$-1.60 \\times 10^5\\text{ J}$",
+        "$+1.60 \\times 10^5\\text{ J}$",
+        "$-3.20 \\times 10^5\\text{ J}$",
+        "$-2.07 \\times 10^6\\text{ J}$"
+      ],
+      "correctIndex": 0,
+      "explanationAr": "الخطوة الأولى الإلزامية هي تحويل السرعة من $\\text{km/h}$ إلى $\\text{m/s}$ بالقسمة على $3.6$: $v_i = 72 / 3.6 = 20.0\\text{ m/s}$. ولأن السيارة تتوقف (stop) فإن $v_f = 0$. نطبق مبرهنة الشغل والطاقة: $$W_{\\text{net}} = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2 = 0 - \\frac{1}{2}(800)(20.0)^2 = -160000\\text{ J} = -1.60 \\times 10^5\\text{ J}$$",
+      "whyWrong": {
+        "1": "إشارة موجبة خاطئة؛ لإيقاف جسم متحرك يجب بذل شغل سالب ينتزع منه طاقته الحركية.",
+        "2": "هذا ناتج $-m v_i^2 = -3.20 \\times 10^5\\text{ J}$ مع نسيان عامل $\\frac{1}{2}$ في قانون الطاقة الحركية.",
+        "3": "هذا ناتج تربيع $72\\text{ km/h}$ مباشرة دون تحويلها إلى $\\text{m/s}$ بالقسمة على $3.6$!"
+      }
+    },
+    {
+      "id": "lesson_ch6_check_04",
+      "chapter": "ch6",
+      "source": "lesson_check",
+      "isNumerical": true,
+      "gValue": 10,
+      "verifiedByPython": true,
+      "pythonCheckRef": "scripts/math_checks/verify_phase4a.py::verify_ch6",
+      "stem": "An electric motor lifts a $120\\text{ kg}$ load vertically through a distance of $15\\text{ m}$ at constant speed in $0.50\\text{ min}$. What is the average power delivered by the motor? ($g = 10\\text{ m/s}^2$)",
+      "options": [
+        "$60\\text{ W}$",
+        "$600\\text{ W}$",
+        "$3600\\text{ W}$",
+        "$36000\\text{ W}$"
+      ],
+      "correctIndex": 1,
+      "explanationAr": "ننتبه أولًا لفخ وحدة الزمن: $\\Delta t = 0.50\\text{ min} = 0.50 \\times 60 = 30\\text{ s}$. ولأن الرفع بسرعة ثابتة (constant speed) فإن قوة المحرك تساوي الوزن $F = mg = 120 \\times 10 = 1200\\text{ N}$. إذن الشغل المبذول $W = F h = 1200 \\times 15 = 18000\\text{ J}$. وأخيرًا القدرة المتوسطة: $$P_{\\text{avg}} = \\frac{W}{\\Delta t} = \\frac{18000}{30} = 600\\text{ W}$$",
+      "whyWrong": {
+        "0": "هذا ناتج نسيان ضرب الكتلة في $g = 10\\text{ m/s}^2$ عند حساب الشغل ($120 \\times 15 / 30 = 60$).",
+        "2": "ينتج هذا الرقم عند خطأ في التحويل أو القسمة على $5$ ثوانٍ بدل $30$ ثانية.",
+        "3": "هذا ناتج القسمة على $0.50\\text{ min}$ مباشرة دون تحويل الدقائق إلى ثوانٍ ($18000 / 0.50 = 36000$)!"
+      }
+    }
+  ]
+}

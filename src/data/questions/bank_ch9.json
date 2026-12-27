@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "bank_ch9_01",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A block of mass $M = 5.0\\text{ kg}$ and another block of mass $m = 2.0\\text{ kg}$ are balanced on a massless horizontal beam as shown. What is the distance ratio $b/a$?",
+    "options": [
+      "$2.50$",
+      "$0.40$",
+      "$3.00$",
+      "$3.50$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 165\" width=\"380\" height=\"165\"><rect width=\"380\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"50\" y=\"96\" width=\"280\" height=\"10\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"148.0,106 134.0,128 162.0,128\" fill=\"#111827\"/><circle cx=\"68\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">M = 5.0 kg</text><circle cx=\"312\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"312\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">m = 2.0 kg</text><line x1=\"68\" y1=\"138\" x2=\"148.0\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"108.0\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">a</text><line x1=\"148.0\" y1=\"138\" x2=\"312\" y2=\"138\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">b</text></svg>",
+    "keywords": [
+      "balanced",
+      "ratio",
+      "static equilibrium"
+    ],
+    "explanation": "من شرط الاتزان الدوراني حول نقطة الارتكاز تتساوى العزوم:\n$$M g a = m g b \\implies M a = m b \\implies \\frac{b}{a} = \\frac{M}{m} = \\frac{5.0}{2.0} = 2.50$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ! هذه هي النسبة المقلوبة $a/b = m/M$ وليست $b/a = M/m$.",
+      "طرحت الكتلتين خطأً بدل قسمتهما حسب قانون العزم $Ma = mb$.",
+      "قيمة متوسطة خاطئة لا تحقق اتزان العزوم."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_02",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A ball of mass $M = 4.5\\text{ kg}$ and another ball of mass $m = 1.5\\text{ kg}$ are balanced on a negligible-mass plank as shown. What is the ratio $a/b$?",
+    "options": [
+      "$3.00$",
+      "$0.33$",
+      "$6.00$",
+      "$0.50$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 165\" width=\"380\" height=\"165\"><rect width=\"380\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"50\" y=\"96\" width=\"280\" height=\"10\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"139.6,106 125.6,128 153.6,128\" fill=\"#111827\"/><circle cx=\"68\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">M = 4.5 kg</text><circle cx=\"312\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"312\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">m = 1.5 kg</text><line x1=\"68\" y1=\"138\" x2=\"139.6\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"103.8\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">a</text><line x1=\"139.6\" y1=\"138\" x2=\"312\" y2=\"138\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"225.8\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">b</text></svg>",
+    "keywords": [
+      "balanced",
+      "ratio",
+      "static equilibrium"
+    ],
+    "explanation": "للاتزان السكوني: $M a = m b$. وبما أن المطلوب $a/b$:\n$$\\frac{a}{b} = \\frac{m}{M} = \\frac{1.5}{4.5} = 0.33$$",
+    "whyWrong": [
+      "فخ! السؤال يطلب $a/b$ وليس $b/a$؛ الكتلة الأكبر تحتاج ذراعاً أقصر!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "جمعت الكتلتين بدل إيجاد النسبة $a/b = m/M$.",
+      "قيمة عشوائية لا تحقق $4.5 a = 1.5 b$."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_03",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Two weights $W_1 = 180\\text{ N}$ (left) and $W_2 = 120\\text{ N}$ (right) sit at opposite ends of a massless $2.5\\text{ m}$ seesaw as shown. How far from the left weight ($a$) must the pivot be placed for balance?",
+    "options": [
+      "$1.50\\text{ m}$",
+      "$1.25\\text{ m}$",
+      "$1.00\\text{ m}$",
+      "$0.83\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 165\" width=\"380\" height=\"165\"><rect width=\"380\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"50\" y=\"96\" width=\"280\" height=\"10\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"162.0,106 148.0,128 176.0,128\" fill=\"#111827\"/><circle cx=\"68\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">W1 = 180 N</text><circle cx=\"312\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"312\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">W2 = 120 N</text><line x1=\"68\" y1=\"138\" x2=\"162.0\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"115.0\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">a = ?</text><line x1=\"162.0\" y1=\"138\" x2=\"312\" y2=\"138\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"237.0\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">b = 2.5 - a</text></svg>",
+    "keywords": [
+      "seesaw",
+      "balanced",
+      "pivot"
+    ],
+    "explanation": "بما أن طول اللوح الكلي $a + b = 2.5\\text{ m}$ فإن $b = 2.5 - a$. من توازن العزوم:\n$$180 a = 120 (2.5 - a) \\implies 300 a = 300 \\implies a = 1.00\\text{ m}$$",
+    "whyWrong": [
+      "فخ! هذه المسافة $b$ (للوزن الأخف $120\\text{ N}$) وليست المسافة $a$ للوزن $180\\text{ N}$.",
+      "منتصف اللوح يناسب فقط الأوزان المتساوية، وليس $180\\text{ N}$ و $120\\text{ N}$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "ناتج قسمة خاطئة لا تحقق $180 a = 120(2.5 - a)$."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_04",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $3.0\\text{ m}$ plank of mass $M = 12.0\\text{ kg}$ is pivoted at $x = 1.0\\text{ m}$ from its left end as shown. What mass $m$ must be placed at the left end ($x = 0$) to balance the plank horizontally?",
+    "options": [
+      "$12.00\\text{ kg}$",
+      "$18.00\\text{ kg}$",
+      "$24.00\\text{ kg}$",
+      "$6.00\\text{ kg}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"154.0,114 144.0,130 164.0,130\" fill=\"#111827\"/><text x=\"154.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (1.0 m)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0 m</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">m = ?</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">1.5 m</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">M=12 kg</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 3.0 m plank</text></svg>",
+    "keywords": [
+      "uniform",
+      "center of gravity",
+      "balanced"
+    ],
+    "explanation": "1) وزن اللوح المنتظم يؤثر في منتصفه عند $x = 1.5\\text{ m}$، أي على بُعد $1.5 - 1.0 = 0.5\\text{ m}$ يمين نقطة الارتكاز.\n2) الكتلة $m$ تبعد $1.0\\text{ m}$ يسار الارتكاز:\n$$m g (1.0) = (12.0) g (0.5) \\implies m = 6.00\\text{ kg}$$",
+    "whyWrong": [
+      "فخ! وضعت كتلة مساوية لكتلة اللوح وكأن مركز اللوح يبعد نفس المسافة عن الارتكاز.",
+      "خطأ في تحديد بُعد مركز ثقل اللوح ($1.5\\text{ m}$) عن محور الارتكاز ($1.0\\text{ m}$).",
+      "عكست نسبة الأذرع ($12 \\times 1.0 / 0.5$).",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_05",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $100\\text{ cm}$ meter stick of mass $0.40\\text{ kg}$ is pivoted at the $40\\text{ cm}$ mark as shown. A $0.60\\text{ kg}$ mass hangs at $10\\text{ cm}$. At what mark $x$ must a $0.80\\text{ kg}$ mass hang to keep the stick balanced?",
+    "options": [
+      "$57.5\\text{ cm}$",
+      "$62.5\\text{ cm}$",
+      "$17.5\\text{ cm}$",
+      "$67.5\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"176.4,114 166.4,130 186.4,130\" fill=\"#111827\"/><text x=\"176.4\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (40 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">0.60kg</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">50cm</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">0.40kg</text><circle cx=\"235.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"235.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">x=?</text><line x1=\"235.2\" y1=\"114\" x2=\"235.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"235.2,170 229.7,158 240.7,158\" fill=\"#0284C7\"/><text x=\"235.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">0.80kg</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 100 cm meter stick</text></svg>",
+    "keywords": [
+      "uniform",
+      "balanced",
+      "pivot",
+      "meter stick"
+    ],
+    "explanation": "1) عزم اليسار (عكس العقارب): $0.60 \\times (40 - 10) = 18.0$.\n2) وزن المسطرة ($0.40\\text{ kg}$) يؤثر عند $50\\text{ cm}$ يمين الارتكاز ($r = 10\\text{ cm}$) فيعطي عزماً مع العقارب $0.40 \\times 10 = 4.0$.\n3) للاتزان: $0.80 (x - 40) + 4.0 = 18.0 \\implies x - 40 = 17.5\\text{ cm} \\implies x = 57.5\\text{ cm}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ التكنو! أهملتَ وزن المسطرة المنتظمة نفسها ($0.40\\text{ kg}$ عند علامة $50\\text{ cm}$)!",
+      "فخ! هذه المسافة من الارتكاز ($17.5\\text{ cm}$) وليست العلامة على المسطرة ($40 + 17.5 = 57.5\\text{ cm}$).",
+      "جمعت عزم وزن المسطرة مع جهة اليسار بدل طرحه لأنه يقع يمين الارتكاز!"
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_06",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A uniform $4.0\\text{ m}$ seesaw of mass $20\\text{ kg}$ is pivoted at its center as shown. A $32\\text{ kg}$ child sits $1.5\\text{ m}$ to the left of the pivot. How far to the right of the pivot must a $24\\text{ kg}$ child sit for balance?",
+    "options": [
+      "$1.12\\text{ m}$",
+      "$2.00\\text{ m}$",
+      "$3.67\\text{ m}$",
+      "$1.50\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 165\" width=\"380\" height=\"165\"><rect width=\"380\" height=\"165\" fill=\"#FFFFFF\"/><rect x=\"50\" y=\"96\" width=\"280\" height=\"10\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"173.2,106 159.2,128 187.2,128\" fill=\"#111827\"/><circle cx=\"68\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"68\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">32 kg</text><circle cx=\"312\" cy=\"82\" r=\"14\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"312\" y=\"62\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">24 kg</text><line x1=\"68\" y1=\"138\" x2=\"173.2\" y2=\"138\" stroke=\"#475569\" stroke-width=\"1.5\"/><text x=\"120.6\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">1.5 m</text><line x1=\"173.2\" y1=\"138\" x2=\"312\" y2=\"138\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"242.6\" y=\"154\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">b = ?</text></svg>",
+    "keywords": [
+      "seesaw",
+      "balanced",
+      "center of gravity"
+    ],
+    "explanation": "بما أن الارتكاز في منتصف اللوح المنتظم تماماً، فإن وزن اللوح ($20\\text{ kg}$) يمر بمحور الدوران وعزمه صفر!\n$$32 \\times 1.5 = 24 \\times b \\implies b = \\frac{48}{24} = 2.00\\text{ m}$$",
+    "whyWrong": [
+      "فخ! عكست الكتلتين؛ الطفل الأخف يجب أن يجلس أبعد عن المنتصف.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "أخطأت بإضافة وزن اللوح رغم أن نقطة الارتكاز في منتصفه تماماً ($r_{\\text{board}} = 0$)!",
+      "التماثل في المسافة يتحقق فقط إذا تساوت الكتلتان."
+    ],
+    "lessonSlideRef": "ch9_s2",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_07",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Three forces act on a massless $100\\text{ cm}$ rod balanced on a pivot at the $50\\text{ cm}$ mark as shown: $F_1 = 20\\text{ N}$ (down at $10\\text{ cm}$), $F_2 = 10\\text{ N}$ (down at $80\\text{ cm}$), and $F3$ (down at $70\\text{ cm}$). Find $F3$.",
+    "options": [
+      "$55.0\\text{ N}$",
+      "$50.0\\text{ N}$",
+      "$25.0\\text{ N}$",
+      "$12.5\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (50 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=20N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">80cm</text><line x1=\"310.8\" y1=\"114\" x2=\"310.8\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,170 305.3,158 316.3,158\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=10N</text><circle cx=\"277.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"277.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">70cm</text><line x1=\"277.2\" y1=\"114\" x2=\"277.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"277.2,170 271.7,158 282.7,158\" fill=\"#0284C7\"/><text x=\"277.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Balanced massless 100 cm rod</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "balanced",
+      "pivot",
+      "net torque"
+    ],
+    "explanation": "لأن القضيب متزن دورانياً، فإن مجموع العزوم حول نقطة الارتكاز ($50\\text{ cm}$) يساوي صفراً:\n$$\\sum \\tau = (+8.00) + (-3.00) + (-0.20)F3 = 0 \\implies F3 = 25.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! أخطأت في تحديد اتجاه عزم إحدى القوتين حول نقطة الارتكاز.",
+      "خطأ في بُعد القوة عن نقطة الارتكاز (مثال: مضاعفة الذراع أو قسمتها خطأً).",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة غير صحيحة لا تحقق شرط $\\sum \\tau = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_08",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Three forces act on a massless $100\\text{ cm}$ rod balanced on a pivot at the $50\\text{ cm}$ mark as shown: $F_1 = 30\\text{ N}$ (down at $20\\text{ cm}$), $F_2 = 15\\text{ N}$ (up at $90\\text{ cm}$), and $F3$ (down at $80\\text{ cm}$). Find $F3$.",
+    "options": [
+      "$10.0\\text{ N}$",
+      "$100.0\\text{ N}$",
+      "$25.0\\text{ N}$",
+      "$50.0\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (50 cm)</text><circle cx=\"109.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"109.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">20cm</text><line x1=\"109.2\" y1=\"114\" x2=\"109.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"109.2,170 103.7,158 114.7,158\" fill=\"#0284C7\"/><text x=\"109.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=30N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"102\" x2=\"344.4\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,46 338.9,58 349.9,58\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=15N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">80cm</text><line x1=\"310.8\" y1=\"114\" x2=\"310.8\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,170 305.3,158 316.3,158\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Balanced massless 100 cm rod</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "balanced",
+      "pivot",
+      "net torque"
+    ],
+    "explanation": "لأن القضيب متزن دورانياً، فإن مجموع العزوم حول نقطة الارتكاز ($50\\text{ cm}$) يساوي صفراً:\n$$\\sum \\tau = (+9.00) + (+6.00) + (-0.30)F3 = 0 \\implies F3 = 50.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! أخطأت في تحديد اتجاه عزم إحدى القوتين حول نقطة الارتكاز.",
+      "خطأ في بُعد القوة عن نقطة الارتكاز (مثال: مضاعفة الذراع أو قسمتها خطأً).",
+      "قيمة غير صحيحة لا تحقق شرط $\\sum \\tau = 0$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_09",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Three forces act on a massless $100\\text{ cm}$ rod balanced on a pivot at the $40\\text{ cm}$ mark as shown: $F_1 = 40\\text{ N}$ (down at $10\\text{ cm}$), $F_2 = 10\\text{ N}$ (down at $70\\text{ cm}$), and $F3$ (down at $90\\text{ cm}$). Find $F3$.",
+    "options": [
+      "$18.0\\text{ N}$",
+      "$30.0\\text{ N}$",
+      "$36.0\\text{ N}$",
+      "$9.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"176.4,114 166.4,130 186.4,130\" fill=\"#111827\"/><text x=\"176.4\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (40 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=40N</text><circle cx=\"277.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"277.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">70cm</text><line x1=\"277.2\" y1=\"114\" x2=\"277.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"277.2,170 271.7,158 282.7,158\" fill=\"#0284C7\"/><text x=\"277.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=10N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F3=?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Balanced massless 100 cm rod</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "balanced",
+      "pivot",
+      "net torque"
+    ],
+    "explanation": "لأن القضيب متزن دورانياً، فإن مجموع العزوم حول نقطة الارتكاز ($40\\text{ cm}$) يساوي صفراً:\n$$\\sum \\tau = (+12.00) + (-3.00) + (-0.50)F3 = 0 \\implies F3 = 18.0\\text{ N}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ الإشارة! أخطأت في تحديد اتجاه عزم إحدى القوتين حول نقطة الارتكاز.",
+      "خطأ في بُعد القوة عن نقطة الارتكاز (مثال: مضاعفة الذراع أو قسمتها خطأً).",
+      "قيمة غير صحيحة لا تحقق شرط $\\sum \\tau = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_10",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "Three forces act on a massless $100\\text{ cm}$ rod balanced on a pivot at the $60\\text{ cm}$ mark as shown: $F_1 = 12\\text{ N}$ (down at $10\\text{ cm}$), $F_2 = 40\\text{ N}$ (down at $90\\text{ cm}$), and $F2$ (down at $20\\text{ cm}$). Find $F2$.",
+    "options": [
+      "$45.0\\text{ N}$",
+      "$15.0\\text{ N}$",
+      "$30.0\\text{ N}$",
+      "$7.5\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"243.6,114 233.6,130 253.6,130\" fill=\"#111827\"/><text x=\"243.6\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (60 cm)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F1=12N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=40N</text><circle cx=\"109.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"109.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">20cm</text><line x1=\"109.2\" y1=\"114\" x2=\"109.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"109.2,170 103.7,158 114.7,158\" fill=\"#0284C7\"/><text x=\"109.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">F2=?</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Balanced massless 100 cm rod</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "balanced",
+      "pivot",
+      "net torque"
+    ],
+    "explanation": "لأن القضيب متزن دورانياً، فإن مجموع العزوم حول نقطة الارتكاز ($60\\text{ cm}$) يساوي صفراً:\n$$\\sum \\tau = (+6.00) + (-12.00) + (+0.40)F2 = 0 \\implies F2 = 15.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! أخطأت في تحديد اتجاه عزم إحدى القوتين حول نقطة الارتكاز.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "خطأ في بُعد القوة عن نقطة الارتكاز (مثال: مضاعفة الذراع أو قسمتها خطأً).",
+      "قيمة غير صحيحة لا تحقق شرط $\\sum \\tau = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_11",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is in static equilibrium on a pivot at the $50\\text{ cm}$ mark under forces: $25\\text{ N}$ downward at $10\\text{ cm}$, $15\\text{ N}$ downward at $50\\text{ cm}$, $35\\text{ N}$ downward at $90\\text{ cm}$ as shown. What is the upward normal force $N$ exerted by the pivot?",
+    "options": [
+      "$60.0\\text{ N}$",
+      "$55.0\\text{ N}$",
+      "$75.0\\text{ N}$",
+      "$112.5\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"210.0,114 200.0,130 220.0,130\" fill=\"#111827\"/><text x=\"210.0\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (50 cm, N=?)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">25N</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">50cm</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">15N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"114\" x2=\"344.4\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,170 338.9,158 349.9,158\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">35N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "normal force",
+      "pivot"
+    ],
+    "explanation": "من شرط الاتزان الانتقالي $\\sum F_y = 0$ (مجموع القوى للأعلى يساوي مجموع القوى للأسفل، مع دخول كل القوى الرأسية حتى التي تمر بالارتكاز):\n$$N + 0 = 75 \\implies N = 75.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ! أهملت إحدى القوى لأنها تؤثر عند الارتكاز، بينما هي تدخل في $\\sum F_y = 0$!",
+      "خطأ في تعويض الكتلة أو جمع القوى الرأسية.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة غير صحيحة لا تحقق شرط الاتزان الانتقالي $\\sum F_y = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_12",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A massless $100\\text{ cm}$ rod is in static equilibrium on a pivot at the $40\\text{ cm}$ mark under forces: $40\\text{ N}$ downward at $0\\text{ cm}$, $15\\text{ N}$ upward at $70\\text{ cm}$, $55\\text{ N}$ downward at $100\\text{ cm}$ as shown. What is the upward normal force $N$ exerted by the pivot?",
+    "options": [
+      "$110.0\\text{ N}$",
+      "$90.0\\text{ N}$",
+      "$120.0\\text{ N}$",
+      "$80.0\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"176.4,114 166.4,130 186.4,130\" fill=\"#111827\"/><text x=\"176.4\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (40 cm, N=?)</text><circle cx=\"42.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"42.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">0cm</text><line x1=\"42.0\" y1=\"114\" x2=\"42.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"42.0,170 36.5,158 47.5,158\" fill=\"#0284C7\"/><text x=\"42.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">40N</text><circle cx=\"277.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"277.2\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">70cm</text><line x1=\"277.2\" y1=\"102\" x2=\"277.2\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"277.2,46 271.7,58 282.7,58\" fill=\"#0284C7\"/><text x=\"277.2\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">15N</text><circle cx=\"378.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"378.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">100cm</text><line x1=\"378.0\" y1=\"114\" x2=\"378.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"378.0,170 372.5,158 383.5,158\" fill=\"#0284C7\"/><text x=\"378.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">55N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Massless 100 cm rod</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "normal force",
+      "pivot"
+    ],
+    "explanation": "من شرط الاتزان الانتقالي $\\sum F_y = 0$ (مجموع القوى للأعلى يساوي مجموع القوى للأسفل، مع دخول كل القوى الرأسية حتى التي تمر بالارتكاز):\n$$N + 15 = 95 \\implies N = 80.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ الإشارة! جمعت القوة المتجهة للأعلى مع القوى المتجهة للأسفل بدل طرحها!",
+      "خطأ في تعويض الكتلة أو جمع القوى الرأسية.",
+      "قيمة غير صحيحة لا تحقق شرط الاتزان الانتقالي $\\sum F_y = 0$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_13",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $100\\text{ cm}$ rod of mass $m = 4\\text{ kg}$ is in static equilibrium on a pivot at the $30\\text{ cm}$ mark under external forces: $30\\text{ N}$ downward at $10\\text{ cm}$, $20\\text{ N}$ downward at $80\\text{ cm}$ as shown. Find the upward normal force $N$ exerted by the pivot. ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$90.0\\text{ N}$",
+      "$50.0\\text{ N}$",
+      "$94.0\\text{ N}$",
+      "$40.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"142.8,114 132.8,130 152.8,130\" fill=\"#111827\"/><text x=\"142.8\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (30 cm, N=?)</text><circle cx=\"75.6\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"75.6\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">10cm</text><line x1=\"75.6\" y1=\"114\" x2=\"75.6\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"75.6,170 70.1,158 81.1,158\" fill=\"#0284C7\"/><text x=\"75.6\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">30N</text><circle cx=\"310.8\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"310.8\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">80cm</text><line x1=\"310.8\" y1=\"114\" x2=\"310.8\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"310.8,170 305.3,158 316.3,158\" fill=\"#0284C7\"/><text x=\"310.8\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">20N</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">50cm</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=40N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 4 kg rod (100 cm)</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "normal force",
+      "pivot"
+    ],
+    "explanation": "1) وزن القضيب المنتظم $W = mg = 4 \\times 10.0 = 40.0\\text{ N}$ للأسفل.\n2) من شرط الاتزان الانتقالي $\\sum F_y = 0$:\n$$N + 0 = 90.0 \\implies N = 90.0\\text{ N}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ التكنو! نسيتَ إضافة وزن القضيب المنتظم نفسه ($mg = 40.0\\text{ N}$) في معادلة القوى الرأسية $\\sum F_y = 0$!",
+      "خطأ في تعويض الكتلة أو جمع القوى الرأسية.",
+      "قيمة غير صحيحة لا تحقق شرط الاتزان الانتقالي $\\sum F_y = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_14",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A **uniform** $100\\text{ cm}$ rod of mass $m = 5\\text{ kg}$ is in static equilibrium on a pivot at the $60\\text{ cm}$ mark under external forces: $21\\text{ N}$ downward at $20\\text{ cm}$, $10\\text{ N}$ upward at $90\\text{ cm}$ as shown. Find the upward normal force $N$ exerted by the pivot. ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$11.0\\text{ N}$",
+      "$60.0\\text{ N}$",
+      "$65.0\\text{ N}$",
+      "$49.0\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"#FFFFFF\"/><rect x=\"42\" y=\"102\" width=\"336\" height=\"12\" rx=\"2\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><polygon points=\"243.6,114 233.6,130 253.6,130\" fill=\"#111827\"/><text x=\"243.6\" y=\"144\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#111827\">Pivot (60 cm, N=?)</text><circle cx=\"109.2\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"109.2\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">20cm</text><line x1=\"109.2\" y1=\"114\" x2=\"109.2\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"109.2,170 103.7,158 114.7,158\" fill=\"#0284C7\"/><text x=\"109.2\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">21N</text><circle cx=\"344.4\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"344.4\" y=\"128\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">90cm</text><line x1=\"344.4\" y1=\"102\" x2=\"344.4\" y2=\"56\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"344.4,46 338.9,58 349.9,58\" fill=\"#0284C7\"/><text x=\"344.4\" y=\"40\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">10N</text><circle cx=\"210.0\" cy=\"108\" r=\"3\" fill=\"#111827\"/><text x=\"210.0\" y=\"96\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">50cm</text><line x1=\"210.0\" y1=\"114\" x2=\"210.0\" y2=\"160\" stroke=\"#0284C7\" stroke-width=\"2.8\"/><polygon points=\"210.0,170 204.5,158 215.5,158\" fill=\"#0284C7\"/><text x=\"210.0\" y=\"186\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">mg=49N</text><text x=\"210\" y=\"198\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"11\" fill=\"#475569\">Uniform 5 kg rod (100 cm)</text></svg>",
+    "keywords": [
+      "static equilibrium",
+      "normal force",
+      "pivot"
+    ],
+    "explanation": "1) وزن القضيب المنتظم $W = mg = 5 \\times 9.8 = 49.0\\text{ N}$ للأسفل.\n2) من شرط الاتزان الانتقالي $\\sum F_y = 0$:\n$$N + 10 = 70.0 \\implies N = 60.0\\text{ N}$$",
+    "whyWrong": [
+      "فخ التكنو! نسيتَ إضافة وزن القضيب المنتظم نفسه ($mg = 49.0\\text{ N}$) في معادلة القوى الرأسية $\\sum F_y = 0$!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "خطأ في تعويض الكتلة أو جمع القوى الرأسية.",
+      "قيمة غير صحيحة لا تحقق شرط الاتزان الانتقالي $\\sum F_y = 0$."
+    ],
+    "lessonSlideRef": "ch9_s1",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_15",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A metal bar with a rectangular cross-section of $2.0\\text{ cm} \\times 3.0\\text{ cm}$ is subjected to a tensile force of $1.8 \\times 10^4\\text{ N}$. What is the tensile stress in the bar?",
+    "options": [
+      "$3.00 \\times 10^{3}\\text{ N/m}^2$",
+      "$3.00 \\times 10^{5}\\text{ N/m}^2$",
+      "$3.00 \\times 10^{7}\\text{ N/m}^2$",
+      "$1.50 \\times 10^{7}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stress",
+      "cross-sectional area",
+      "tensile"
+    ],
+    "explanation": "1) نحسب المساحة بالمتر المربع: $A = (2.0\\times 10^{-2})(3.0\\times 10^{-2}) = 6.0 \\times 10^{-4}\\text{ m}^2$.\n2) الإجهاد:\n$$\\sigma = \\frac{F}{A} = \\frac{1.8 \\times 10^4}{6.0 \\times 10^{-4}} = 3.00 \\times 10^7\\text{ N/m}^2$$",
+    "whyWrong": [
+      "فخ الوحدات! قسمت على $6\\text{ cm}^2$ دون تحويلها إلى $\\text{m}^2$ ($\\times 10^{-4}$).",
+      "خطأ التحويل! حولت $10^{-2}$ بدلاً من $10^{-4}$ للمساحة.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة خاطئة ناتجة عن حساب مساحة المقطع خطأً."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_16",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A cylindrical steel rod of diameter $4.0\\text{ mm}$ supports a compressive load of $1256\\text{ N}$. What is the compressive stress on the rod?",
+    "options": [
+      "$2.50 \\times 10^{7}\\text{ N/m}^2$",
+      "$9.99 \\times 10^{1}\\text{ N/m}^2$",
+      "$2.00 \\times 10^{8}\\text{ N/m}^2$",
+      "$9.99 \\times 10^{7}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stress",
+      "diameter",
+      "radius"
+    ],
+    "explanation": "1) نصف القطر $r = d/2 = 2.0\\text{ mm} = 2.0 \\times 10^{-3}\\text{ m}$.\n2) المساحة $A = \\pi r^2 = \\pi (2.0\\times 10^{-3})^2 = 1.257 \\times 10^{-5}\\text{ m}^2$.\n3) $$\\sigma = \\frac{F}{A} = \\frac{1256}{1.257 \\times 10^{-5}} = 1.00 \\times 10^8\\text{ N/m}^2$$",
+    "whyWrong": [
+      "فخ القطر! عوضت القطر $d = 4.0\\text{ mm}$ مكان نصف القطر $r = 2.0\\text{ mm}$ فخرجت النتيجة ربع القيمة!",
+      "نسيت تحويل المليمتر إلى متر ($10^{-3}$) قبل التربيع.",
+      "قيمة مضاعفة عن الإجهاد الصحيح.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_17",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "What axial force is required to produce a tensile stress of $4.0 \\times 10^7\\text{ N/m}^2$ in a bar whose cross-sectional area is $5.0\\text{ cm}^2$?",
+    "options": [
+      "$2.00 \\times 10^{4}\\text{ N}$",
+      "$2.00 \\times 10^{8}\\text{ N}$",
+      "$2.00 \\times 10^{6}\\text{ N}$",
+      "$8.00 \\times 10^{10}\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "stress",
+      "cross-sectional area"
+    ],
+    "explanation": "نحوّل المساحة $A = 5.0\\text{ cm}^2 = 5.0 \\times 10^{-4}\\text{ m}^2$ ثم نضرب:\n$$F = \\sigma A = (4.0 \\times 10^7)(5.0 \\times 10^{-4}) = 2.00 \\times 10^4\\text{ N}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "نسيت تحويل $\\text{cm}^2$ إلى $\\text{m}^2$ بالضرب في $10^{-4}$.",
+      "أخطأت بالضرب في $10^{-2}$ بدلاً من $10^{-4}$.",
+      "قسمت الإجهاد على المساحة بدل ضربهما ($F = \\sigma A$)."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_18",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $3.0\\text{ m}$ long aluminum cable stretches by $1.5\\text{ mm}$ under tension. What is the tensile strain of the cable?",
+    "options": [
+      "$5.00 \\times 10^{-1}$",
+      "$5.00 \\times 10^{-4}$",
+      "$5.00 \\times 10^{-2}$",
+      "$2.00 \\times 10^{3}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "strain",
+      "elongation"
+    ],
+    "explanation": "نحوّل الاستطالة إلى المتر: $\\Delta L = 1.5\\text{ mm} = 1.5 \\times 10^{-3}\\text{ m}$.\n$$\\varepsilon = \\frac{\\Delta L}{L_0} = \\frac{1.5 \\times 10^{-3}}{3.0} = 5.00 \\times 10^{-4}$$",
+    "whyWrong": [
+      "فخ الوحدات! قسمت $\\Delta L$ بالمليمتر على $L_0$ بالمتر دون توحيد الوحدات!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "هذه قيمة الانفعال كنسبة مئوية أو بخطأ معامل $10^2$.",
+      "عكست القانون إلى $L_0 / \\Delta L$."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_19",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ m}$ steel beam undergoes a strain of $0.25\\%$. By how many millimeters does the beam stretch?",
+    "options": [
+      "$1000.0\\text{ mm}$",
+      "$0.010\\text{ mm}$",
+      "$10.0\\text{ mm}$",
+      "$5.0\\text{ mm}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "strain",
+      "elongation"
+    ],
+    "explanation": "الانفعال $\\varepsilon = 0.25\\% = 0.0025$ (بلا وحدات). إذن:\n$$\\Delta L = \\varepsilon L_0 = 0.0025 \\times 4.0 = 0.010\\text{ m} = 10.0\\text{ mm}$$",
+    "whyWrong": [
+      "فخ النسبة المئوية! ضربت في $0.25$ دون القسمة على $100$ ($0.25\\% = 0.0025$).",
+      "هذه القيمة بالمتر وليست بالمليمتر كما يطلب السؤال!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة خاطئة لا تطابق $\\Delta L = \\varepsilon L_0$."
+    ],
+    "lessonSlideRef": "ch9_s3",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_20",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A steel rod ($Y = 2.0 \\times 10^{11}\\text{ N/m}^2$) experiences a tensile stress of $6.0 \\times 10^7\\text{ N/m}^2$ within the linear elastic region. What is the resulting strain?",
+    "options": [
+      "$3.33 \\times 10^{3}$",
+      "$1.20 \\times 10^{19}$",
+      "$3.00 \\times 10^{-3}$",
+      "$3.00 \\times 10^{-4}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Young's modulus",
+      "stress",
+      "strain"
+    ],
+    "explanation": "في المنطقة الخطية المرنة يربط معامل يونغ الإجهاد بالانفعال بالعلاقة $Y = \\sigma / \\varepsilon$:\n$$\\varepsilon = \\frac{\\sigma}{Y} = \\frac{6.0 \\times 10^7}{2.0 \\times 10^{11}} = 3.00 \\times 10^{-4}$$",
+    "whyWrong": [
+      "قلبت النسبة إلى $Y / \\sigma$ بدل $\\sigma / Y$.",
+      "ضربت الإجهاد في معامل يونغ بدلاً من قسمتهما.",
+      "خطأ في الأس العشري عند القسمة.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_21",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "When a $50\\text{ kg}$ mass is suspended from a cylindrical wire of length $L_0 = 2.5\\text{ m}$, diameter $d = 2.0\\text{ mm}$, and Young's modulus $Y = 2.0 \\times 10^{11}\\text{ N/m}^2$ as shown, how many millimeters does the wire stretch? ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$1.99\\text{ mm}$",
+      "$0.50\\text{ mm}$",
+      "$0.199\\text{ mm}$",
+      "$0.99\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = 50 kg</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L0 = 2.5 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">d = 2.0 mm</text></svg>",
+    "keywords": [
+      "Young's modulus",
+      "diameter",
+      "elongation"
+    ],
+    "explanation": "1) القوة $F = mg = 50 \\times 10.0 = 500\\text{ N}$.\n2) نصف القطر $r = d/2 = 1.0\\text{ mm} = 1.0e-03\\text{ m}$ ← المساحة $A = \\pi r^2 = 3.142e-06\\text{ m}^2$.\n3) $$\\Delta L = \\frac{F L_0}{A Y} = 0.00199\\text{ m} = 1.99\\text{ mm}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ القطر! استخدمت القطر $2.0\\text{ mm}$ بدل نصف القطر $r = 1.0\\text{ mm}$ فظهرت الاستطالة ربع القيمة!",
+      "فخ الوزن! عوضت الكتلة $m$ بدون ضربها في $g = 10.0$ للحصول على القوة $F = mg$.",
+      "قيمة منقوصة لا تطابق $\\Delta L = F L_0 / (\\pi r^2 Y)$."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_22",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "When a $80\\text{ kg}$ mass is suspended from a cylindrical wire of length $L_0 = 3.0\\text{ m}$, diameter $d = 4.0\\text{ mm}$, and Young's modulus $Y = 1.0 \\times 10^{11}\\text{ N/m}^2$ as shown, how many millimeters does the wire stretch? ($g = 10.0\\text{ m/s}^2$)",
+    "options": [
+      "$0.48\\text{ mm}$",
+      "$1.91\\text{ mm}$",
+      "$0.191\\text{ mm}$",
+      "$0.95\\text{ mm}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = 80 kg</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L0 = 3.0 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">d = 4.0 mm</text></svg>",
+    "keywords": [
+      "Young's modulus",
+      "diameter",
+      "elongation"
+    ],
+    "explanation": "1) القوة $F = mg = 80 \\times 10.0 = 800\\text{ N}$.\n2) نصف القطر $r = d/2 = 2.0\\text{ mm} = 2.0e-03\\text{ m}$ ← المساحة $A = \\pi r^2 = 1.257e-05\\text{ m}^2$.\n3) $$\\Delta L = \\frac{F L_0}{A Y} = 0.00191\\text{ m} = 1.91\\text{ mm}$$",
+    "whyWrong": [
+      "فخ القطر! استخدمت القطر $4.0\\text{ mm}$ بدل نصف القطر $r = 2.0\\text{ mm}$ فظهرت الاستطالة ربع القيمة!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ الوزن! عوضت الكتلة $m$ بدون ضربها في $g = 10.0$ للحصول على القوة $F = mg$.",
+      "قيمة منقوصة لا تطابق $\\Delta L = F L_0 / (\\pi r^2 Y)$."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_23",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "When a $100\\text{ kg}$ mass is suspended from a cylindrical wire of length $L_0 = 2.0\\text{ m}$, diameter $d = 2.0\\text{ mm}$, and Young's modulus $Y = 1.1 \\times 10^{11}\\text{ N/m}^2$ as shown, how many millimeters does the wire stretch? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$1.42\\text{ mm}$",
+      "$0.579\\text{ mm}$",
+      "$5.67\\text{ mm}$",
+      "$2.84\\text{ mm}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = 100 kg</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L0 = 2.0 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">d = 2.0 mm</text></svg>",
+    "keywords": [
+      "Young's modulus",
+      "diameter",
+      "elongation"
+    ],
+    "explanation": "1) القوة $F = mg = 100 \\times 9.8 = 980\\text{ N}$.\n2) نصف القطر $r = d/2 = 1.0\\text{ mm} = 1.0e-03\\text{ m}$ ← المساحة $A = \\pi r^2 = 3.142e-06\\text{ m}^2$.\n3) $$\\Delta L = \\frac{F L_0}{A Y} = 0.00567\\text{ m} = 5.67\\text{ mm}$$",
+    "whyWrong": [
+      "فخ القطر! استخدمت القطر $2.0\\text{ mm}$ بدل نصف القطر $r = 1.0\\text{ mm}$ فظهرت الاستطالة ربع القيمة!",
+      "فخ الوزن! عوضت الكتلة $m$ بدون ضربها في $g = 9.8$ للحصول على القوة $F = mg$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة منقوصة لا تطابق $\\Delta L = F L_0 / (\\pi r^2 Y)$."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_24",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $2.0\\text{ m}$ long metal wire of diameter $2.0\\text{ mm}$ stretches by $2.0\\text{ mm}$ when a $40\\text{ kg}$ mass is hung from it as shown. Calculate Young's modulus $Y$ for this metal. ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$3.18 \\times 10^{10}\\text{ N/m}^2$",
+      "$1.27 \\times 10^{10}\\text{ N/m}^2$",
+      "$2.55 \\times 10^{11}\\text{ N/m}^2$",
+      "$1.27 \\times 10^{11}\\text{ N/m}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = 40 kg</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L0 = 2.0 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">d = 2.0 mm</text></svg>",
+    "keywords": [
+      "Young's modulus",
+      "diameter",
+      "radius"
+    ],
+    "explanation": "1) $F = mg = 400\\text{ N}$، ونصف القطر $r = 1.0\\text{ mm} = 10^{-3}\\text{ m}$ ← $A = \\pi (10^{-3})^2 = 3.142 \\times 10^{-6}\\text{ m}^2$.\n2) $$Y = \\frac{F L_0}{A \\Delta L} = \\frac{400 \\times 2.0}{\\pi \\times 10^{-6} \\times 2.0 \\times 10^{-3}} = 1.27e+11\\text{ N/m}^2$$",
+    "whyWrong": [
+      "فخ القطر! عوضت القطر مكان نصف القطر في حساب $A = \\pi r^2$ فنتج ربع معامل يونغ!",
+      "نسيت ضرب الكتلة في $g = 10\\text{ m/s}^2$.",
+      "قيمة مضاعفة عن معامل يونغ الصحيح.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_25",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A steel wire ($Y = 2.0 \\times 10^{11}\\text{ N/m}^2$) of length $2.2\\text{ m}$ and **radius** $r = 1.5\\text{ mm}$ stretches by $1.4\\text{ mm}$ when a mass $m$ hangs from it as shown. What is the mass $m$? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$90.0\\text{ kg}$",
+      "$899.6\\text{ kg}$",
+      "$22.5\\text{ kg}$",
+      "$179.9\\text{ kg}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = ?</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L0 = 2.2 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">r = 1.5 mm</text></svg>",
+    "keywords": [
+      "Young's modulus",
+      "radius",
+      "mass"
+    ],
+    "explanation": "1) هنا المعطى هو **نصف القطر** مباشرة $r = 1.5\\text{ mm} = 1.5 \\times 10^{-3}\\text{ m}$ ← $A = \\pi r^2 = 7.069e-06\\text{ m}^2$.\n2) القوة: $F = \\frac{Y A \\Delta L}{L_0} = 899.6\\text{ N}$.\n3) الكتلة: $m = F/g = 899.6 / 10 = 90.0\\text{ kg}$.",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ! هذه هي القوة بالنيوتن ($F = mg$) وليست الكتلة بالكيلوغرام (نسيت القسمة على $g = 10$).",
+      "الرقم المعطى في السؤال هو **نصف القطر** $r = 1.5\\text{ mm}$ جاهزاً ولا نقسمه على 2!",
+      "قيمة مضاعفة عن الكتلة المطلوبة."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_26",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An elevator steel cable ($Y = 2.0 \\times 10^{11}\\text{ N/m}^2$) of length $5.0\\text{ m}$ supports a load of $4.0 \\times 10^4\\text{ N}$. If the cable must not stretch more than $2.5\\text{ mm}$, what is its minimum cross-sectional area in $\\text{cm}^2$?",
+    "options": [
+      "$0.00040\\text{ cm}^2$",
+      "$4.00\\text{ cm}^2$",
+      "$2.00\\text{ cm}^2$",
+      "$8.00\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Young's modulus",
+      "cross-sectional area",
+      "elongation"
+    ],
+    "explanation": "من قانون معامل يونغ نعزل المساحة $A$:\n$$A = \\frac{F L_0}{Y \\Delta L} = \\frac{(4.0\\times 10^4)(5.0)}{(2.0\\times 10^{11})(2.5\\times 10^{-3})} = 4.0\\times 10^{-4}\\text{ m}^2 = 4.00\\text{ cm}^2$$",
+    "whyWrong": [
+      "نسيت تحويل المساحة من $\\text{m}^2$ إلى $\\text{cm}^2$ بالضرب في $10^4$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة أصغر من المطلوب فتسبب استطالة أكبر من الحد المسموح.",
+      "قيمة مضاعفة عن المساحة الدنيا المحسوبة."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_27",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A cylindrical steel wire ($Y = 2.0 \\times 10^{11}\\text{ N/m}^2$) of length $3.0\\text{ m}$ stretches by $3.0\\text{ mm}$ when supporting a $157\\text{ kg}$ load as shown. What is the **diameter** $d$ of the wire? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$1.58\\text{ mm}$",
+      "$6.32\\text{ mm}$",
+      "$3.16\\text{ mm}$",
+      "$2.24\\text{ mm}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m = 157 kg</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">L0 = 3.0 m</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">d = ?</text></svg>",
+    "keywords": [
+      "Young's modulus",
+      "diameter",
+      "radius"
+    ],
+    "explanation": "1) $A = \\frac{F L_0}{Y \\Delta L} = \\frac{1570 \\times 3.0}{(2.0\\times 10^{11})(3.0\\times 10^{-3})} = 7.85\\times 10^{-6}\\text{ m}^2$.\n2) من $\\pi r^2 = A$ نجد $r = 1.58\\text{ mm}$.\n3) **القطر** $d = 2r = 3.16\\text{ mm}$.",
+    "whyWrong": [
+      "فخ القطر! أوجدتَ نصف القطر $r$ فقط ونسيتَ الضرب في $2$ للحصول على القطر $d = 2r$!",
+      "قيمة مضاعفة عن القطر المطلوب.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "خطأ في الجذر التربيعي أو مساحة الدائرة $\\pi r^2$."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_28",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A $4.0\\text{ m}$ copper wire ($Y = 1.1 \\times 10^{11}\\text{ N/m}^2$) has a cross-sectional area of $2.0\\text{ mm}^2$. How much does it stretch when a tensile force of $440\\text{ N}$ is applied?",
+    "options": [
+      "$0.0080\\text{ mm}$",
+      "$8000.0\\text{ mm}$",
+      "$4.00\\text{ mm}$",
+      "$8.00\\text{ mm}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Young's modulus",
+      "cross-sectional area",
+      "elongation"
+    ],
+    "explanation": "نحوّل المساحة $A = 2.0\\text{ mm}^2 = 2.0 \\times 10^{-6}\\text{ m}^2$ (انتبه: $10^{-6}$ وليس $10^{-3}$!):\n$$\\Delta L = \\frac{F L_0}{A Y} = \\frac{440 \\times 4.0}{(2.0\\times 10^{-6})(1.1\\times 10^{11})} = 8.0 \\times 10^{-3}\\text{ m} = 8.00\\text{ mm}$$",
+    "whyWrong": [
+      "هذه القيمة بالمتر وليست بالمليمتر (نسيت الضرب في $1000$).",
+      "خطأ في تحويل $\\text{mm}^2$ إلى $\\text{m}^2$ ($1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$ وليس $10^{-3}$).",
+      "قيمة غير صحيحة لا تطابق $FL_0 / (AY)$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_29",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid rod of length $L_0 = 2.0\\text{ m}$ and cross-sectional area $A = 4.0\\text{cm}^2$ is made of a material with Young's modulus $Y = 20.0 \\times 10^{10}\\text{ N/m}^2$. What is its equivalent Hooke's law spring constant $k$?",
+    "options": [
+      "$4.00 \\times 10^{7}\\text{ N/m}$",
+      "$4.00 \\times 10^{11}\\text{ N/m}$",
+      "$1.60 \\times 10^{8}\\text{ N/m}$",
+      "$2.00 \\times 10^{7}\\text{ N/m}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Hooke's law",
+      "spring constant",
+      "Young's modulus"
+    ],
+    "explanation": "من مقارنة $F = (\\frac{AY}{L_0})\\Delta L$ بقانون هوك $F = k\\Delta L$ نجد $k = \\frac{AY}{L_0}$، بعد تحويل المساحة إلى $A = 4.0e-04\\text{ m}^2$:\n$$k = \\frac{(4.0e-04)(2.00e+11)}{2.0} = 4.00e+07\\text{ N/m}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "نسيت تحويل $\\text{cm}^2$ إلى $\\text{m}^2$ ($\\times 10^{-4}$).",
+      "ضربت في الطول $L_0$ بدلاً من القسمة عليه ($k = A Y / L_0$).",
+      "قيمة غير صحيحة لا تطابق $k = A Y / L_0$."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_30",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid rod of length $L_0 = 2.5\\text{ m}$ and cross-sectional area $A = 5.0\\text{mm}^2$ is made of a material with Young's modulus $Y = 10.0 \\times 10^{10}\\text{ N/m}^2$. What is its equivalent Hooke's law spring constant $k$?",
+    "options": [
+      "$2.00 \\times 10^{11}\\text{ N/m}$",
+      "$2.00 \\times 10^{5}\\text{ N/m}$",
+      "$1.25 \\times 10^{6}\\text{ N/m}$",
+      "$1.00 \\times 10^{5}\\text{ N/m}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Hooke's law",
+      "spring constant",
+      "Young's modulus"
+    ],
+    "explanation": "من مقارنة $F = (\\frac{AY}{L_0})\\Delta L$ بقانون هوك $F = k\\Delta L$ نجد $k = \\frac{AY}{L_0}$، بعد تحويل المساحة إلى $A = 5.0e-06\\text{ m}^2$:\n$$k = \\frac{(5.0e-06)(1.00e+11)}{2.5} = 2.00e+05\\text{ N/m}$$",
+    "whyWrong": [
+      "نسيت تحويل $\\text{mm}^2$ إلى $\\text{m}^2$ ($\\times 10^{-6}$).",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "ضربت في الطول $L_0$ بدلاً من القسمة عليه ($k = A Y / L_0$).",
+      "قيمة غير صحيحة لا تطابق $k = A Y / L_0$."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_31",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A solid rod of length $L_0 = 3.0\\text{ m}$ and cross-sectional area $A = 1.5\\text{cm}^2$ is made of a material with Young's modulus $Y = 7.0 \\times 10^{10}\\text{ N/m}^2$. What is its equivalent Hooke's law spring constant $k$?",
+    "options": [
+      "$3.50 \\times 10^{10}\\text{ N/m}$",
+      "$3.15 \\times 10^{7}\\text{ N/m}$",
+      "$3.50 \\times 10^{6}\\text{ N/m}$",
+      "$1.75 \\times 10^{6}\\text{ N/m}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Hooke's law",
+      "spring constant",
+      "Young's modulus"
+    ],
+    "explanation": "من مقارنة $F = (\\frac{AY}{L_0})\\Delta L$ بقانون هوك $F = k\\Delta L$ نجد $k = \\frac{AY}{L_0}$، بعد تحويل المساحة إلى $A = 1.5e-04\\text{ m}^2$:\n$$k = \\frac{(1.5e-04)(7.00e+10)}{3.0} = 3.50e+06\\text{ N/m}$$",
+    "whyWrong": [
+      "نسيت تحويل $\\text{cm}^2$ إلى $\\text{m}^2$ ($\\times 10^{-4}$).",
+      "ضربت في الطول $L_0$ بدلاً من القسمة عليه ($k = A Y / L_0$).",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة غير صحيحة لا تطابق $k = A Y / L_0$."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_32",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A steel column ($Y = 2.0 \\times 10^{11}\\text{ N/m}^2$) has length $L_0 = 1.5\\text{ m}$ and cross-sectional area $3.0\\text{ cm}^2$. What compressive force compresses it by $0.60\\text{ mm}$?",
+    "options": [
+      "$2.40 \\times 10^{7}\\text{ N}$",
+      "$2.40 \\times 10^{6}\\text{ N}$",
+      "$1.20 \\times 10^{4}\\text{ N}$",
+      "$2.40 \\times 10^{4}\\text{ N}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Hooke's law",
+      "Young's modulus",
+      "spring constant"
+    ],
+    "explanation": "1) ثابت المرونة المكافئ: $k = \\frac{AY}{L_0} = \\frac{(3.0\\times 10^{-4})(2.0\\times 10^{11})}{1.5} = 4.0 \\times 10^7\\text{ N/m}$.\n2) القوة: $F = k\\Delta L = (4.0\\times 10^7)(0.60\\times 10^{-3}) = 2.40 \\times 10^4\\text{ N}$.",
+    "whyWrong": [
+      "نسيت تحويل الاستطالة $\\Delta L$ من $\\text{mm}$ إلى $\\text{m}$.",
+      "خطأ في تحويل وحدات المساحة $\\text{cm}^2$.",
+      "قيمة غير صحيحة لا تطابق $F = (AY/L_0)\\Delta L$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s5",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_33",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A wire stretches by $2.0\\text{ mm}$ under a given load. By how much will a second wire of the **same material** stretch under the **same load** if it has twice the length and twice the diameter?",
+    "options": [
+      "$1.00\\text{ mm}$",
+      "$2.00\\text{ mm}$",
+      "$8.00\\text{ mm}$",
+      "$0.50\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Young's modulus",
+      "diameter",
+      "elongation"
+    ],
+    "explanation": "بما أن $\\Delta L = \\frac{F L_0}{(\\pi d^2 / 4) Y} \\propto \\frac{L_0}{d^2}$:\nتضاعف الطول ($\\times 2$) يزيد الاستطالة مرتين، وتضاعف القطر يزيد المساحة $2^2 = 4$ مرات فيقسم الاستطالة على $4$:\n$$\\Delta L_2 = 2.0 \\times \\frac{2}{4} = 1.00\\text{ mm}$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "فخ! المساحة تتناسب مع $d^2$ وليس $d$، فمضاعفة القطر تُضاعف المساحة 4 مرات!",
+      "عكست التناسب مع القطر ($\\Delta L \\propto L_0 / d^2$).",
+      "نسيت أن طول السلك الثاني تضاعف أيضاً ($\\times 2$)."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_34",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A cylindrical wire stretches by $1.5\\text{ mm}$ when supporting a heavy block. Another wire of the **same material** carries the **same block**, has three times the length and half the radius. How much does it stretch?",
+    "options": [
+      "$9.0\\text{ mm}$",
+      "$18.0\\text{ mm}$",
+      "$1.12\\text{ mm}$",
+      "$4.5\\text{ mm}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "Young's modulus",
+      "radius",
+      "elongation"
+    ],
+    "explanation": "بما أن $\\Delta L \\propto \\frac{L_0}{r^2}$:\nالطول $3 L_0$ يضرب الاستطالة في $3$، ونصف القطر $r/2$ يجعل المساحة $\\frac{1}{4} A$ فيضرب الاستطالة في $4$:\n$$\\Delta L_2 = 1.5 \\times \\frac{3}{(1/2)^2} = 1.5 \\times 12 = 18.0\\text{ mm}$$",
+    "whyWrong": [
+      "فخ! المساحة $A = \\pi r^2$ تتناسب مع مربع نصف القطر، فنصف القطر $r/2$ يعطي مساحة $A/4$ لا $A/2$!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "ضربت في $r^2$ بدلاً من القسمة عليه.",
+      "حسبت تأثير الطول ($\\times 3$) وأهملت تغير نصف القطر."
+    ],
+    "lessonSlideRef": "ch9_s6",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_35",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "The ultimate compressive/tensile strength of a femur bone is $\\sigma_{\\max} = 1.5 \\times 10^8\\text{ N/m}^2$. What minimum cross-sectional area (in $\\text{cm}^2$) is required to support a load of $F = 4.5 \\times 10^4\\text{ N}$ without fracture?",
+    "options": [
+      "$0.0003\\text{ cm}^2$",
+      "$30.00\\text{ cm}^2$",
+      "$3.00\\text{ cm}^2$",
+      "$1.50\\text{ cm}^2$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "fracture",
+      "ultimate strength",
+      "cross-sectional area"
+    ],
+    "explanation": "عند لحظة الكسر $\\sigma_{\\max} = F / A_{\\min}$:\n$$A_{\\min} = \\frac{F}{\\sigma_{\\max}} = \\frac{4.50e+04}{1.50e+08} = 3.00e-04\\text{ m}^2 = 3.00\\text{ cm}^2$$",
+    "whyWrong": [
+      "نسيت تحويل المساحة من $\\text{m}^2$ إلى $\\text{cm}^2$ بالضرب في $10^4$!",
+      "خطأ في التحويل أو في القوى العشرية.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "مساحة أصغر من الحد الأدنى فتتعرض للكسر فوراً!"
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_36",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "The ultimate compressive/tensile strength of a tibia bone is $\\sigma_{\\max} = 1.2 \\times 10^8\\text{ N/m}^2$. What minimum cross-sectional area (in $\\text{cm}^2$) is required to support a load of $F = 6.0 \\times 10^4\\text{ N}$ without fracture?",
+    "options": [
+      "$0.0005\\text{ cm}^2$",
+      "$50.00\\text{ cm}^2$",
+      "$2.50\\text{ cm}^2$",
+      "$5.00\\text{ cm}^2$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "fracture",
+      "ultimate strength",
+      "cross-sectional area"
+    ],
+    "explanation": "عند لحظة الكسر $\\sigma_{\\max} = F / A_{\\min}$:\n$$A_{\\min} = \\frac{F}{\\sigma_{\\max}} = \\frac{6.00e+04}{1.20e+08} = 5.00e-04\\text{ m}^2 = 5.00\\text{ cm}^2$$",
+    "whyWrong": [
+      "نسيت تحويل المساحة من $\\text{m}^2$ إلى $\\text{cm}^2$ بالضرب في $10^4$!",
+      "خطأ في التحويل أو في القوى العشرية.",
+      "مساحة أصغر من الحد الأدنى فتتعرض للكسر فوراً!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_37",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "The ultimate compressive/tensile strength of a steel cable is $\\sigma_{\\max} = 4.0 \\times 10^8\\text{ N/m}^2$. What minimum cross-sectional area (in $\\text{cm}^2$) is required to support a load of $F = 9.6 \\times 10^4\\text{ N}$ without fracture?",
+    "options": [
+      "$2.40\\text{ cm}^2$",
+      "$0.0002\\text{ cm}^2$",
+      "$24.00\\text{ cm}^2$",
+      "$1.20\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "fracture",
+      "ultimate strength",
+      "cross-sectional area"
+    ],
+    "explanation": "عند لحظة الكسر $\\sigma_{\\max} = F / A_{\\min}$:\n$$A_{\\min} = \\frac{F}{\\sigma_{\\max}} = \\frac{9.60e+04}{4.00e+08} = 2.40e-04\\text{ m}^2 = 2.40\\text{ cm}^2$$",
+    "whyWrong": [
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "نسيت تحويل المساحة من $\\text{m}^2$ إلى $\\text{cm}^2$ بالضرب في $10^4$!",
+      "خطأ في التحويل أو في القوى العشرية.",
+      "مساحة أصغر من الحد الأدنى فتتعرض للكسر فوراً!"
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_38",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "If the minimum cross-sectional area of a bone is $5.0\\text{ cm}^2$ and its compressive fracture strength is $1.7 \\times 10^8\\text{ N/m}^2$, what is the maximum compressive force the bone can withstand before breaking?",
+    "options": [
+      "$8.50 \\times 10^{8}\\text{ N}$",
+      "$8.50 \\times 10^{4}\\text{ N}$",
+      "$8.50 \\times 10^{6}\\text{ N}$",
+      "$3.40 \\times 10^{11}\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "imagePath": null,
+    "svgDiagram": null,
+    "keywords": [
+      "fracture",
+      "compressive strength",
+      "cross-sectional area"
+    ],
+    "explanation": "نحوّل المساحة $A = 5.0\\text{ cm}^2 = 5.0 \\times 10^{-4}\\text{ m}^2$:\n$$F_{\\max} = \\sigma_{\\max} A = (1.7 \\times 10^8)(5.0 \\times 10^{-4}) = 8.50 \\times 10^4\\text{ N}$$",
+    "whyWrong": [
+      "نسيت تحويل $\\text{cm}^2$ إلى $\\text{m}^2$ ($\\times 10^{-4}$).",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "حولت إلى $\\text{m}^2$ بالضرب في $10^{-2}$ بدل $10^{-4}$.",
+      "قسمت الإجهاد على المساحة بدلاً من ضربهما ($F = \\sigma A$)."
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_39",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "A cylindrical steel cable has **radius** $r = 2.0\\text{ mm}$ and an ultimate tensile strength of $5.0 \\times 10^8\\text{ N/m}^2$. What maximum mass can be suspended from this cable before it breaks? ($g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$6283.2\\text{ kg}$",
+      "$157.1\\text{ kg}$",
+      "$628.3\\text{ kg}$",
+      "$1256.6\\text{ kg}$"
+    ],
+    "correctIndex": 2,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m_max = ?</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">Cable</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">r = 2.0 mm</text></svg>",
+    "keywords": [
+      "ultimate strength",
+      "fracture",
+      "radius"
+    ],
+    "explanation": "1) المساحة: $A = \\pi r^2 = \\pi (2.0\\times 10^{-3})^2 = 1.257e-05\\text{ m}^2$.\n2) القوة القصوى: $F_{\\max} = \\sigma_{\\max} A = 6283.2\\text{ N}$.\n3) الكتلة القصوى: $m_{\\max} = F_{\\max} / g = 6283.2 / 10 = 628.3\\text{ kg}$.",
+    "whyWrong": [
+      "فخ! هذه هي القوة القصوى بالنيوتن وليس الكتلة القصوى بالكيلوغرام (نسيت القسمة على $g = 10$).",
+      "المعطى هو **نصف القطر** $r = 2.0\\text{ mm}$ جاهزاً ولا نقسمه على 2!",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة.",
+      "قيمة مضاعفة تتجاوز حد الكسر للسلك."
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  },
+  {
+    "id": "bank_ch9_40",
+    "chapter": 9,
+    "category": "predicted_calc",
+    "type": "calculation",
+    "stem": "An aluminum wire of **diameter** $d = 4.0\\text{ mm}$ has an ultimate tensile strength of $2.0 \\times 10^8\\text{ N/m}^2$. What is the maximum mass it can support without breaking? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$1025.8\\text{ kg}$",
+      "$2513.3\\text{ kg}$",
+      "$128.2\\text{ kg}$",
+      "$256.5\\text{ kg}$"
+    ],
+    "correctIndex": 3,
+    "imagePath": null,
+    "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\" width=\"320\" height=\"185\"><rect width=\"320\" height=\"185\" fill=\"#FFFFFF\"/><rect x=\"95\" y=\"14\" width=\"130\" height=\"12\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><rect x=\"154\" y=\"26\" width=\"12\" height=\"86\" fill=\"#E0F2FE\" stroke=\"#111827\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"112\" width=\"60\" height=\"44\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#111827\" stroke-width=\"2\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#111827\">m_max = ?</text><line x1=\"115\" y1=\"26\" x2=\"115\" y2=\"112\" stroke=\"#0284C7\" stroke-width=\"1.5\"/><text x=\"72\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">Al wire</text><text x=\"236\" y=\"74\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">d = 4.0 mm</text></svg>",
+    "keywords": [
+      "ultimate strength",
+      "diameter",
+      "fracture"
+    ],
+    "explanation": "1) نصف القطر $r = d/2 = 2.0\\text{ mm} = 2.0 \\times 10^{-3}\\text{ m}$ ← $A = \\pi r^2 = 1.257e-05\\text{ m}^2$.\n2) القوة القصوى $F_{\\max} = (2.0\\times 10^8)(1.257e-05) = 2513.3\\text{ N}$.\n3) الكتلة القصوى: $m_{\\max} = 2513.3 / 9.8 = 256.5\\text{ kg}$.",
+    "whyWrong": [
+      "فخ القطر! عوضت القطر $4.0\\text{ mm}$ مكان نصف القطر $r = 2.0\\text{ mm}$ فنتج 4 أضعاف الكتلة!",
+      "فخ! حسبت القوة القصوى بالنيوتن ($2513.3\\text{ N}$) ونسيت القسمة على $g = 9.8$.",
+      "قيمة غير صحيحة لا تطابق $\\sigma_{\\max} \\pi r^2 / g$.",
+      "الإجابة الصحيحة وفق شروط الاتزان أو قوانين المرونة."
+    ],
+    "lessonSlideRef": "ch9_s7",
+    "verifiedByPython": true
+  }
+]
