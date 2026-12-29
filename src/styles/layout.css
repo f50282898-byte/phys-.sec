@@ -727,6 +727,320 @@
   color: #ffffff;
 }
 
+.slide-dot--review {
+  padding: 0 10px;
+  font-family: var(--font-ar);
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-color: var(--color-accent);
+  color: var(--color-accent-hover);
+}
+
+.slide-dot--review.slide-dot--current {
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Active-Recall Formula Lock, Solve Recipe, Flashcards & Master Review Sheet
+   ========================================================================== */
+.whiteboard--review {
+  border-color: var(--color-accent);
+  border-top-width: 3px;
+}
+
+.whiteboard__slide-num--review {
+  font-family: var(--font-ar);
+  background-color: var(--color-accent);
+  color: #ffffff;
+}
+
+.wb-core-summary {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-tint);
+  border-right: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.wb-core-summary__label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-accent-hover);
+  margin-bottom: 4px;
+}
+
+.wb-core-summary__text {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.75;
+}
+
+/* Formula Active-Recall Board */
+.formula-board-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.formula-board-head__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.formula-recall-banner {
+  padding: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-tint);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  color: var(--color-ink);
+}
+
+.formula-board-item--locked {
+  padding: var(--space-3);
+  background-color: var(--color-correct-bg);
+  border: 1px solid var(--color-correct-border);
+  border-radius: var(--radius-sm);
+}
+
+.formula-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.formula-trigger {
+  font-size: 0.875rem;
+  color: var(--color-ink);
+}
+
+.formula-trigger__label {
+  font-weight: 700;
+  color: var(--color-accent-hover);
+}
+
+.formula-mask-btn {
+  appearance: none;
+  width: 100%;
+  margin: var(--space-2) 0;
+  padding: var(--space-4);
+  border: 1px dashed var(--color-accent);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg);
+  color: var(--color-accent-hover);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.14s ease;
+}
+
+.formula-mask-btn:hover {
+  background-color: var(--color-accent-soft);
+}
+
+.formula-recall-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin: 6px 0 var(--space-2);
+}
+
+.formula-mnemonic {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-right: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  color: var(--color-ink);
+  line-height: 1.7;
+}
+
+.formula-mnemonic__label {
+  font-weight: 700;
+  color: var(--color-accent-hover);
+}
+
+/* 3-Step Exam Solve Recipe */
+.wb-block--recipe {
+  background-color: var(--color-bg);
+  border-right: 3px solid var(--color-ink);
+}
+
+.recipe-list,
+.trap-list {
+  margin: 0;
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.96875rem;
+  color: var(--color-ink);
+  line-height: 1.8;
+}
+
+/* Active-Recall Memory Flashcards */
+.flashcard-box {
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.flashcard-box__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.flashcard-box__sub {
+  font-size: 0.8125rem;
+  color: var(--color-ink-muted);
+}
+
+.flashcard-card {
+  padding: var(--space-4);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.flashcard-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.flashcard-card__prompt {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.8;
+}
+
+.flashcard-card__answer {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
+.flashcard-card__answer-label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-correct);
+  margin-bottom: 4px;
+}
+
+.flashcard-summary {
+  padding: var(--space-4);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.flashcard-summary__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 4px;
+}
+
+/* Master Review Sheet Components */
+.review-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin-top: var(--space-4);
+}
+
+.decision-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.decision-table th,
+.decision-table td {
+  text-align: right;
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.decision-table th {
+  background-color: var(--color-surface);
+  color: var(--color-ink-muted);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.decision-table tr:last-child td {
+  border-bottom: none;
+}
+
+.unit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-3);
+}
+
+.unit-card {
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+}
+
+.unit-card__title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 4px;
+}
+
+.unit-card__rule {
+  font-size: 0.875rem;
+  color: var(--color-ink-muted);
+  line-height: 1.65;
+}
+
+.review-cta-bar {
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  font-size: 0.9375rem;
+}
+
 /* Bilingual Keyword Glossary Strip */
 .kw-strip {
   display: flex;

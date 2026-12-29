@@ -144,6 +144,7 @@ export default function App() {
             onJumpToBankChapter={(chapterId) =>
               handleUpdateUi({ activeTab: 'bank', bankChapter: chapterId })
             }
+            onJumpToExams={() => handleUpdateUi({ activeTab: 'exams' })}
           />
         )}
 

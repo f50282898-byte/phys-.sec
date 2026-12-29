@@ -7,132 +7,472 @@
       "id": "ch8_s1",
       "titleAr": "الحركة الانتقالية مقابل الدورانية والجسم الجاسئ",
       "titleEn": "Translational vs Rotational Motion & Rigid Object",
-      "intuition": "في الفصول السابقة عاملنا الصندوق كله كنقطة واحدة تتحرك يمينًا أو يسارًا (حركة انتقالية: translational motion). لكن الباب أو المسطرة المثبّتة من مسمار لا تنزلق كلها بمكان واحد، بل تدور حول محور ثابت يُسمى نقطة الارتكاز (pivot). هنا نعامل الجسم كجسم جاسئ (rigid object) يحافظ على شكله وأبعاده أثناء الدوران.",
+      "intuition": "**كيف تتخيلها؟** في الفصول السابقة كان الصندوق ينزلق كاملًا كقطعة واحدة (حركة انتقالية: `translational motion`)، لذا عاملناه كجسيم نقطي (`point-like object`). أما الباب أو المسطرة المثبّتة بمسمار فلهما محور دوران (`pivot`)، وإذا دفعت الباب من المقبض يفتح بسهولة، بينما لو دفعته بنفس القوة قرب المفصّلة بالكاد يتحرك!\n**لماذا نسمّيه جسمًا جاسئًا (`rigid object`)؟** لأنه جسم مثالي لا يتغير شكله ولا حجمه أثناء الدوران (تبقى المسافة بين أي نقطتين عليه ثابتة). وأمثلته الرسمية في سلايدات الجامعة: الأسطوانات (`cylinders`)، الأقراص (`disks`)، الألواح (`boards`)، وعظام الإنسان (`human bones`).\n**جسر الإنجليزي في التكنو:** `pivot` / `fulcrum` / `hinge` / `axis of rotation` = محور الدوران؛ `rigid object` = جسم جاسئ؛ `point-like object` = جسيم نقطي (للحركة الانتقالية فقط).",
       "svgDiagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 170\" width=\"460\" height=\"170\"><rect width=\"460\" height=\"170\" fill=\"#FFFFFF\"/><rect x=\"14\" y=\"14\" width=\"200\" height=\"142\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><text x=\"114\" y=\"36\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Translational (Point-like)</text><rect x=\"58\" y=\"72\" width=\"54\" height=\"38\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"91\" r=\"4\" fill=\"#111827\"/><line x1=\"116\" y1=\"91\" x2=\"172\" y2=\"91\" stroke=\"#0284C7\" stroke-width=\"3\"/><polygon points=\"182,91 170,85 170,97\" fill=\"#0284C7\"/><text x=\"148\" y=\"81\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#0284C7\">v</text><rect x=\"236\" y=\"14\" width=\"210\" height=\"142\" rx=\"4\" fill=\"#F8FAFC\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><text x=\"341\" y=\"36\" text-anchor=\"middle\" font-family=\"Segoe UI, Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#111827\">Rotational (Rigid Body)</text><line x1=\"268\" y1=\"56\" x2=\"412\" y2=\"56\" stroke=\"#111827\" stroke-width=\"4\"/><rect x=\"334\" y=\"56\" width=\"14\" height=\"82\" fill=\"#FFFFFF\" stroke=\"#111827\" stroke-width=\"2\"/><circle cx=\"341\" cy=\"63\" r=\"4.5\" fill=\"#0284C7\"/><text x=\"375\" y=\"71\" font-family=\"Segoe UI, Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0284C7\">pivot</text><path d=\"M 360,122 A 40,40 0 0 0 385,95\" fill=\"none\" stroke=\"#0284C7\" stroke-width=\"2.5\"/><polygon points=\"389,88 378,94 388,100\" fill=\"#0284C7\"/></svg>",
       "formulaBoard": [
         {
-          "formula": "$$\\text{Rigid Object} = \\text{Idealized object whose size and shape do not change}$$",
-          "meaning": "أمثلة الجسم الجاسئ في سلايدات الجامعة: الأسطوانات (cylinders)، الأقراص (disks)، الألواح (boards)، وعظام الإنسان (human bones)."
+          "formula": "$$\\text{Translational} \\to \\text{Point-like object} \\qquad | \\qquad \\text{Rotational} \\to \\text{Rigid object}$$",
+          "trigger": "سؤال نظري عن المقارنة بين الحركة الانتقالية والدورانية وتعريف `rigid object`",
+          "unit": "مفهوم نظري أساسي",
+          "meaning": "الجسم الجاسئ (`rigid object`) هو جسم مثالي لا يتغير حجمه ولا شكله (`size and shape do not change`)، وفيه يحدد **مكان تأثير القوة** مقدار الدوران.",
+          "mnemonic": "**قاعدة مقبض الباب:** الانتقالية لا تهتم أين دفعت؛ الدورانية كلّها تعتمد على بُعدك عن المفصّلة ($r$)!"
         }
       ],
-      "doctorTrap": "سؤال نظري مباشر في الامتحان: في الحركة الانتقالية نعامل الجسم كجسيم نقطي (point-like object)، بينما في الحركة الدورانية نعامله كجسم جاسئ (rigid object)؛ ولا ننسى مكان تطبيق القوة لأن النقطة التي تؤثر فيها القوة تغير الدوران بالكامل.",
+      "doctorTrap": "**سؤال حفظ مباشر في التكنو:** يخلط الطلاب بين `point-like` و`rigid object`! تذكّر: الانتقالية = `point-like`، الدورانية = `rigid object` (حجمه وشكله ثابتان لا يتغيران).",
       "workedMiniExample": {
         "promptEn": "Compare pushing a door at its handle ($r = 0.8\\text{ m}$ from hinge) vs pushing near the hinge ($r = 0.1\\text{ m}$) with the same perpendicular force.",
-        "stepsAr": "لأن الباب جسم جاسئ يدور حول المفصلة (pivot)، فإن نفس القوة عند المقبض ($0.8\\text{ m}$) تعطي عزمًا أكبر بـ 8 مرات مقارنة بالدفع قرب المفصلة ($0.1\\text{ m}$)، بينما في الحركة الانتقالية لا يهم مكان نقطة التأثير."
+        "stepsAr": "1) **المفتاح:** الباب جسم جاسئ يدور حول المفصلة (`pivot`).\n2) **المقارنة:** النسبة بين ذراعي القوة $\\frac{0.8}{0.1} = 8$، إذن الدفع عند المقبض يصنع عزمًا أكبر بـ **$8$ مرات** بنفس القوة!"
       },
-      "keywords": ["rigid object", "pivot"],
-      "relatedBankTags": ["ch8_theory_rigid"]
+      "keywords": [
+        "rigid object",
+        "pivot"
+      ],
+      "relatedBankTags": [
+        "ch8_theory_rigid"
+      ],
+      "estimatedMinutes": 5,
+      "coreSummary": "في الحركة الانتقالية نعامل الجسم كنقطة واحدة لا يهم أين تضغط عليه، أما في الحركة الدورانية فالجسم **جاسئ (`rigid object`)** يدور حول محور (`pivot`) وموقع تطبيق القوة يغيّر النتيجة كليًا!",
+      "solveRecipe": [
+        "**في أي سؤال نظري عن الحركة الدورانية:** اربطها فورًا بـ `rigid object` وبأن **نقطة تأثير القوة** (`point of application`) مهمة جدًا.",
+        "**ابحث عن محور الدوران (`pivot` / `hinge`) في الرسم:** كل المسافات $r$ في الفصل الثامن تُقاس من هذه النقطة فقط!",
+        "**تذكّر أمثلة السلايدات الأربعة للـ rigid body:** `cylinders`, `disks`, `boards`, `human bones`."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "تعريف نظري",
+          "promptAr": "ما تعريف الجسم الجاسئ (`rigid object`)؟ واذكر 3 أمثلة عليه من سلايدات الجامعة.",
+          "answerAr": "جسم مثالي لا يتغير حجمه ولا شكله (`size and shape do not change`). أمثلته: `cylinders`, `disks`, `boards`, `human bones`."
+        },
+        {
+          "tagAr": "مقارنة",
+          "promptAr": "ما الفرق الجوهري بين تعاملنا مع الجسم في الحركة الانتقالية مقارنة بالحركة الدورانية؟",
+          "answerAr": "في الانتقالية نعامله كـ `point-like object` ولا يهم مكان تأثير القوة؛ في الدورانية نعامله كـ `rigid object` ومكان تأثير القوة يحدد العزم."
+        },
+        {
+          "tagAr": "جسر الإنجليزي",
+          "promptAr": "ما الكلمات الإنجليزية الثلاث التي تشير جميعها إلى محور الدوران في مسائل العزم؟",
+          "answerAr": "`pivot` و `fulcrum` و `hinge` (أو `axis of rotation`)."
+        }
+      ]
     },
     {
       "id": "ch8_s2",
       "titleAr": "مفهوم العزم: لماذا المركبة العمودية فقط تُدير الجسم؟",
       "titleEn": "Torque Concept & Why Only F_perp Rotates",
-      "intuition": "جرّب أن تمسك مقبض الباب وتسحبه للخارج باتجاه طول الباب نفسه (قوة موازية $F_\\parallel$): هل يفتح الباب؟ أبدًا! الآن ادفعه بزاوية قائمة على الباب (قوة عمودية $F_\\perp$): فورًا يدور الباب. الخلاصة البسيطة: فقط المركبة **العمودية** على الذراع $\\vec{r}$ هي التي تصنع عزمًا (torque) وتُدير الجسم!",
+      "intuition": "**كيف تتخيلها؟** امسك مقبض الباب واسحبه باتجاه طول الباب نحو الخارج (قوة موازية $F_\\parallel$): هل يدور الباب؟ مستحيل! الآن ادفعه بزاوية قائمة على الباب (قوة عمودية $F_\\perp$): يدور فورًا! إذن المركبة الموازية لا تُدير أبدًا، فقط المركبة العمودية $F_\\perp$ تصنع عزمًا.\n**لماذا يضيع بعض الطلاب في المسافة $r$؟** لأن المسطرة قد يكون عليها تدريجات (مثل $0\\text{ cm}, 40\\text{ cm}, 50\\text{ cm}, 100\\text{ cm}$) والمحور في المنتصف عند $50\\text{ cm}$! المتجه $\\vec{r}$ يبدأ دائمًا من **نقطة الارتكاز (`pivot`)** إلى نقطة تأثير القوة — وليس من الصفر!\n**جسر الإنجليزي في التكنو:** `torque` ($\\tau$) = العزم؛ `perpendicular force` = $F_\\perp$؛ `distance from the pivot` = $r$ (بالمتر $\\text{m}$ — حوّل الـ $\\text{cm}$ بالقسمة على $100$!).",
       "imagePath": "./assets/images/ch8/ch8_p02_torque_components.png",
       "formulaBoard": [
         {
           "formula": "$$|\\vec{\\tau}| = |\\vec{r}|\\,F_\\perp$$",
-          "meaning": "حيث $\\vec{r}$ هو المتجه من نقطة الارتكاز (pivot) إلى نقطة تأثير القوة (بوحدة $\\text{m}$)، و$F_\\perp$ المركبة العمودية على $\\vec{r}$ (بوحدة $\\text{N}$)، ووحدة العزم $\\text{N}\\cdot\\text{m}$."
+          "trigger": "`perpendicular force` / `magnitude of the torque` (قوة عمودية على الذراع)",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$ (كمية متجهة)",
+          "meaning": "$r$ البعد بين المحور ونقطة تأثير القوة (بوحدة $\\text{m}$)، و$F_\\perp$ المركبة العمودية على الذراع (بوحدة $\\text{N}$).",
+          "mnemonic": "**عزم = ذراع من المحور × قوة عمودية:** قِس $r$ من المسمار (`pivot`) فقط، والموازي عزمُه صفر!"
         }
       ],
-      "doctorTrap": "انتبه لتعريف المتجه $\\vec{r}$ دائمًا: يبدأ من **محور الدوران (pivot)** وينتهي عند **نقطة تأثير القوة**، وليس من طرف القضيب! إذا كان المحور في المنتصف ($50\\text{ cm}$) والقوة عند $40\\text{ cm}$، فالمسافة $r = |50 - 40| = 10\\text{ cm} = 0.10\\text{ m}$ وليست $40\\text{ cm}$!",
+      "doctorTrap": "**فخ التدريج في أسئلة السنوات (مسطرة $0\\text{–}100\\text{ cm}$ ومحورها عند $50\\text{ cm}$):** إذا أثّرت قوة عند علامة $40\\text{ cm}$ فإن ذراعها هو $r = |50 - 40| = 10\\text{ cm} = 0.10\\text{ m}$ **وليس** $40\\text{ cm}$! اقرأ أين يقع الـ pivot قبل قراءة أي رقم!",
       "workedMiniExample": {
         "promptEn": "A perpendicular force $F_\\perp = 20\\text{ N}$ acts at $1.5\\text{ m}$ from the pivot of a rod. Find the magnitude of the torque.",
-        "stepsAr": "بما أن القوة عمودية بالكامل على الذراع فإن:\n$$|\\tau| = r F_\\perp = 1.5 \\times 20 = 30\\text{ N}\\cdot\\text{m}$$"
+        "stepsAr": "1) **المفتاح:** القوة عمودية بالكامل (`perpendicular`) إذن $F_\\perp = 20\\text{ N}$، والذراع $r = 1.5\\text{ m}$.\n2) **التعويض:** $$|\\tau| = r F_\\perp = 1.5 \\times 20 = 30\\text{ N}\\cdot\\text{m}$$"
       },
-      "keywords": ["torque", "pivot"],
-      "relatedBankTags": ["ch8_torque_basic"]
+      "keywords": [
+        "torque",
+        "pivot"
+      ],
+      "relatedBankTags": [
+        "ch8_torque_basic"
+      ],
+      "estimatedMinutes": 6,
+      "coreSummary": "العزم (`torque`) هو القدرة على تدوير الجسم: فقط المركبة **العمودية** على الذراع ($F_\\perp$) تصنع عزمًا ($|\\tau| = r F_\\perp$)، والمسافة $r$ تُقاس دائمًا من **الـ pivot** وليس من طرف القضيب!",
+      "solveRecipe": [
+        "**ضع إصبعك على محور الدوران (`pivot`) أولًا** واقرأ موقعه بدقة (هل هو عند $0$ أم في المنتصف $50\\text{ cm}$؟).",
+        "**احسب المسافة $r = |x_{\\text{force}} - x_{\\text{pivot}}|$** وحوّلها من $\\text{cm}$ إلى $\\text{m}$ ($\\div 100$).",
+        "**اضرب $r$ في المركبة العمودية $F_\\perp$** وتأكد أن الوحدة $\\text{N}\\cdot\\text{m}$."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "وحدة وقانون",
+          "promptAr": "ما وحدة العزم ($\\tau$) في النظام الدولي؟ وهل هو كمية قياسية أم متجهة؟",
+          "answerAr": "وحدته **$\\text{N}\\cdot\\text{m}$** (نيوتن·متر)، وهو كمية **متجهة** (`vector`) له مقدار واتجاه دوران."
+        },
+        {
+          "tagAr": "فخ السنوات",
+          "promptAr": "مسطرة طولها $100\\text{ cm}$ محورها عند $50\\text{ cm}$، وتؤثر قوة عند علامة $35\\text{ cm}$. كم قيمة الذراع $r$ بالمتر؟",
+          "answerAr": "$r = |50 - 35| = 15\\text{ cm} = 0.15\\text{ m}$ (نطرح موقع المحور، ونحول للمتر!)."
+        },
+        {
+          "tagAr": "فهم عميق",
+          "promptAr": "قوة لها مركبتان: موازية $F_\\parallel = 50\\text{ N}$ وعمودية $F_\\perp = 10\\text{ N}$. أيّهما يصنع عزمًا؟",
+          "answerAr": "**العمودية فقط ($F_\\perp = 10\\text{ N}$)**؛ أما الموازية فعزمها صفر لأنها تمر بمحور الدوران."
+        }
+      ]
     },
     {
       "id": "ch8_s3",
       "titleAr": "مقدار العزم $r F \\sin\\theta$ وحالات العزم الصفري الثلاث",
       "titleEn": "Torque Magnitude & The Three Zero-Torque Cases",
-      "intuition": "إذا كانت القوة مائلة بزاوية $\\theta$ بالنسبة للمتجه $\\vec{r}$، نأخذ الجزء العمودي منها فقط وهو $F\\sin\\theta$. من هذا القانون نفسه نفهم فورًا متى يصبح العزم **صفرًا** بدون أي حساب طويل: إذا أثّرت القوة في المحور نفسه ($r = 0$)، أو كانت موازية للذراع ($\\theta = 0^\\circ$ أو $180^\\circ$).",
+      "intuition": "**كيف تتخيلها؟** عندما تميل القوة بزاوية $\\theta$ عن القضيب، فإن الجزء العمودي الذي يدوّر القضيب فعليًا هو الضلع المقابل للزاوية أي $F\\sin\\theta$. لذلك يصل العزم لأكبر قيمة ممكنة عند $\\theta = 90^\\circ$ ($\\sin 90^\\circ = 1$).\n**متى ينعدم العزم تمامًا بدون حساب؟** انظر إلى الحدود الثلاثة في $r F \\sin\\theta$: إذا كان $r = 0$ (القوة عند المحور نفسه)، أو $\\theta = 0^\\circ$ (قوة تشد بموازاة القضيب للخارج)، أو $\\theta = 180^\\circ$ (قوة تدفع بموازاة القضيب نحو المحور) ← فالناتج **صفر فورًا**!\n**جسر الإنجليزي في التكنو:** `at an angle to the rod` ← استخدم $\\sin\\theta$؛ أما `at an angle to the vertical/normal` (الزاوية مع العمودي على القضيب) ← فالمركبة العمودية تكون مجاورة للزاوية أي **$F\\cos\\theta$**!",
       "imagePath": "./assets/images/ch8/ch8_p03_torque_angle_theta.png",
       "formulaBoard": [
         {
-          "formula": "$$|\\vec{\\tau}| = |\\vec{r}|\\,|\\vec{F}|\\sin\\theta$$",
-          "meaning": "القانون العام لمقدار العزم (وحدته $\\text{N}\\cdot\\text{m}$)، ويكون أقصى ما يمكن عند $\\theta = 90^\\circ$ حيث $\\sin 90^\\circ = 1$."
+          "formula": "$$|\\vec{\\tau}| = r F \\sin\\theta \\quad (\\theta \\text{ with the rod})$$",
+          "trigger": "قوة مائلة بزاوية $\\theta$ بالنسبة للقضيب (`angle with the rod`)",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$",
+          "meaning": "أقصى عزم يكون عند $\\theta = 90^\\circ$ حيث $\\sin 90^\\circ = 1 \\Rightarrow \\tau_{\\max} = rF$.",
+          "mnemonic": "**الشغل $\\cos$، العزم $\\sin$!** تذكّرها للأبد: Work = $F\\Delta x\\cos\\theta$ | Torque = $rF\\sin\\theta$."
         },
         {
-          "formula": "$$\\tau = 0 \\iff r = 0 \\; \\text{or} \\; \\theta = 0^\\circ \\; \\text{or} \\; \\theta = 180^\\circ$$",
-          "meaning": "احفظ حالات العزم الصفري الثلاث؛ توفر عليك نصف الوقت في مسائل تعدد القوى!"
+          "formula": "$$\\tau = 0 \\iff r = 0 \\;\\; \\text{or} \\;\\; \\theta = 0^\\circ \\;\\; \\text{or} \\;\\; \\theta = 180^\\circ$$",
+          "trigger": "`force applied at pivot` أو `parallel to the rod` (حالات العزم الصفري الثلاث)",
+          "unit": "$\\tau = 0\\text{ N}\\cdot\\text{m}$",
+          "meaning": "أي قوة يمرّ خط عملها بنقطة الارتكاز (`line of action passes through pivot`) عزمها صفر مهما كان مقدارها!",
+          "mnemonic": "**ثلاثي الصفر:** عند المسمار ($r = 0$) أو على طول المسطرة ($0^\\circ, 180^\\circ$) ← اشطبها فورًا!"
         }
       ],
-      "doctorTrap": "احذر من موقع الزاوية في الرسم! إذا أعطاك الدكتور الزاوية مع **الخط العمودي** على القضيب (كما في القوة $F_2$ في سلايد 10 من الفصل الثامن)، فالمركبة العمودية تكون $F\\cos\\theta$ وليست $F\\sin\\theta$! انظر دائمًا للرسم وحدد الضلع العمودي على القضيب.",
+      "doctorTrap": "**فخ سلايد 10 الشهير (الزاوية مع العمودي):** إذا رسم الدكتور زاوية $30^\\circ$ بين السهم والخط **الرأسي العمودي على القضيب** (وليس مع القضيب نفسه)، فإن الضلع العمودي على القضيب يصبح **المجاور للزاوية** ($F\\cos 30^\\circ$)! لا تعوّض $\\sin$ عميانيًا — انظر إلى الرسم لثانيتين أولًا!",
       "workedMiniExample": {
         "promptEn": "A force of $40\\text{ N}$ acts at $3.0\\text{ m}$ from the pivot at $\\theta = 30^\\circ$ to the rod. Calculate the magnitude of the torque.",
-        "stepsAr": "نطبق القانون العام مباشرة:\n$$|\\tau| = r F \\sin 30^\\circ = 3.0 \\times 40 \\times 0.5 = 60\\text{ N}\\cdot\\text{m}$$"
+        "stepsAr": "1) **المفتاح:** الزاوية $30^\\circ$ محصورة مع القضيب (`to the rod`) ← نستخدم $\\sin 30^\\circ = 0.5$.\n2) **القانون والتعويض:** $$|\\tau| = r F \\sin 30^\\circ = 3.0 \\times 40 \\times 0.5 = 60\\text{ N}\\cdot\\text{m}$$"
       },
-      "keywords": ["torque", "pivot"],
-      "relatedBankTags": ["ch8_torque_angle", "ch8_zero_torque"],
-      "checkQuestionId": "lesson_ch8_check_01"
+      "keywords": [
+        "torque",
+        "pivot"
+      ],
+      "relatedBankTags": [
+        "ch8_torque_angle",
+        "ch8_zero_torque"
+      ],
+      "checkQuestionId": "lesson_ch8_check_01",
+      "estimatedMinutes": 6,
+      "coreSummary": "القانون العام للعزم هو $|\\tau| = r F \\sin\\theta$؛ ويكون العزم **صفرًا فورًا** في 3 حالات ذهبية: عند المحور ($r = 0$) أو موازيًا للذراع ($\\theta = 0^\\circ$ أو $180^\\circ$) — وانتبه هل الزاوية مع القضيب ($\\sin$) أم مع العمودي ($\\cos$)!",
+      "solveRecipe": [
+        "**افحص ثلاثي الصفر أولًا:** هل $r = 0$ أو القوة موازية للقضيب؟ إذا نعم ← $\\tau = 0$ فورًا!",
+        "**افحص أين مرسومة الزاوية $\\theta$:** مع القضيب ← استخدم $r F \\sin\\theta$؛ مع الخط العمودي على القضيب ← استخدم $r F \\cos\\theta$!",
+        "**احسب المقدار** ثم انتقل لتحديد الإشارة ($+$ أو $-$) حسب اتجاه الدوران."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "تفرقة ذهبية",
+          "promptAr": "ما الفرق في الدالة المثلثية بين قانون الشغل ($W$) وقانون العزم ($\\tau$)؟",
+          "answerAr": "الشغل يأخذ $\\cos\\theta$ ($W = F\\Delta x\\cos\\theta$)، بينما العزم يأخذ $\\sin\\theta$ ($\\tau = r F\\sin\\theta$ عند قياس الزاوية مع الذراع)."
+        },
+        {
+          "tagAr": "حالات الصفر",
+          "promptAr": "اذكر الحالات الثلاث التي يكون فيها العزم مساويًا للصفر رغم وجود قوة $F \\ne 0$.",
+          "answerAr": "1) القوة عند المحور ($r = 0$). 2) القوة موازية للذراع للخارج ($\\theta = 0^\\circ$). 3) القوة موازية للذراع نحو المحور ($\\theta = 180^\\circ$)."
+        },
+        {
+          "tagAr": "فخ الزاوية",
+          "promptAr": "قوة $20\\text{ N}$ تصنع زاوية $30^\\circ$ مع **الخط العمودي** على قضيب أفقي. ما مقدار مركبتها العمودية؟",
+          "answerAr": "لأن الزاوية مع العمودي، المركبة العمودية هي المجاور: $F_\\perp = 20\\cos 30^\\circ \\approx 17.3\\text{ N}$ (وليس $20\\sin 30^\\circ$!)."
+        }
+      ]
     },
     {
       "id": "ch8_s4",
       "titleAr": "إشارة العزم واتجاه الدوران (موجب عكس العقارب، سالب مع العقارب)",
       "titleEn": "Torque Sign Convention: Counterclockwise (+) vs Clockwise (-)",
-      "intuition": "العزم كمية متجهة، ولكي نجمع عدة عزوم دون خطأ اتفق الفيزيائيون على قاعدة إشارات ثابتة لا تتغير: ثبّت إصبعك على نقطة الارتكاز (pivot) وتخيّل أين تدور المسطرة إذا دفعتها هذه القوة وحدها. إن دارت **عكس عقارب الساعة** (counterclockwise) فالعزم **موجب ($+$)** وخارج من الصفحة ($\\odot$). وإن دارت **مع عقارب الساعة** (clockwise) فالعزم **سالب ($-$)** وداخل إلى الصفحة ($\\otimes$).",
+      "intuition": "**كيف تتخيلها بيدك في ثانيتين؟** ضع قلمك على الطاولة، ثبّت إصبعك اليسار على نقطة الـ `pivot`، ثم ادفع القلم بإصبعك اليمين باتجاه السهم الذي في السؤال! انظر كيف دار القلم: إن دار **عكس عقارب الساعة** (`counterclockwise = CCW`) ضع فورًا **($+$)**؛ وإن دار **مع عقارب الساعة** (`clockwise = CW`) ضع فورًا **($-$)**.\n**لماذا تفشل قاعدة (فوق موجب وتحت سالب) هنا؟** جرّب بالقلم الآن! قوة **للأسفل** على يمين المحور تدير القلم مع العقارب (**سالب $-$**)، لكن نفس القوة **للأسفل** على **يسار** المحور تديره عكس العقارب (**موجب $+$**)! إذن نفس اتجاه السهم أعطى إشارتين متعاكستين!\n**جسر الإنجليزي في التكنو:** `counterclockwise (CCW)` / `out of the page` ($\\odot$) = موجب ($+$)؛ `clockwise (CW)` / `into the page` ($\\otimes$) = سالب ($-$).",
       "imagePath": "./assets/images/ch8/ch8_p04_torque_sign_ccw.png",
       "formulaBoard": [
         {
-          "formula": "$$\\text{Counterclockwise (CCW)} \\implies \\tau > 0 \\; (\\odot \\text{ out of page})$$",
-          "meaning": "الدوران عكس عقارب الساعة يأخذ إشارة موجبة دائمًا."
+          "formula": "$$\\text{CCW (counterclockwise)} \\implies \\tau > 0 \\;\\; (\\odot \\text{ out of page})$$",
+          "trigger": "`counterclockwise` / `out of the page` (الدوران عكس عقارب الساعة)",
+          "unit": "إشارة موجبة ($+$)",
+          "meaning": "بقاعدة اليد اليمنى: لف أصابعك عكس العقارب فيشير إبهامك نحوك (خارج من الصفحة $\\odot$).",
+          "mnemonic": "**عكس العقارب = موجب ($+$) وخارج ($\\odot$):** تذكّر أن العكس يفتح البرغي للخارج!"
         },
         {
-          "formula": "$$\\text{Clockwise (CW)} \\implies \\tau < 0 \\; (\\otimes \\text{ into page})$$",
-          "meaning": "الدوران مع عقارب الساعة يأخذ إشارة سالبة دائمًا."
+          "formula": "$$\\text{CW (clockwise)} \\implies \\tau < 0 \\;\\; (\\otimes \\text{ into page})$$",
+          "trigger": "`clockwise` / `into the page` (الدوران مع عقارب الساعة)",
+          "unit": "إشارة سالبة ($-$)",
+          "meaning": "بقاعدة اليد اليمنى: لف أصابعك مع العقارب فيشير إبهامك داخل الصفحة ($\\otimes$).",
+          "mnemonic": "**مع العقارب = سالب ($-$) وداخل ($\\otimes$):** مثل شدّ البرغي للداخل في الحائط!"
         }
       ],
-      "doctorTrap": "خطأ شائع: ربط «أعلى = موجب» و«أسفل = سالب»! هذا غير صحيح في العزم! قوة للأسفل على **يسار** المحور تُدير اللوح عكس عقارب الساعة (موجب $+$)، بينما نفس القوة للأسفل على **يمين** المحور تُديره مع عقارب الساعة (سالب $-$). حدّد الإشارة من **اتجاه الدوران** دائمًا!",
+      "doctorTrap": "**أكبر غلطة إشارة في الفصل الثامن:** الطالب يرى سهمًا يشير **للأسفل** فيضع سالبًا تلقائيًا دون أن ينتبه أن القوة تقع على **يسار المحور**! قوة للأسفل يسار المحور تدور عكس عقارب الساعة ← إشارتها **موجبة ($+$)**!",
       "workedMiniExample": {
         "promptEn": "A $15\\text{ N}$ perpendicular force acts at $2.0\\text{ m}$ from the pivot and tends to rotate the rod clockwise. Write the torque with its sign.",
-        "stepsAr": "المقدار: $|\\tau| = 2.0 \\times 15 = 30\\text{ N}\\cdot\\text{m}$. وبما أن الدوران مع عقارب الساعة (clockwise) تكون الإشارة سالبة:\n$$\\tau = -30\\text{ N}\\cdot\\text{m} \\; (\\text{into the page } \\otimes)$$"
+        "stepsAr": "1) **المقدار:** $|\\tau| = r F = 2.0 \\times 15 = 30\\text{ N}\\cdot\\text{m}$.\n2) **الإشارة:** كلمة `clockwise` (مع عقارب الساعة) ← سالب ($-$) وداخل الصفحة ($\\otimes$):\n$$\\tau = -30\\text{ N}\\cdot\\text{m} \\quad (\\text{into the page } \\otimes)$$"
       },
-      "keywords": ["counterclockwise", "clockwise", "torque"],
-      "relatedBankTags": ["ch8_torque_sign"],
-      "checkQuestionId": "lesson_ch8_check_02"
+      "keywords": [
+        "counterclockwise",
+        "clockwise",
+        "torque"
+      ],
+      "relatedBankTags": [
+        "ch8_torque_sign"
+      ],
+      "checkQuestionId": "lesson_ch8_check_02",
+      "estimatedMinutes": 6,
+      "coreSummary": "لا تربط إشارة العزم بـ(أعلى/أسفل)! الإشارة يحددها **اتجاه الدوران حول المحور فقط**: عكس عقارب الساعة (`CCW`) موجب ($+$، خارج من الصفحة $\\odot$)، ومع عقارب الساعة (`CW`) سالب ($-$، داخل للصفحة $\\otimes$).",
+      "solveRecipe": [
+        "**طبّق «اختبار القلم» على الورقة:** ثبّت المحور وتخيّل دوران المسطرة تحت تأثير هذه القوة وحدها.",
+        "**اختر الإشارة فورًا قبل الحساب:** `CCW` $\\Rightarrow (+)$ | `CW` $\\Rightarrow (-)$.",
+        "**اكتب العزم كاملًا بالإشارة:** مثلًا $\\tau = -30\\text{ N}\\cdot\\text{m}$."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "قاعدة الإشارات",
+          "promptAr": "ما إشارة العزم واتجاهه (`into/out of page`) لكل من `CCW` و`CW`؟",
+          "answerAr": "`CCW` (عكس العقارب): **موجب ($+$)** و`out of page` ($\\odot$). `CW` (مع العقارب): **سالب ($-$)** و`into page` ($\\otimes$)."
+        },
+        {
+          "tagAr": "اختبار القلم",
+          "promptAr": "لوح محوره في المنتصف، وتؤثر قوة **للأسفل** على طرفه **الأيسر**. هل عزمها موجب أم سالب؟",
+          "answerAr": "**موجب ($+$)**! لأن الدفع للأسفل على اليسار يُدير اللوح عكس عقارب الساعة (`CCW`)."
+        },
+        {
+          "tagAr": "اختبار القلم 2",
+          "promptAr": "نفس اللوح محوره في المنتصف، وتؤثر قوة **للأعلى** على طرفه **الأيسر**. هل عزمها موجب أم سالب؟",
+          "answerAr": "**سالب ($-$)**! لأن الدفع للأعلى على اليسار يُدير اللوح مع عقارب الساعة (`CW`)."
+        }
+      ]
     },
     {
       "id": "ch8_s5",
       "titleAr": "العزم المحصّل واللوح المرتكز على نقطة ارتكاز (Fulcrum)",
       "titleEn": "Net Torque & A Board on a Fulcrum",
-      "intuition": "عندما يرتكز لوح منتظم في منتصفه على مثلث ارتكاز (support / fulcrum)، هناك قوتان تمرّان بالمحور نفسه: وزن اللوح $mg$ (لأنه في المنتصف) والقوة العمودية $N$ من المثلث. إذن عزم كلٍ منهما حول المنتصف يساوي **صفرًا**! ويتبقى عليك فقط جمع عزوم القوى الخارجية بإشاراتها.",
+      "intuition": "**كيف تتخيلها؟** عندما يرتكز لوح منتظم في منتصفه على مثلث ارتكاز (`fulcrum`), هناك قوتان تمرّان بنقطة الارتكاز نفسها: رد فعل المثلث $N$، ووزن اللوح المنتظم $mg$ (لأن مركز ثقل اللوح المنتظم في منتصفه بالضبط!). بما أن ذراعهما $r = 0$ فعزمهما صفر، فتختصرهما فورًا وتجمع فقط القوى الخارجية.\n**ماذا لو كان المحور عند أحد الطرفين؟** هنا يبتعد مركز اللوح عن المحور بمسافة نصف الطول ($r = L/2$)! فإن لم يقل السؤال `massless` (مهمل الكتلة)، **يجب** عليك إضافة عزم وزن اللوح $mg$ عند المنتصف وإلا خسرت السؤال!\n**جسر الإنجليزي في التكنو:** `uniform board of mass M` + المحور عند الطرف ← ارسم سهم $Mg$ للأسفل عند منتصف اللوح ($r = L/2$)؛ أما `massless / light / negligible mass` ← لا يوجد وزن للوح ($Mg = 0$).",
       "imagePath": "./assets/images/ch8/ch8_p08_board_fulcrum.png",
       "formulaBoard": [
         {
-          "formula": "$$\\tau_{\\text{net}} = \\tau_1 + \\tau_2 + \\tau_3 + \\dots$$",
-          "meaning": "العزم المحصّل هو المجموع الجبري لعزوم جميع القوى مع الحفاظ على إشارة ($+$) لـ CCW و($-$) لـ CW."
+          "formula": "$$\\tau_{\\text{net}} = \\tau_1 + \\tau_2 + \\tau_3 + \\dots = \\sum (\\pm r_i F_{i,\\perp})$$",
+          "trigger": "`net torque` / `board on a fulcrum` (العزم المحصّل لعدة قوى)",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$",
+          "meaning": "إذا كان الناتج موجبًا يدور النظام `CCW`، وإذا كان سالبًا يدور `CW`، وإذا كان صفرًا فهو في اتزان دوراني.",
+          "mnemonic": "**احذف المارّين بالمسمار أولًا، ثم اجمع ($+$) و($-$) لكل قوة باقية!**"
+        },
+        {
+          "formula": "$$\\tau_{\\text{weight}} = \\begin{cases} 0 & \\text{(pivot at center or massless)} \\\\ \\pm \\left(\\frac{L}{2}\\right)(Mg) & \\text{(uniform rod pivoted at one end)} \\end{cases}$$",
+          "trigger": "`uniform rod of mass M` (قضيب منتظم له كتلة ومحوره ليس في المنتصف)",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$",
+          "meaning": "وزن القضيب المنتظم يؤثر دائمًا في **منتصف طوله** ($L/2$) باتجاه الأسفل.",
+          "mnemonic": "**وزن اللوح في النص ($L/2$):** إن كان المسمار في النص اختفى، وإن كان على الطرف ظهر بذراع $L/2$!"
         }
       ],
-      "doctorTrap": "تأكّد أين يقع المحور (pivot)! إذا كان المحور في منتصف اللوح فعزم الوزن $mg$ صفر، أما إذا كان المحور عند **أحد الطرفين** ولم يذكر السؤال أن اللوح massless، فعزم الوزن $mg$ **لا يساوي صفرًا** وذراعه نصف طول اللوح ($L/2$)!",
+      "doctorTrap": "**فخ وزن اللوح المنسي:** إذا أعطاك السؤال كتلة اللوح `uniform 4 kg rod of length 2 m pivoted at its left end`، فلا تتجاهل كتلته! أضف فورًا قوة وزن $Mg = 40\\text{ N}$ للأسفل عند المنتصف ($r = 1.0\\text{ m}$)، وعزمها حول الطرف الأيسر سالب ($-40\\text{ N}\\cdot\\text{m}$)!",
       "workedMiniExample": {
         "promptEn": "A board is pivoted at its center. On the right side, $F_1 = 10\\text{ N}$ pushes upward at $3.0\\text{ m}$ and $F_2 = 12\\text{ N}$ pushes downward at $2.0\\text{ m}$. Find $\\tau_{\\text{net}}$.",
-        "stepsAr": "1) القوة $F_1$ للأعلى على اليمين تُدير عكس العقارب (موجب): $\\tau_1 = +3.0 \\times 10 = +30\\text{ N}\\cdot\\text{m}$.\n2) القوة $F_2$ للأسفل على اليمين تُدير مع العقارب (سالب): $\\tau_2 = -2.0 \\times 12 = -24\\text{ N}\\cdot\\text{m}$.\n3) المجموع: $$\\tau_{\\text{net}} = +30 - 24 = +6.0\\text{ N}\\cdot\\text{m} \\; (\\text{CCW})$$"
+        "stepsAr": "1) **قوى المحور:** $N$ ووزن اللوح يمران بالمنتصف ← عزمهما صفر.\n2) **القوة $F_1$** (للأعلى على اليمين ← `CCW` موجب): $\\tau_1 = +3.0 \\times 10 = +30\\text{ N}\\cdot\\text{m}$.\n3) **القوة $F_2$** (للأسفل على اليمين ← `CW` سالب): $\\tau_2 = -2.0 \\times 12 = -24\\text{ N}\\cdot\\text{m}$.\n4) **العزم المحصّل:** $$\\tau_{\\text{net}} = +30 - 24 = +6.0\\text{ N}\\cdot\\text{m} \\quad (\\text{CCW})$$"
       },
-      "keywords": ["torque", "pivot", "counterclockwise", "clockwise"],
-      "relatedBankTags": ["ch8_net_torque", "ch8_fulcrum_board"]
+      "keywords": [
+        "torque",
+        "pivot",
+        "counterclockwise",
+        "clockwise"
+      ],
+      "relatedBankTags": [
+        "ch8_net_torque",
+        "ch8_fulcrum_board"
+      ],
+      "estimatedMinutes": 6,
+      "coreSummary": "العزم المحصّل هو المجموع الجبري لعزوم كل القوى بإشاراتها ($\\tau_{\\text{net}} = \\sum \\tau_i$)؛ وأي قوة تمر بالمحور (مثل $N$، ووزن اللوح $mg$ إذا كان المحور في المنتصف) عزمها **صفر**!",
+      "solveRecipe": [
+        "**افحص اللوح أولًا:** هل هو `massless` أم له كتلة $M$؟ وأين المحور (منتصف أم طرف)؟",
+        "**اشطب كل قوة تمر بالمحور** (دائمًا $N$ عند الارتكاز، و$Mg$ إن كان المحور بالمنتصف).",
+        "**احسب $\\tau_i = \\pm r_i F_{i,\\perp}$ لكل قوة متبقية** (باختبار القلم للإشارة) ثم اجمعها جمعًا جبريًا."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "فخ وزن اللوح",
+          "promptAr": "قضيب منتظم طوله $4.0\\text{ m}$ وكتلته $5.0\\text{ kg}$ ($g = 10$) مثبّت من طرفه الأيسر. كم عزم وزنه حول الطرف الأيسر؟",
+          "answerAr": "الوزن $Mg = 50\\text{ N}$ يؤثر في المنتصف ($r = L/2 = 2.0\\text{ m}$) للأسفل ← يدور `CW` (سالب): $\\tau = -2.0 \\times 50 = -100\\text{ N}\\cdot\\text{m}$."
+        },
+        {
+          "tagAr": "حذف ذكي",
+          "promptAr": "لماذا يساوي عزم وزن اللوح $Mg$ صفرًا عندما يكون الـ `fulcrum` في منتصف اللوح؟",
+          "answerAr": "لأن وزن اللوح المنتظم يؤثر في منتصفه تمامًا، فتكون المسافة عن المحور $r = 0 \\Rightarrow \\tau = 0$."
+        },
+        {
+          "tagAr": "تفسير الناتج",
+          "promptAr": "حسبت العزم المحصّل فظهر $\\tau_{\\text{net}} = -14\\text{ N}\\cdot\\text{m}$. ماذا يعني الرقم وماذا تعني الإشارة؟",
+          "answerAr": "يدور النظام **مع عقارب الساعة (`CW`)** بعزم محصّل مقداره $14\\text{ N}\\cdot\\text{m}$ (واتجاه متجه العزم داخل الصفحة $\\otimes$)."
+        }
+      ]
     },
     {
       "id": "ch8_s6",
       "titleAr": "استراتيجية حل مسائل القضيب متعدد القوى في الامتحان",
       "titleEn": "Multi-Force Pivoted Rod Strategy",
-      "intuition": "عندما ترى في الامتحان قضيبًا عليه ثلاث أو أربع قوى بزاويا مختلفة، لا ترتبك! حوّل المسألة إلى 4 خطوات روتينية مضمونة: (1) حدد موقع الـ pivot وألغِ أي قوة تمر به فورًا؛ (2) اسأل هل القضيب مهمل الكتلة (massless) أم له وزن $mg$؛ (3) استخرج المركبة العمودية لكل قوة متبقية واضربها في بعدها عن المحور؛ (4) ضع الإشارة ($+$ أو $-$) ثم اجمع.",
+      "intuition": "**كيف تتخلص من رهبة الرسم المزدحم؟** في امتحان التكنو يضع الدكتور 3 أو 4 أسهم وزوايا مختلفة على قضيب واحد ليُربكك! لكن بمجرد تطبيق خطة الفلترة ستكتشف أن نصف القوى عزمها صفر أصلًا (عند المحور أو موازية للقضيب)، ولا يتبقى عادةً إلا قوتان أو ثلاث!\n**كيف تضمن عدم الخطأ في الزوايا؟** اسأل نفسك أمام كل قوة مائلة سؤالًا واحدًا: «ما الضلع العمودي على القضيب؟» إن كانت الزاوية مرسومة **مع القضيب** فالعمودي هو $F\\sin\\theta$؛ وإن كانت مرسومة **مع الخط العمودي** فالعمودي هو $F\\cos\\theta$.\n**جسر الإنجليزي في التكنو:** `pivoted at its left end` ← كل المسافات تُقاس من الطرف الأيسر ($x = 0$)؛ `horizontal massless rod` ← لا عزم للوزن.",
       "imagePath": "./assets/images/ch8/ch8_p10_massless_rod_setup.png",
       "formulaBoard": [
         {
-          "formula": "$$\\tau_{\\text{net}} = \\sum (\\pm r_i F_{i,\\perp})$$",
-          "meaning": "كل قوة عند المحور ($r = 0$) تُحذف فورًا قبل الحساب لتوفير الوقت وتجنب الأخطاء."
+          "formula": "$$\\tau_{\\text{net}} = \\sum \\tau_{\\text{CCW}} - \\sum |\\tau_{\\text{CW}}|$$",
+          "trigger": "قضيب عليه 3–4 قوى مائلة ومطلوب $\\tau_{\\text{net}}$ (نمط سلايد 10)",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$",
+          "meaning": "اجمع كل عزوم `CCW` الموجبة معًا، واطرح منها كل عزوم `CW` السالبة بعد شطب القوى ذات العزم الصفري.",
+          "mnemonic": "**خطة الـ 4 خطوات:** (1) اشطب المار بالمحور، (2) افحص الكتلة، (3) عمودي × ذراع، (4) `CCW` ناقص `CW`."
         }
       ],
-      "doctorTrap": "في سلايد 10 من الفصل الثامن، القوة $F_3 = 30\\text{ N}$ موضوعة عند الطرف الأيسر (نفس نقطة الـ pivot!) بزاوية $45^\\circ$ كفخ متعمّد لإضاعة وقتك! عزمها يساوي **صفرًا** فورًا لأن $r_3 = 0$ بغض النظر عن قيمتها أو زاويتها.",
+      "doctorTrap": "**فخ القوة المزروعة عند المحور (سلايد 10):** يضع الدكتور قوة مثل $F_3 = 30\\text{ N}$ بزاوية $45^\\circ$ عند الطرف الأيسر حيث يقع الـ `pivot`! الهدف تضييع وقتك في حساب $30\\sin 45^\\circ$، بينما جواب عزمها **صفر فورًا** لأن $r_3 = 0$!",
       "workedMiniExample": {
         "promptEn": "A $4.0\\text{ m}$ massless rod is pivoted at its left end. $F_1 = 20\\text{ N}$ acts perpendicular downward at $4.0\\text{ m}$, and $F_2 = 30\\text{ N}$ acts upward at $2.0\\text{ m}$ at $30^\\circ$ from the vertical. Find $\\tau_{\\text{net}}$.",
-        "stepsAr": "1) القضيب massless إذن $mg = 0$.\n2) القوة $F_1$ للأسفل عند $4.0\\text{ m}$ تُدير مع العقارب (سالب): $\\tau_1 = -4.0 \\times 20 = -80.0\\text{ N}\\cdot\\text{m}$.\n3) القوة $F_2$ زاويتها $30^\\circ$ مع العمودي إذن مركبتها العمودية $30\\cos 30^\\circ$ وتُدير عكس العقارب (موجب): $\\tau_2 = +2.0 \\times 30 \\cos 30^\\circ \\approx +51.96\\text{ N}\\cdot\\text{m}$.\n4) المجموع: $$\\tau_{\\text{net}} = -80.0 + 51.96 \\approx -28.0\\text{ N}\\cdot\\text{m}$$"
+        "stepsAr": "1) **فحص الكتلة:** القضيب `massless` إذن لا وزن.\n2) **$F_1$** (عمودية للأسفل عند $4.0\\text{ m}$ ← `CW` سالب): $\\tau_1 = -4.0 \\times 20 = -80.0\\text{ N}\\cdot\\text{m}$.\n3) **$F_2$** (زاوية $30^\\circ$ **مع العمودي** ← العمودي هو $30\\cos 30^\\circ$، للأعلى ← `CCW` موجب): $\\tau_2 = +2.0 \\times 30\\cos 30^\\circ \\approx +51.96\\text{ N}\\cdot\\text{m}$.\n4) **المجموع:** $$\\tau_{\\text{net}} = -80.0 + 51.96 \\approx -28.0\\text{ N}\\cdot\\text{m}$$"
       },
-      "keywords": ["massless", "pivot", "torque", "clockwise", "counterclockwise"],
-      "relatedBankTags": ["ch8_multi_force_rod"],
-      "checkQuestionId": "lesson_ch8_check_03"
+      "keywords": [
+        "massless",
+        "pivot",
+        "torque",
+        "clockwise",
+        "counterclockwise"
+      ],
+      "relatedBankTags": [
+        "ch8_multi_force_rod"
+      ],
+      "checkQuestionId": "lesson_ch8_check_03",
+      "estimatedMinutes": 7,
+      "coreSummary": "مسائل القضيب متعدد القوى تُحلّ بـ 4 خطوات روتينية خلال 40 ثانية: **(1) حدّد الـ pivot واشطب أي قوة عنده، (2) افحص هل هو `massless`، (3) احسب $r F_\\perp$ بدقة الزاوية، (4) ضع ($+$ / $-$) واجمع.**",
+      "solveRecipe": [
+        "**فلترة الصفر:** اشطب فورًا أي قوة عند الـ `pivot` ($r = 0$) أو موازية للقضيب ($\\theta = 0^\\circ, 180^\\circ$).",
+        "**فحص الكتلة:** هل القضيب `massless`؟ إذا لا، أضف سهم الوزن $Mg$ عند المنتصف $L/2$.",
+        "**جدول مصغّر لكل قوة متبقية:** استخرج $(r_i,\\; F_{i,\\perp})$ وإشارة الدوران ($+$ أو $-$) وتأكد هل الزاوية مع القضيب ($\\sin$) أم مع العمودي ($\\cos$).",
+        "**اجمع جبريًا** وتحقق من الإشارة النهائية."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "فخ سلايد 10",
+          "promptAr": "قوة $F_3 = 50\\text{ N}$ تميل بزاوية $60^\\circ$ وتؤثر عند نقطة الـ `pivot` نفسها. كم عزمها؟",
+          "answerAr": "**$0\\text{ N}\\cdot\\text{m}$ فورًا!** لأن $r = 0$ مهما كانت قيمة القوة أو الزاوية."
+        },
+        {
+          "tagAr": "خوارزمية سريعة",
+          "promptAr": "ما أول خطوتين تفعلها قبل لمس الآلة الحاسبة عند رؤية قضيب عليه 4 قوى؟",
+          "answerAr": "1) تحديد موقع الـ `pivot` وشطب كل قوة تمر به أو توازي القضيب. 2) التأكد هل القضيب `massless` أم له وزن $Mg$ في المنتصف."
+        },
+        {
+          "tagAr": "فخ الزاوية",
+          "promptAr": "متى نستخدم $\\cos\\theta$ بدل $\\sin\\theta$ في حساب العزم على قضيب أفقي؟",
+          "answerAr": "عندما تكون الزاوية $\\theta$ مرسومة مع **الخط الرأسي العمودي** على القضيب (وليس مع القضيب نفسه)."
+        }
+      ]
+    },
+    {
+      "id": "ch8_review",
+      "isReviewSlide": true,
+      "estimatedMinutes": 7,
+      "titleAr": "المراجعة الشاملة السريعة للفصل 8 (80% من علامات الفصل في 7 دقائق)",
+      "titleEn": "Chapter 8 Master Review Sheet: Rotational Motion & Torque",
+      "coreSummary": "الفصل الثامن كله في سطر واحد: **قِس $r$ من المحور (`pivot`) بالمتر، اضرب في المركبة العمودية $F_\\perp$، أعطِها ($+$) لـ `CCW` و($-$) لـ `CW`، ثم اجمع!**",
+      "keywords": [
+        "rigid object",
+        "pivot",
+        "torque",
+        "counterclockwise",
+        "clockwise",
+        "massless"
+      ],
+      "decisionMap": [
+        {
+          "triggerEn": "rotational motion / rigid object",
+          "actionAr": "جسم مثالي لا يتغير حجمه ولا شكله؛ موقع القوة مهم.",
+          "formula": "$\\text{cylinders, disks, boards, bones}$"
+        },
+        {
+          "triggerEn": "force at pivot OR parallel ($0^\\circ, 180^\\circ$)",
+          "actionAr": "اشطبها فورًا بدون حساب — عزمها صفر!",
+          "formula": "$\\tau = 0\\text{ N}\\cdot\\text{m}$"
+        },
+        {
+          "triggerEn": "angle $\\theta$ with the rod",
+          "actionAr": "المركبة العمودية تأخذ $\\sin\\theta$.",
+          "formula": "$|\\tau| = r F \\sin\\theta$"
+        },
+        {
+          "triggerEn": "angle $\\theta$ with the vertical / normal",
+          "actionAr": "المركبة العمودية مجاورة للزاوية فتأخذ $\\cos\\theta$!",
+          "formula": "$|\\tau| = r F \\cos\\theta$"
+        },
+        {
+          "triggerEn": "counterclockwise (`CCW`) / out of page",
+          "actionAr": "اتجاه دوران موجب وخارج من الصفحة ($\\odot$).",
+          "formula": "$\\tau > 0 \\; (\\odot)$"
+        },
+        {
+          "triggerEn": "clockwise (`CW`) / into page",
+          "actionAr": "اتجاه دوران سالب وداخل إلى الصفحة ($\\otimes$).",
+          "formula": "$\\tau < 0 \\; (\\otimes)$"
+        },
+        {
+          "triggerEn": "uniform rod of mass $M$ pivoted at end",
+          "actionAr": "لا تنسَ عزم وزن القضيب $Mg$ عند منتصفه ($r = L/2$)!",
+          "formula": "$|\\tau_w| = (L/2)Mg$"
+        }
+      ],
+      "formulaBoard": [
+        {
+          "formula": "$$|\\vec{\\tau}| = r F_\\perp = r F \\sin\\theta \\quad (\\text{unit: } \\text{N}\\cdot\\text{m})$$",
+          "trigger": "القانون الأساسي للعزم",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$ (متجه)",
+          "meaning": "$r$ من المحور إلى القوة بالمتر، و$\\theta$ الزاوية مع القضيب.",
+          "mnemonic": "ذراع من المسمار × عمودي ($\\sin$ مع القضيب، $\\cos$ مع العمودي)."
+        },
+        {
+          "formula": "$$\\tau_{\\text{net}} = \\sum \\tau_{\\text{CCW}}(+) + \\sum \\tau_{\\text{CW}}(-)$$",
+          "trigger": "العزم المحصّل على لوح أو قضيب متعدد القوى",
+          "unit": "الوحدة: $\\text{N}\\cdot\\text{m}$",
+          "meaning": "المجموع الجبري لجميع العزوم بعد حذف كل قوة تمر بالمحور ($r = 0$).",
+          "mnemonic": "اختبار القلم: `CCW` موجب ($\\odot$) | `CW` سالب ($\\otimes$)."
+        }
+      ],
+      "unitCheatSheet": [
+        {
+          "label": "وحدة العزم ($\\tau$)",
+          "rule": "$\\text{N}\\cdot\\text{m}$ (كمية متجهة — لا نكتبها جول $\\text{J}$ في العزم!)."
+        },
+        {
+          "label": "تحويل السنتيمتر إلى متر",
+          "rule": "$1\\text{ cm} = 0.01\\text{ m}$ (اقسم المسافة على $100$، وقِس دائمًا من الـ `pivot`!)."
+        },
+        {
+          "label": "رموز الاتجاه",
+          "rule": "$\\odot$ خارج من الصفحة = `CCW` ($+$) | $\\otimes$ داخل الصفحة = `CW` ($-$)."
+        },
+        {
+          "label": "ذراع وزن اللوح المنتظم",
+          "rule": "في المنتصف تمامًا ($r = 0$ لو المحور بالمنتصف؛ $r = L/2$ لو المحور عند الطرف)."
+        }
+      ],
+      "topTraps": [
+        "**فخ قياس $r$ من الصفر بدل المحور:** في مسطرة محورها عند $50\\text{ cm}$، قوة عند $40\\text{ cm}$ ذراعها $10\\text{ cm}$ وليس $40\\text{ cm}$!",
+        "**فخ (أسفل = سالب):** قوة للأسفل **يسار** المحور تدور عكس العقارب ← إشارتها **موجبة ($+$)**!",
+        "**فخ الزاوية مع العمودي:** إذا رُسمت الزاوية مع الخط الرأسي، المركبة العمودية $F\\cos\\theta$ وليست $F\\sin\\theta$.",
+        "**فخ القوة عند المحور:** أي قوة عند الـ `pivot` عزمها **صفر** فورًا مهما كبر مقدارها أو زاويتها.",
+        "**فخ نسيان وزن القضيب:** إن أعطاك السؤال كتلة القضيب وكان المحور عند الطرف، أضف عزم $Mg$ عند $L/2$!"
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "قانون أساسي",
+          "promptAr": "ما قانون مقدار العزم، وما وحدته، ومتى يكون أكبر ما يمكن؟",
+          "answerAr": "$|\\tau| = r F\\sin\\theta$، وحدته $\\text{N}\\cdot\\text{m}$، ويكون أكبر ما يمكن عند $\\theta = 90^\\circ$."
+        },
+        {
+          "tagAr": "ثلاثي الصفر",
+          "promptAr": "متى يكون عزم قوة غير صفرية يساوي صفرًا؟ (3 حالات)",
+          "answerAr": "$r = 0$ (عند المحور)، أو $\\theta = 0^\\circ$، أو $\\theta = 180^\\circ$ (موازية للذراع)."
+        },
+        {
+          "tagAr": "إشارات",
+          "promptAr": "قوة للأسفل على **يسار** المحور وقوة للأسفل على **يمين** المحور — ما إشارة كل عزم؟",
+          "answerAr": "يسار المحور للأسفل ← `CCW` (**موجب $+$**). يمين المحور للأسفل ← `CW` (**سالب $-$**)."
+        },
+        {
+          "tagAr": "فخ مسطرة",
+          "promptAr": "مسطرة $100\\text{ cm}$ محورها عند $50\\text{ cm}$؛ قوة عمودية $20\\text{ N}$ للأعلى عند $80\\text{ cm}$. كم عزمها بالإشارة؟",
+          "answerAr": "الذراع $r = 80 - 50 = 30\\text{ cm} = 0.30\\text{ m}$، للأعلى على اليمين ← `CCW` موجب: $\\tau = +0.30 \\times 20 = +6.0\\text{ N}\\cdot\\text{m}$."
+        },
+        {
+          "tagAr": "وزن القضيب",
+          "promptAr": "قضيب منتظم طوله $2\\text{ m}$ وكتلته $3\\text{ kg}$ ($g = 10$) مثبّت من طرفه الأيسر. كم عزم وزنه؟",
+          "answerAr": "الوزن $30\\text{ N}$ عند المنتصف $1.0\\text{ m}$ للأسفل (`CW` سالب) ← $\\tau = -30\\text{ N}\\cdot\\text{m}$."
+        },
+        {
+          "tagAr": "نظري مضمون",
+          "promptAr": "كيف نعامل الجسم في الحركة الانتقالية مقارنة بالحركة الدورانية؟",
+          "answerAr": "الانتقالية: `point-like object`. الدورانية: `rigid object` (شكله وحجمه لا يتغيران)."
+        }
+      ]
     }
   ],
   "checkQuestions": [

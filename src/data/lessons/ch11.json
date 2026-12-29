@@ -7,144 +7,495 @@
       "id": "ch11_s1",
       "titleAr": "مفهوم الموجة وأنواعها (المستعرضة مقابل الطولية)",
       "titleEn": "Wave Motion: Energy Transfer, Transverse vs Longitudinal",
-      "intuition": "عندما ترمي حجرًا في بركة ماء، تتحرك الدوائر نحو الشاطئ بينما ورقة شجر عائمة في الوسط تصعد وتهبط في مكانها فقط! هذه هي الفكرة الأساسية للموجة: الموجة تنقل **الطاقة** (energy) ولا تنقل جزيئات الوسط معها. إذا اهتزت الجزيئات **عموديًا** على انتشار الموجة فهي مستعرضة (transverse)، وإذا اهتزت **بنفس اتجاه** انتشارها فهي طولية (longitudinal مثل الصوت).",
+      "intuition": "**كيف تتخيلها؟** ارمِ حجرًا في بركة ماء عليها ورقة شجر عائمة: الدوائر تصل إلى الشاطئ حاملةً الطاقة، لكن الورقة تبقى في مكانها تصعد وتهبط فقط! إذن **الموجة اضطراب ينقل الطاقة دون انتقال صافي لجزيئات الوسط**.\n**الفرق القاطع بين نوعَي الموجات:**\\n- **الموجة المستعرضة (`transverse`):** تهزّ الحبل للأعلى والأسفل بينما الموجة تمشي للأمام ← اهتزاز **عمودي ($\\perp$)** على اتجاه الانتشار (مثل موجات الوتر والضوء).\\n- **الموجة الطولية (`longitudinal`):** تضغط زنبركًا للأمام والخلف فينتشر التضاغط والتخلخل في الخط نفسه ← اهتزاز **موازٍ ($\\parallel$)** لاتجاه الانتشار (مثل **الصوت** في الهواء والماء!).\n**جسر الإنجليزي في التكنو:** `wave carries` $\\Rightarrow$ `energy only (not matter/particles)`؛ `perpendicular to wave motion` $\\Rightarrow$ `transverse`؛ `parallel to wave motion` / `sound wave` $\\Rightarrow$ `longitudinal`.",
       "imagePath": "./assets/images/ch11/ch11_p01_transverse_wave.png",
       "formulaBoard": [
         {
-          "formula": "$$\\text{Wave carries ENERGY, NOT particles (no net displacement of medium)}$$",
-          "meaning": "حقيقة نظرية ثابتة في الامتحانات: الموجة اضطراب ينتشر حاملاً الطاقة دون انتقال صافي للوسط."
+          "formula": "$$\\text{Wave carries ENERGY only (NO net displacement of medium particles)}$$",
+          "trigger": "سؤال نظري: `What does a wave transport / carry?`",
+          "unit": "حقيقة نظرية 100% مضمونة",
+          "meaning": "الجزيئات تهتز حول مواضع اتزانها فقط، والطاقة هي التي تسافر عبر الوسط.",
+          "mnemonic": "**ورقة الشجر في البركة:** الموجة تسافر بالطاقة، والورقة تراوح مكانها!"
         },
         {
-          "formula": "$$\\text{Transverse: } \\perp \\text{ to motion} \\qquad | \\qquad \\text{Longitudinal: } \\parallel \\text{ to motion}$$",
-          "meaning": "أمثلة: موجات الوتر والضوء مستعرضة؛ وموجات الصوت في الهواء أو الماء طولية."
+          "formula": "$$\\text{Transverse: } \\perp \\text{ (string, light)} \\qquad | \\qquad \\text{Longitudinal: } \\parallel \\text{ (sound)}$$",
+          "trigger": "`transverse wave` vs `longitudinal wave`",
+          "unit": "تصنيف اتجاه الاهتزاز",
+          "meaning": "في الصوت تهتز الجزيئات ذهابًا وإيابًا بموازاة اتجاه انتشار الصوت.",
+          "mnemonic": "**T في Transverse:** شكل حرف **T** عمودي ($\\perp$) ← مستعرضة! و**L في Longitudinal** = على طول الخط ($\\parallel$) ← طولية (الصوت)!"
         }
       ],
-      "doctorTrap": "سؤال حفظ مباشر في التكنو: «The wave carries...» الجواب هو الطاقة فقط (`energy only`) وليس المادة أو الجزيئات (`not particles`)! وموجات الصوت في الهواء والماء هي موجات **طولية** (`longitudinal`) وليست مستعرضة.",
+      "doctorTrap": "**انتبه لأن الفصل 11 لم يكن في ملف السنوات القديم، فدكاترة التكنو يجيبون منه أسئلة حفظ مضمونة الآن!** لا تقع في فخ اعتبار الصوت موجة مستعرضة — الصوت في الهواء والماء **طولية (`longitudinal`)** دائمًا!",
       "workedMiniExample": {
         "promptEn": "Classify a sound wave traveling through seawater and a pulse sent down a stretched guitar string.",
-        "stepsAr": "1) موجة الصوت في مياه البحر: **طولية (longitudinal)** لأن جزيئات الماء تهتز بموازاة اتجاه انتشار الصوت.\n2) النبضة على وتر الغيتار: **مستعرضة (transverse)** لأن أجزاء الوتر تهتز للأعلى والأسفل عموديًا على طول الوتر."
+        "stepsAr": "1) **الصوت في مياه البحر:** موجة **طولية (`longitudinal`)** لأن جزيئات الماء تهتز بموازاة اتجاه انتشار الصوت ($\\parallel$).\n2) **النبضة على وتر الغيتار:** موجة **مستعرضة (`transverse`)** لأن أجزاء الوتر تهتز عموديًا على طول الوتر ($\\perp$)."
       },
-      "keywords": ["transverse wave", "longitudinal wave"],
-      "relatedBankTags": ["ch11_wave_types_theory"]
+      "keywords": [
+        "transverse wave",
+        "longitudinal wave"
+      ],
+      "relatedBankTags": [
+        "ch11_wave_types_theory"
+      ],
+      "estimatedMinutes": 5,
+      "coreSummary": "الموجة تنقل **الطاقة فقط ولا تنقل الجزيئات** (`carries energy, NOT particles`)؛ والمستعرضة (`transverse`) تهتز جزيئاتها **عموديًا** ($\\perp$) على الانتشار، بينما الطولية (`longitudinal` مثل الصوت) تهتز **موازيًا** ($\\parallel$) له!",
+      "solveRecipe": [
+        "**سؤال عن ماذا تنقل الموجة؟** اختر فورًا `energy only` (وليس `particles` أو `mass`).",
+        "**سؤال عن موجات الصوت في الهواء أو الماء؟** اختر فورًا `longitudinal` (اهتزاز $\\parallel$ للانتشار).",
+        "**سؤال عن وتر مشدود أو ضوء؟** اختر فورًا `transverse` (اهتزاز $\\perp$ للانتشار)."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "حفظ نظري",
+          "promptAr": "ماذا تنقل الموجة أثناء انتشارها، وماذا لا تنقل؟",
+          "answerAr": "تنقل **الطاقة (`energy`) فقط**، ولا تنقل جزيئات الوسط (`not particles / no net displacement`)."
+        },
+        {
+          "tagAr": "ربط حرف T",
+          "promptAr": "قارن بين الموجة المستعرضة (`transverse`) والطولية (`longitudinal`) من حيث اتجاه الاهتزاز ومثال لكل منهما.",
+          "answerAr": "`transverse`: عمودي ($\\perp$) مثل الوتر والضوء. `longitudinal`: موازٍ ($\\parallel$) مثل **الصوت**."
+        },
+        {
+          "tagAr": "فخ نظري",
+          "promptAr": "موجة صوتية تنتشر نحو الشرق في الهواء. بأي اتجاه تهتز جزيئات الهواء؟",
+          "answerAr": "**شرقًا وغربًا** (موازيًا لاتجاه الانتشار) لأن الصوت موجة طولية!"
+        }
+      ]
     },
     {
       "id": "ch11_s2",
       "titleAr": "خصائص الموجة الدورية: القمة، القاع، السعة، $\\lambda$، $T$، $f$، و$v$",
       "titleEn": "Periodic Wave: Crest, Trough, Amplitude, Wavelength, Period, Frequency & Speed",
-      "intuition": "تخيّل أنك تراقب أمواج البحر وهي تمرّ بعمود ثابت في الماء: أعلى نقطة هي القمة (**crest**)، وأخفض نقطة هي القاع (**trough**)، وأقصى ارتفاع فوق خط الاتزان هو السعة (**amplitude $A$**). المسافة بين قمتين متتاليتين هي الطول الموجي $\\lambda$، وعدد القمم التي تمرّ بك كل ثانية هو التردد $f$ (بالهرتز $\\text{Hz}$)، وإذا ضربت طول الموجة في عددها بالثانية تحصل على سرعتها $v = \\lambda f$!",
+      "intuition": "**كيف تحفظ مصطلحات الموجة من رسمة واحدة؟**\\n- **القمة (`crest`)** = أعلى نقطة | **القاع (`trough`)** = أخفض نقطة.\\n- **السعة (`amplitude A`)** = المسافة من خط الوسط إلى القمة (وليس من القاع إلى القمة!).\\n- **الطول الموجي (`wavelength` $\\lambda$)** = المسافة بين قمتين متتاليتين (طول موجة كاملة).\\n- **التردد (`frequency` $f$)** = كم موجة تمر بالثانية (بوحدة $\\text{Hz} = \\text{s}^{-1}$)، ومقلوبه هو الزمن الدوري $T = 1/f$.\n**لماذا $v = \\lambda f$ منطقية جدًا؟** لو كان طول كل خطوة $\\lambda = 2\\text{ m}$ وتمشي $f = 3$ خطوات بالثانية، فكم مترًا تقطع بالثانية؟ ببساطة $2 \\times 3 = 6\\text{ m/s}$! وكذلك الموجة: سرعتها = طول الموجة × ترددها.\n**جسر الإنجليزي في التكنو:** `crest to crest` = $1\\lambda$؛ `crest to trough` (مجاور) = $\\frac{1}{2}\\lambda$؛ `time ratio in two media` (سلايد 3: هواء وحديد) = نسبة عكسية $t_{\\text{air}}/t_{\\text{iron}} = v_{\\text{iron}}/v_{\\text{air}}$!",
       "imagePath": "./assets/images/ch11/ch11_p02_periodic_wave.png",
       "formulaBoard": [
         {
-          "formula": "$$f = \\frac{1}{T} \\; [\\text{Hz} = \\text{s}^{-1}], \\qquad v = \\frac{\\lambda}{T} = \\lambda f \\; [\\text{m/s}]$$",
-          "meaning": "حيث $T$ الزمن الدوري بالثانية، $f$ التردد بالهرتز، $\\lambda$ الطول الموجي بالمتر، و$v$ سرعة الموجة."
+          "formula": "$$f = \\frac{1}{T} \\;[\\text{Hz} = \\text{s}^{-1}], \\qquad v = \\frac{\\lambda}{T} = \\lambda f \\;[\\text{m/s}]$$",
+          "trigger": "`frequency`, `period`, `wavelength`, `wave speed` (الموجة الدورية)",
+          "unit": "$f$: $\\text{Hz}$ | $T$: $\\text{s}$ | $\\lambda$: $\\text{m}$ | $v$: $\\text{m/s}$",
+          "meaning": "يربط التردد والطول الموجي بالسرعة؛ وتذكّر أن $v = d/t$ أيضًا عند إعطاء مسافة وزمن!",
+          "mnemonic": "**في = لامدا إف ($v = \\lambda f$):** طول الخطوة × عدد الخطوات بالثانية = السرعة!"
         },
         {
-          "formula": "$$d = v t$$",
-          "meaning": "المسافة الكلية التي تقطعها الموجة خلال زمن $t$؛ وتذكر أن سرعة الموجة تعتمد على **الوسط** (مثلاً الصوت في الحديد $5120\\text{ m/s}$ أسرع بكثير من الهواء $344\\text{ m/s}$)."
+          "formula": "$$d = v t \\implies \\frac{t_1}{t_2} = \\frac{v_2}{v_1} \\quad (\\text{same distance } d)$$",
+          "trigger": "سؤال الوسطين (سلايد 3: صوت في أنبوب حديد مقابل الهواء)",
+          "unit": "نسبة عكسية بلا وحدة",
+          "meaning": "الوسط الأسرع (الحديد $5120\\text{ m/s}$) يقطع نفس المسافة في زمن أقل بكثير من الهواء ($344\\text{ m/s}$).",
+          "mnemonic": "**الأسرع يصل أبكر:** نسبة الزمنين عكس نسبة السرعتين ($t_1/t_2 = v_2/v_1$)!"
         }
       ],
-      "doctorTrap": "سؤال سلايد 3 (الطفلان على طرفي أنبوب الحديد): نسبة زمن وصول الصوت في الهواء إلى زمنه في الحديد هي $\\frac{t_{\\text{air}}}{t_{\\text{iron}}} = \\frac{v_{\\text{iron}}}{v_{\\text{air}}}$ (نسبة **عكسية** لأن الوسط الأسرع يحتاج زمنًا أقل!).",
+      "doctorTrap": "**فخّان خبيثان في الموجة الدورية:** (1) المسافة الرأسية من **القاع إلى القمة** (`trough to crest`) هي **$2A$** وليست $A$ (اقسمها على 2 لتجد السعة $A$!)؛ (2) المسافة الأفقية من قمة إلى القاع المجاور هي **$\\lambda/2$** وليست $\\lambda$!",
       "workedMiniExample": {
         "promptEn": "A periodic wave has frequency $f = 250\\text{ Hz}$ and wavelength $\\lambda = 1.4\\text{ m}$. Find its period $T$ and wave speed $v$.",
-        "stepsAr": "1) الزمن الدوري: $$T = \\frac{1}{f} = \\frac{1}{250} = 0.004\\text{ s}$$\n2) سرعة الموجة: $$v = \\lambda f = 1.4 \\times 250 = 350\\text{ m/s}$$"
+        "stepsAr": "1) **الزمن الدوري** ($T = 1/f$): $$T = \\frac{1}{250} = 0.004\\text{ s}$$\n2) **سرعة الموجة** ($v = \\lambda f$): $$v = 1.4 \\times 250 = 350\\text{ m/s}$$"
       },
-      "keywords": ["crest", "trough"],
-      "relatedBankTags": ["ch11_periodic_wave"],
-      "checkQuestionId": "lesson_ch11_check_01"
+      "keywords": [
+        "crest",
+        "trough"
+      ],
+      "relatedBankTags": [
+        "ch11_periodic_wave"
+      ],
+      "checkQuestionId": "lesson_ch11_check_01",
+      "estimatedMinutes": 6,
+      "coreSummary": "معادلة الموجة الدورية الأم هي **$v = \\lambda f = \\frac{\\lambda}{T}$** (حيث $f = 1/T$ بوحدة $\\text{Hz}$)، وسرعة الموجة يحددها **الوسط فقط** — وفي مسألة الوسطين (أنبوب الحديد والهواء) نسبة الزمنين **عكس** نسبة السرعتين: $\\frac{t_1}{t_2} = \\frac{v_2}{v_1}$!",
+      "solveRecipe": [
+        "**إذا أُعطيت مسافة $d$ وزمن $t$:** احسب السرعة أولًا $v = d/t$ ثم استخدم $\\lambda = v/f$.",
+        "**إذا أُعطي التردد بالكيلوهرتز (`kHz`) أو الميغاهرتز (`MHz`):** حوّله إلى $\\text{Hz}$ ($\\times 10^3$ أو $\\times 10^6$).",
+        "**في سؤال مقارنة زمنَي وصول في وسطين:** قسّم سرعة الوسط الأسرع على الأبطأ ($t_{\\text{slow}}/t_{\\text{fast}} = v_{\\text{fast}}/v_{\\text{slow}}$)."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "قانون أساسي",
+          "promptAr": "سمّع قانون التردد $f$ وقانون سرعة الموجة الدورية $v$، ووحدة كل رمز.",
+          "answerAr": "$f = 1/T$ ($\\text{Hz} = \\text{s}^{-1}$) و$v = \\lambda f = \\lambda/T$ ($\\text{m/s}$)."
+        },
+        {
+          "tagAr": "فخ الرسمة",
+          "promptAr": "إذا كانت المسافة الرأسية من القاع (`trough`) إلى القمة (`crest`) تساوي $12\\text{ cm}$، كم السعة $A$؟",
+          "answerAr": "السعة $A$ هي نصف هذه المسافة (من خط الاتزان للقمة فقط): $A = 12/2 = 6\\text{ cm}$."
+        },
+        {
+          "tagAr": "سلايد 3",
+          "promptAr": "طفلان على طرفي أنبوب حديد طويل: إذا كانت سرعة الصوت بالحديد $5120\\text{ m/s}$ وبالهواء $344\\text{ m/s}$، ما صيغة نسبة الزمن $t_{\\text{air}}/t_{\\text{iron}}$؟",
+          "answerAr": "نسبة عكسية: $\\frac{t_{\\text{air}}}{t_{\\text{iron}}} = \\frac{v_{\\text{iron}}}{v_{\\text{air}}} = \\frac{5120}{344} \\approx 14.9$."
+        }
+      ]
     },
     {
       "id": "ch11_s3",
       "titleAr": "سرعة الموجة المستعرضة على وتر مشدود ($v = \\sqrt{T/\\mu}$)",
       "titleEn": "Speed of a Transverse Wave on a Stretched String",
-      "intuition": "شدّ وترًا بقوة أكبر فتصبح الموجة عليه أسرع؛ أما إذا استخدمت حبلًا ثقيلًا وسميكًا (كتلة أكبر لكل متر $\\mu$) فتصبح الموجة أبطأ! فسرعة الموجة على الوتر تعتمد على عاملين فقط: الشد $T$ في البسط، والكثافة الطولية $\\mu = m/l$ في المقام تحت الجذر.",
+      "intuition": "**كيف تتخيلها؟** امسك وتر غيتار: إذا شددته أكثر (زيادة قوة الشد $T$) يرتد أسرع فتزيد سرعة الموجة $v$؛ أما إذا استخدمت حبلًا سميكًا ثقيلًا (زيادة الكتلة في كل متر $\\mu = m/l$) يصبح كسولًا وبطيئًا فتقلّ السرعة $v$!\n**فهم التناسب تحت الجذر:** لأن $T$ و$\\mu$ داخل **الجذر التربيعي**، فلكي تضاعف سرعة الموجة مرتين ($2v$) تحتاج زيادة الشد **أربع مرات** ($4T$)! وبالمثل، لا تعتمد سرعة الموجة على تردد اليد التي تهزّ الوتر — بل تعتمد على **الوتر نفسه** ($T$ و$\\mu$) فقط!\n**جسر الإنجليزي في التكنو:** `stretched string / cord / wire` ← $v = \\sqrt{T/\\mu}$؛ `mass per unit length` = $\\mu$ جاهزة؛ `total mass m and length l` ← احسب $\\mu = m/l$ أولًا (وحوّل الغرام إلى كيلوغرام $\\div 1000$!).",
       "imagePath": "./assets/images/ch11/ch11_p04_wave_on_string.png",
       "formulaBoard": [
         {
-          "formula": "$$v = \\sqrt{\\frac{T}{\\mu}}, \\qquad \\mu = \\frac{m}{l} \\; [\\text{kg/m}]$$",
-          "meaning": "انتبه! الرمز $T$ هنا هو قوة الشد في الحبل (Tension بوحدة $\\text{N}$) وليس الزمن الدوري! والرمز $\\mu$ هو الكتلة لكل وحدة طول."
+          "formula": "$$v = \\sqrt{\\frac{T}{\\mu}}, \\qquad \\mu = \\frac{m}{l} \\;[\\text{kg/m}]$$",
+          "trigger": "`transverse wave on a stretched string / cord / wire`",
+          "unit": "$T$: $\\text{N}$ (شدّ!) | $\\mu$: $\\text{kg/m}$ | $v$: $\\text{m/s}$",
+          "meaning": "تنبيه مهم: الرمز $T$ هنا هو **قوة الشد (`Tension`)** وليس الزمن الدوري! وإذا طُلب الشد $T$ فربّع الطرفين: $T = \\mu v^2$.",
+          "mnemonic": "**وتر مشدود = جذر (شد ÷ ثِقل المتر):** $v = \\sqrt{T/\\mu}$ — احسب $\\mu = m/l$ قبل الجذر!"
         }
       ],
-      "doctorTrap": "فخ الجذر التربيعي في التناسبات: إذا ضاعفنا الشد $T$ **أربع مرات** ($4T$) فإن السرعة تتضاعف **مرتين فقط** ($\\sqrt{4} = 2$). وإذا أُعطيت الكتلة بالغرام (g) حوّلها إلى كيلوغرام بالقسمة على $1000$!",
+      "doctorTrap": "**أخطر 3 أفخاخ في مسائل الوتر:** (1) تعويض الكتلة الكلية $m$ مكان $\\mu$ ونسيان القسمة على الطول $l$! (2) إعطاء الكتلة بالغرام (مثل `40 g` = $0.04\\text{ kg}$) ونسيان القسمة على $1000$! (3) نسيان الجذر التربيعي في التناسبات ($4T \\implies 2v$ وليس $4v$)!",
       "workedMiniExample": {
         "promptEn": "A $200\\text{ m}$ wire of total mass $8.0\\text{ kg}$ is under a tension of $640\\text{ N}$. Find the speed of a transverse wave on it.",
-        "stepsAr": "1) الكثافة الطولية: $\\mu = \\frac{m}{l} = \\frac{8.0}{200} = 0.04\\text{ kg/m}$.\n2) السرعة: $$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{640}{0.04}} = \\sqrt{16000} \\approx 126.5\\text{ m/s}$$"
+        "stepsAr": "1) **الكثافة الطولية** ($\\mu = m/l$): $\\mu = \\frac{8.0}{200} = 0.04\\text{ kg/m}$.\n2) **السرعة بالجذر:** $$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{640}{0.04}} = \\sqrt{16000} \\approx 126.5\\text{ m/s}$$"
       },
-      "keywords": ["transverse wave", "tension"],
-      "relatedBankTags": ["ch11_string_speed"],
-      "checkQuestionId": "lesson_ch11_check_02"
+      "keywords": [
+        "transverse wave",
+        "tension"
+      ],
+      "relatedBankTags": [
+        "ch11_string_speed"
+      ],
+      "checkQuestionId": "lesson_ch11_check_02",
+      "estimatedMinutes": 6,
+      "coreSummary": "سرعة الموجة المستعرضة على وتر مشدود هي **$v = \\sqrt{\\frac{T}{\\mu}}$** حيث **$T$ قوة الشد** ($\\text{N}$) و**$\\mu = m/l$ الكتلة لكل متر** ($\\text{kg/m}$) — احذر أن تعوّض الكتلة $m$ بدل $\\mu$!",
+      "solveRecipe": [
+        "**احسب الكثافة الطولية $\\mu$ أولًا:** إذا أعطاك الكتلة الكلية $m$ (بالكيلوغرام!) والطول $l$ (بالمتر!) فاقسم $\\mu = m/l$.",
+        "**احسب السرعة بالجذر:** $v = \\sqrt{T/\\mu}$ (أو إن طُلب الشد: $T = \\mu v^2$).",
+        "**إن ربطها بسؤال ثانٍ وطلب التردد $f$ أو $\\lambda$:** طبّق فورًا $f = v/\\lambda$!"
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "قانون الوتر",
+          "promptAr": "ما قانون سرعة الموجة المستعرضة على وتر مشدود؟ وكيف نحسب $\\mu$؟",
+          "answerAr": "$$v = \\sqrt{\\frac{T}{\\mu}}, \\qquad \\mu = \\frac{m}{l} \\;[\\text{kg/m}]$$"
+        },
+        {
+          "tagAr": "فخ الجذر",
+          "promptAr": "إذا زاد الشد في وتر إلى $4$ أضعاف ($4T$)، كم مرة تزداد سرعة الموجة عليه؟",
+          "answerAr": "تزداد **مرتين فقط** ($\\sqrt{4} = 2$) لأن الشد تحت الجذر التربيعي!"
+        },
+        {
+          "tagAr": "حساب عكسي",
+          "promptAr": "وتر كثافته الطولية $\\mu = 0.01\\text{ kg/m}$ وسرعة الموجة عليه $v = 50\\text{ m/s}$. كم قوة الشد $T$ فيه؟",
+          "answerAr": "نربّع الطرفين: $T = \\mu v^2 = 0.01 \\times 2500 = 25\\text{ N}$."
+        }
+      ]
     },
     {
       "id": "ch11_s4",
       "titleAr": "سرعة الموجات الطولية في الصلب والسائل وفخ الصدى ($2d$)",
       "titleEn": "Longitudinal Waves in Solids & Fluids + The Echo 2d Trap",
-      "intuition": "كل الموجات الميكانيكية تتبع القالب نفسه: $v = \\sqrt{\\frac{\\text{elastic factor}}{\\text{inertia factor}}}$ (عامل المرونة مقسومًا على عامل القصور). في قضيب صلب عامل المرونة هو معامل يونغ $Y$، وفي السائل أو الغاز هو معامل المرونة الحجمي $B$ (Bulk modulus). وعندما يرسل دولفين أو سونار نبضة صوتية لتنعكس عن جسم وتعود إليه (echo / reflection)، فالصوت يقطع المسافة **مرتين** ($d$ ذهابًا + $d$ إيابًا = $2d$)!",
+      "intuition": "**قالب عبقري يحفظك 3 قوانين بضربة واحدة!** كل سرعة موجة ميكانيكية تساوي $\\sqrt{\\frac{\\text{elastic factor}}{\\text{inertia factor}}}$ (جذر عامل المرونة مقسومًا على الكثافة):\\n- على وتر: $\\sqrt{T/\\mu}$.\\n- في قضيب صلب (`solid rod`): عامل المرونة هو معامل يونغ $Y$ ← $v = \\sqrt{Y/\\rho}$.\\n- في سائل أو غاز (`fluid`): عامل المرونة هو معامل الحجم $B$ (`Bulk modulus`) ← $v = \\sqrt{B/\\rho}$.\n**كيف تفهم فخ الصدى (`echo` / `dolphin`)؟** عندما يرسل دولفين أو سفينة سونار نبضة صوتية إلى سمكة أو صخرة تبعد مسافة $d$، يذهب الصوت مسافة $d$ ثم **ينعكس ويرجع** مسافة $d$ أخرى ليسمعه الدولفين! إذن المسافة الكلية التي قطعها الصوت هي **$2d$** خلال زمن الصدى $t$!\n**جسر الإنجليزي في التكنو:** `solid rod` $\\Rightarrow \\sqrt{Y/\\rho}$؛ `fluid / liquid / water` + `Bulk modulus B` $\\Rightarrow \\sqrt{B/\\rho}$؛ `echo / reflected back / dolphin` $\\Rightarrow t = 2d/v$ (أو $d = vt/2$!).",
       "imagePath": "./assets/images/ch11/ch11_p06_dolphin_echo.png",
       "formulaBoard": [
         {
-          "formula": "$$v_{\\text{solid rod}} = \\sqrt{\\frac{Y}{\\rho}}, \\qquad v_{\\text{fluid}} = \\sqrt{\\frac{B}{\\rho}}, \\qquad B = \\frac{\\rho\\Delta P}{\\Delta\\rho}$$",
-          "meaning": "حيث $Y$ معامل يونغ، $B$ معامل الحجم (مقياس مقاومة المائع للانضغاط)، و$\\rho$ كثافة الوسط بوحدة $\\text{kg/m}^3$."
+          "formula": "$$v_{\\text{solid}} = \\sqrt{\\frac{Y}{\\rho}}, \\qquad v_{\\text{fluid}} = \\sqrt{\\frac{B}{\\rho}}, \\qquad B = \\frac{\\rho\\,\\Delta P}{\\Delta\\rho}$$",
+          "trigger": "`longitudinal wave in solid rod` (صلب) أو `in fluid / water` (سائل)",
+          "unit": "$Y, B$: $\\text{N/m}^2$ (أو $\\text{Pa}$) | $\\rho$: $\\text{kg/m}^3$",
+          "meaning": "معامل الحجم $B$ يقيس مقاومة المائع للانضغاط (وله نفس وحدة الضغط والإجهاد $\\text{N/m}^2$!).",
+          "mnemonic": "**عائلة الجذور الثلاثة:** وتر $\\sqrt{T/\\mu}$ | صلب $\\sqrt{Y/\\rho}$ | سائل $\\sqrt{B/\\rho}$!"
         },
         {
-          "formula": "$$t_{\\text{echo}} = \\frac{2 d}{v}$$",
-          "meaning": "زمن سماع الانعكاس أو الصدى (reflection / echo) لجسم يبعد مسافة $d$."
+          "formula": "$$t_{\\text{echo}} = \\frac{2 d}{v} \\iff d = \\frac{v \\, t_{\\text{echo}}}{2}$$",
+          "trigger": "`echo` / `reflection` / `dolphin` / `sonar` (الصدى والانعكاس — سلايد 6)",
+          "unit": "$d$: البعد الأحادي بالمتر | $2d$: المسافة الكلية ذهابًا وإيابًا",
+          "meaning": "دائمًا يوجد عامل **2** في مسائل الصدى والانعكاس لأن الموجة تذهب وتعود!",
+          "mnemonic": "**صدى = رايح جاي ($2d$):** للزمن اضرب المسافة في $2$، وللبعد اقسم $vt$ على $2$!"
         }
       ],
-      "doctorTrap": "فخ الصدى الأشهر (سلايد 6: مثال الدولفين): إذا كان الجسم على بعد $100\\text{ m}$، المسافة الكلية التي تقطعها موجة الانعكاس هي $100 + 100 = 200\\text{ m}$ وليس $100\\text{ m}$! وإذا أعطاك السؤال زمن الصدى وطلب المسافة فاقسم الزمن على $2$!",
+      "doctorTrap": "**فخ الدولفين والسونار (سلايد 6):** نسيان الرقم **2** في الصدى! يعطيك السؤال أن الصدى عاد بعد $0.4\\text{ s}$ بسرعة $1500\\text{ m/s}$ ويطلب بُعد الصخرة: $vt = 600\\text{ m}$ (ذهاب وإياب!) ← البعد الحقيقي هو نصفها **$300\\text{ m}$**، وكلا الرقمين موجود في الخيارات!",
       "workedMiniExample": {
         "promptEn": "A sonar pulse travels at $1500\\text{ m/s}$ in seawater toward a rock $150\\text{ m}$ away. How long until the reflected echo returns?",
-        "stepsAr": "المسافة الكلية ذهابًا وإيابًا: $d_{\\text{total}} = 2 \\times 150 = 300\\text{ m}$.\nزمن عودة الصدى: $$t = \\frac{300}{1500} = 0.20\\text{ s}$$"
+        "stepsAr": "1) **المفتاح:** كلمة `reflected echo` ← المسافة الكلية ذهابًا وإيابًا $d_{\\text{tot}} = 2 \\times 150 = 300\\text{ m}$.\n2) **زمن عودة الصدى:** $$t = \\frac{2d}{v} = \\frac{300}{1500} = 0.20\\text{ s}$$"
       },
-      "keywords": ["longitudinal wave", "reflection"],
-      "relatedBankTags": ["ch11_longitudinal_echo"]
+      "keywords": [
+        "longitudinal wave",
+        "reflection"
+      ],
+      "relatedBankTags": [
+        "ch11_longitudinal_echo"
+      ],
+      "estimatedMinutes": 7,
+      "coreSummary": "جميع سرعات الموجات الميكانيكية تتبع قالبًا واحدًا **$v = \\sqrt{\\text{elastic}/\\text{inertia}}$**: في الصلب $\\sqrt{Y/\\rho}$ وفي السائل/الغاز $\\sqrt{B/\\rho}$ — وفي أسئلة **الصدى/الدولفين (`echo / reflection`)** المسافة الكلية ضعف البعد (**$2d = v t$**)!",
+      "solveRecipe": [
+        "**اختر جذر الوسط الصحيح:** قضيب صلب $\\sqrt{Y/\\rho}$ | سائل/ماء $\\sqrt{B/\\rho}$.",
+        "**في مسائل الصدى/الدولفين (`echo / reflected`):** اكتب فورًا $2d = v t$ قبل التعويض!",
+        "**تأكد من المطلوب:** طلب الزمن $\\Rightarrow t = 2d/v$؛ طلب بُعد الصخرة أو السمكة $\\Rightarrow d = vt/2$."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "عائلة الجذور",
+          "promptAr": "سمّع قوانين سرعة الموجات الثلاثة: على وتر، في قضيب صلب، وفي سائل.",
+          "answerAr": "وتر: $\\sqrt{T/\\mu}$ | قضيب صلب: $\\sqrt{Y/\\rho}$ | سائل: $\\sqrt{B/\\rho}$."
+        },
+        {
+          "tagAr": "فخ الصدى",
+          "promptAr": "دولفين أرسل نبضة صوتية في الماء ($v = 1500\\text{ m/s}$) وسمع صداها بعد $0.60\\text{ s}$. كم بُعد السمكة عنه؟",
+          "answerAr": "نقسم على 2 لأن الزمن ذهاب وإياب: $$d = \\frac{v t}{2} = \\frac{1500 \\times 0.60}{2} = 450\\text{ m}$$"
+        },
+        {
+          "tagAr": "وحدة معامل الحجم",
+          "promptAr": "ما قانون معامل الحجم $B$ بدلالة الضغط والكثافة؟ وما وحدته؟",
+          "answerAr": "$B = \\frac{\\rho\\,\\Delta P}{\\Delta\\rho}$، ووحدته **$\\text{N/m}^2$** (أو $\\text{Pa}$، نفس وحدة الضغط ومعامل يونغ)."
+        }
+      ]
     },
     {
       "id": "ch11_s5",
       "titleAr": "شدة الموجة والموجة الكروية ($I = P / 4\\pi r^2$)",
       "titleEn": "Wave Intensity & The Inverse-Square Law",
-      "intuition": "تخيّل جرسًا يرنّ في الفضاء المفتوح أو مركز زلزال: الطاقة الصوتية تتوزع بالتساوي على سطح كرة تكبر كلما ابتعدنا عن المصدر. ولأن مساحة سطح الكرة تزداد بمربع نصف القطر ($4\\pi r^2$)، فإن الشدة $I$ (الطاقة لكل ثانية ولكل متر مربع) تنخفض بسرعة حسب **قانون التربيع العكسي**: إذا ابتعدت $3$ أضعاف المسافة تقلّ الشدة $9$ مرات!",
+      "intuition": "**كيف تتخيلها؟** تخيّل مصباحًا أو جرسًا أو مركز زلزال يُطلق طاقة في كل الاتجاهات على شكل كرة تتوسّع! في البداية تتركز القدرة $P$ على كرة صغيرة فتكون الشدة عالية جدًا؛ وكلما ابتعدت توسّعت الكرة بمساحة سطح $4\\pi r^2$ فتتوزّع القدرة على مساحة أكبر وتضعف الشدة سريعًا.\n**سحر التربيع العكسي:** بما أن $I \\propto \\frac{1}{r^2}$:\\n- ابتعدت **ضعف** المسافة ($2r$) ← تقل الشدة إلى **الربع** ($1/4$).\\n- ابتعدت **3 أضعاف** المسافة ($3r$) ← تقل الشدة إلى **التسع** ($1/9$).\\n- اقتربت إلى **النصف** ($r/2$) ← تزداد الشدة **$4$ أضعاف**!\n**جسر الإنجليزي في التكنو:** `wave intensity` = $I$ ($\\text{W/m}^2$)؛ `spherical wave / point source` ← $I = P/(4\\pi r^2)$؛ وعند وجود بعدين $r_1, r_2$ (ولو بالـ $\\text{km}$!) استخدم النسبة مباشرة دون تحويل الوحدات!",
       "imagePath": "./assets/images/ch11/ch11_p07_spherical_wave.png",
       "formulaBoard": [
         {
-          "formula": "$$I = \\frac{\\text{Power}}{\\text{Area}} = \\frac{P}{4\\pi r^2} \\quad [\\text{W/m}^2]$$",
-          "meaning": "شدة الموجة الكروية عند مسافة $r$ من مصدر قدرته $P$ بالواط."
+          "formula": "$$I = \\frac{P}{A} = \\frac{P}{4\\pi r^2} \\qquad [\\text{W/m}^2]$$",
+          "trigger": "`spherical wave` + `power P` + `distance r` (إيجاد الشدة أو القدرة)",
+          "unit": "الشدة $I$: $\\text{W/m}^2$ | القدرة $P$: $\\text{W}$",
+          "meaning": "الشدة هي القدرة الواصلة لكل متر مربع؛ ولإيجاد قدرة المصدر: $P = 4\\pi r^2 I$.",
+          "mnemonic": "**شدة الكرة = قدرة ÷ مساحة الكرة ($4\\pi r^2$):** لا تنسَ رقم $4$ في مساحة الكرة!"
         },
         {
-          "formula": "$$\\frac{I_2}{I_1} = \\frac{r_1^2}{r_2^2} = \\left(\\frac{r_1}{r_2}\\right)^2$$",
-          "meaning": "قانون النسبة لمقارنة الشدة عند بعدين مختلفين من نفس المصدر (لا حاجة لتحويل $\\text{km}$ إلى $\\text{m}$ في النسبة!)."
+          "formula": "$$\\frac{I_2}{I_1} = \\left(\\frac{r_1}{r_2}\\right)^2$$",
+          "trigger": "مقارنة شدة موجة كروية عند مسافتين $r_1$ و$r_2$ (مثال الزلزال في سلايد 7)",
+          "unit": "نسبة عكسية مربعة (لا حاجة لتحويل $\\text{km}$!)",
+          "meaning": "انتبه للترتيب العكسي: $r_1$ فوق و$r_2$ تحت لأن الشدة تقل كلما زادت المسافة!",
+          "mnemonic": "**ابتعدت $n$ مرات $\\implies$ اقسم الشدة على $n^2$!**"
         }
       ],
-      "doctorTrap": "انتبه لترتيب الأرقام في النسبة العكسية! $I_2 / I_1 = (r_1 / r_2)^2$ (الأول فوق الثاني!). إذا ابتعدت ($r_2 > r_1$) فلا بد أن يكون الجواب $I_2$ **أصغر** من $I_1$ دائمًا.",
+      "doctorTrap": "**فخّان متكرران في الشدة الكروية:** (1) قلب النسبة $(r_2/r_1)^2$ بالخطأ فيزداد الصوت كلما ابتعدت — مستحيل! (2) نسيان رقم **$4$** في مساحة سطح الكرة ($4\\pi r^2$ وليس $\\pi r^2$!).",
       "workedMiniExample": {
         "promptEn": "An earthquake wave has intensity $I_1 = 9.0 \\times 10^5\\text{ W/m}^2$ at $r_1 = 50\\text{ km}$. Find its intensity $I_2$ at $r_2 = 150\\text{ km}$.",
-        "stepsAr": "نطبّق قانون النسبة العكسية المربعة مباشرة:\n$$I_2 = I_1 \\left(\\frac{r_1}{r_2}\\right)^2 = (9.0 \\times 10^5)\\left(\\frac{50}{150}\\right)^2 = (9.0 \\times 10^5)\\left(\\frac{1}{9}\\right) = 1.0 \\times 10^5\\text{ W/m}^2$$"
+        "stepsAr": "1) **نسبة البعدين:** ابتعدنا من $50\\text{ km}$ إلى $150\\text{ km}$ (أي $3$ أضعاف $\\Rightarrow$ الشدة تقل $3^2 = 9$ مرات).\n2) **التعويض:** $$I_2 = I_1 \\left(\\frac{r_1}{r_2}\\right)^2 = (9.0 \\times 10^5)\\left(\\frac{50}{150}\\right)^2 = \\frac{9.0 \\times 10^5}{9} = 1.0 \\times 10^5\\text{ W/m}^2$$"
       },
-      "keywords": ["spherical wave"],
-      "relatedBankTags": ["ch11_spherical_intensity"]
+      "keywords": [
+        "spherical wave"
+      ],
+      "relatedBankTags": [
+        "ch11_spherical_intensity"
+      ],
+      "estimatedMinutes": 6,
+      "coreSummary": "شدة الموجة الكروية هي القدرة موزعة على سطح كرة: **$I = \\frac{P}{4\\pi r^2}$** ($\\text{W/m}^2$)؛ وعند مقارنة بعدين من نفس المصدر تخضع لقانون **التربيع العكسي**: **$\\frac{I_2}{I_1} = \\left(\\frac{r_1}{r_2}\\right)^2$**!",
+      "solveRecipe": [
+        "**إذا أُعطيت القدرة $P$ ومسافة واحدة $r$:** حوّل $r$ للمتر وعوّض في $I = \\frac{P}{4\\pi r^2}$.",
+        "**إذا أُعطيت مسافتين $r_1, r_2$ وشدة $I_1$:** طبّق فورًا $I_2 = I_1 (r_1 / r_2)^2$ بدون تحويل الـ $\\text{km}$!",
+        "**فحص المنطق في ثانية:** إذا كان $r_2 > r_1$ (ابتعدنا) يجب أن يكون $I_2 < I_1$!"
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "قانون ووحدة",
+          "promptAr": "ما قانون شدة الموجة الكروية بدلالة القدرة $P$ والبعد $r$؟ وما وحدتها؟",
+          "answerAr": "$$I = \\frac{P}{4\\pi r^2}$$ ووحدتها **$\\text{W/m}^2$**."
+        },
+        {
+          "tagAr": "حساب ذهني",
+          "promptAr": "شدة صوت عند $5\\text{ m}$ هي $100\\text{ W/m}^2$. كم تصبح عند $25\\text{ m}$؟",
+          "answerAr": "تضاعفت المسافة $5$ مرات ← نقسم الشدة على $5^2 = 25$: $I_2 = 100 / 25 = 4\\text{ W/m}^2$."
+        },
+        {
+          "tagAr": "حساب القدرة",
+          "promptAr": "كيف تحسب قدرة مصدر نقطي $P$ إذا علمت شدته $I$ عند مسافة $r$؟",
+          "answerAr": "$$P = 4\\pi r^2 I$$"
+        }
+      ]
     },
     {
       "id": "ch11_s6",
       "titleAr": "العلاقة بين شدة الموجة وسعتها ($I \\propto A^2$ و $A_2/A_1 = r_1/r_2$)",
       "titleEn": "Relationship Between Wave Intensity & Amplitude",
-      "intuition": "كلما كانت سعة الاهتزاز $A$ أكبر، كانت الطاقة المنقولة أكبر — ليس خطيًا بل مع **مربع السعة** ($I \\propto A^2$)! وعندما نجمع هذه القاعدة مع الموجة الكروية ($I \\propto 1/r^2$) نأخذ الجذر للطرفين فتظهر نتيجة بسيطة جدًا: السعة $A$ تتناسب عكسيًا مع البعد $r$ فقط (بدون تربيع!).",
+      "intuition": "**كيف تربطها بالشدة في 10 ثوانٍ دون حفظ أعمى؟** طاقة الموجة (وشدتها $I$) تتناسب مع مربع السعة ($I = \\frac{A^2}{2\\rho v} \\implies I \\propto A^2$). فإذا تضاعفت السعة $A$ مرتين، تقفز الشدة $I$ إلى **$4$ أضعاف**!\n**والآن للموجة الكروية (سلايد 8):** نعلم أن $\\frac{I_2}{I_1} = \\left(\\frac{r_1}{r_2}\\right)^2$، ونعلم أيضًا أن $\\frac{I_2}{I_1} = \\left(\\frac{A_2}{A_1}\\right)^2$. ساوِهما وخذ الجذر التربيعي للطرفين ← يطير التربيع فورًا ويبقى: **$\\frac{A_2}{A_1} = \\frac{r_1}{r_2}$**!\n**جسر الإنجليزي في التكنو:** كلمة واحدة تصنع كل الفرق في السؤال:\\n- طلب `intensity ratio` ($I_2/I_1$) ← **مع تربيع**: $(r_1/r_2)^2$.\\n- طلب `amplitude ratio` ($A_2/A_1$) ← **بدون تربيع**: $r_1/r_2$!",
       "imagePath": "./assets/images/ch11/ch11_p08_intensity_amplitude_wave.png",
       "formulaBoard": [
         {
-          "formula": "$$I = \\frac{A^2}{2\\rho v} \\implies I \\propto A^2$$",
-          "meaning": "إذا تضاعفت السعة مرتين تزداد الشدة 4 مرات؛ وهذا يربط الشدة بالكثافة $\\rho$ وسرعة الموجة $v$."
+          "formula": "$$I = \\frac{A^2}{2\\rho v} \\implies I \\propto A^2 \\implies \\frac{I_2}{I_1} = \\left(\\frac{A_2}{A_1}\\right)^2$$",
+          "trigger": "`intensity and amplitude` (العلاقة بين الشدة والسعة)",
+          "unit": "تناسب طردي تربيعي",
+          "meaning": "مضاعفة السعة مرتين تضاعف الشدة $4$ مرات؛ وتقليل السعة للنصف يقلل الشدة للربع.",
+          "mnemonic": "**الشدة $I$ تحب التربيع دائمًا:** طردي مع $A^2$ وعكسي مع $r^2$!"
         },
         {
-          "formula": "$$\\frac{A_2^2}{A_1^2} = \\frac{r_1^2}{r_2^2} \\implies \\frac{A_2}{A_1} = \\frac{r_1}{r_2}$$",
-          "meaning": "نسبة السعتين لموجة كروية عكس نسبة المسافتين فقط (بدون تربيع!)."
+          "formula": "$$\\frac{A_2}{A_1} = \\frac{r_1}{r_2} \\qquad (\\text{spherical wave — NO square!})$$",
+          "trigger": "`amplitude ratio` of a spherical wave at $r_1$ and $r_2$ (سلايد 8)",
+          "unit": "نسبة عكسية خطية بدون تربيع",
+          "meaning": "السعة تقل عكسيًا مع البعد $r$ مباشرة دون تربيع.",
+          "mnemonic": "**السعة $A$ بدون تربيع، الشدة $I$ بالتربيع!** ($A_2/A_1 = r_1/r_2$ | $I_2/I_1 = (r_1/r_2)^2$)."
         }
       ],
-      "doctorTrap": "ميّز بدقة في نص السؤال: هل طلب نسبة **الشدة** ($I_2/I_1 = r_1^2/r_2^2$ مع تربيع) أم طلب نسبة **السعة** ($A_2/A_1 = r_1/r_2$ بدون تربيع، كما في سلايد 8)? قراءة كلمة واحدة (`intensity` مقابل `amplitude`) تحدد وجود التربيع من عدمه!",
+      "doctorTrap": "**فخ سلايد 8 (الزلزال — نسبة السعة مقابل الشدة):** إذا سأل عن نسبة **الشدة** عند $20\\text{ km}$ و$80\\text{ km}$ فالجواب $(20/80)^2 = 1/16 = 0.0625$؛ أما إذا سأل عن نسبة **السعة** فالجواب $20/80 = 1/4 = 0.25$! قراءة كلمة واحدة تحمي علامتين!",
       "workedMiniExample": {
         "promptEn": "Find the amplitude ratio $A_2/A_1$ of a spherical earthquake wave detected at $r_1 = 20\\text{ km}$ and $r_2 = 80\\text{ km}$ from the source.",
-        "stepsAr": "نستخدم نسبة السعة للموجة الكروية بدون تربيع:\n$$\\frac{A_2}{A_1} = \\frac{r_1}{r_2} = \\frac{20}{80} = 0.25$$"
+        "stepsAr": "1) **المفتاح:** المطلوب `amplitude ratio` ($A_2/A_1$) ← عكسي **بدون تربيع**.\n2) **التعويض:** $$\\frac{A_2}{A_1} = \\frac{r_1}{r_2} = \\frac{20}{80} = 0.25$$"
       },
-      "keywords": ["spherical wave"],
-      "relatedBankTags": ["ch11_intensity_amplitude"],
-      "checkQuestionId": "lesson_ch11_check_03"
+      "keywords": [
+        "spherical wave"
+      ],
+      "relatedBankTags": [
+        "ch11_intensity_amplitude"
+      ],
+      "checkQuestionId": "lesson_ch11_check_03",
+      "estimatedMinutes": 5,
+      "coreSummary": "شدة الموجة تتناسب مع **مربع السعة ($I \\propto A^2$)**؛ وبدمجها مع $I \\propto 1/r^2$ للموجة الكروية وأخذ الجذر، تكون نسبة **السعتين عكس المسافتين بدون تربيع**: **$\\frac{A_2}{A_1} = \\frac{r_1}{r_2}$**!",
+      "solveRecipe": [
+        "**ضع خطًا تحت الكلمة المطلوبة في السؤال:** هل هي `intensity` ($I$) أم `amplitude` ($A$)؟",
+        "**إذا كانت `intensity` عند بعدين:** ربّع النسبة العكسية $(r_1/r_2)^2$.",
+        "**إذا كانت `amplitude` عند بعدين:** خذ النسبة العكسية **بدون تربيع** $r_1/r_2$!"
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "مقارنة قاتلة",
+          "promptAr": "موجة كروية ابتعدنا عنها $4$ أضعاف المسافة ($r_2 = 4 r_1$). ماذا يحدث لكل من: (أ) الشدة $I$، (ب) السعة $A$؟",
+          "answerAr": "(أ) الشدة تقل **$16$ مرة** ($1/4^2$). (ب) السعة تقل **$4$ مرات** فقط ($1/4$ بدون تربيع!)."
+        },
+        {
+          "tagAr": "تناسب السعة",
+          "promptAr": "إذا زادت سعة موجة $3$ أضعاف ($3A$) في نفس الوسط، كم مرة تزداد شدتها $I$؟",
+          "answerAr": "تزداد **$9$ مرات** ($3^2 = 9$) لأن $I \\propto A^2$."
+        },
+        {
+          "tagAr": "قانون سلايد 8",
+          "promptAr": "ما صيغة الشدة $I$ بدلالة السعة $A$ والكثافة $\\rho$ والسرعة $v$؟",
+          "answerAr": "$$I = \\frac{A^2}{2\\rho v}$$"
+        }
+      ]
+    },
+    {
+      "id": "ch11_review",
+      "isReviewSlide": true,
+      "estimatedMinutes": 7,
+      "titleAr": "المراجعة الشاملة السريعة للفصل 11 (80% من علامات الفصل في 7 دقائق)",
+      "titleEn": "Chapter 11 Master Review Sheet: Vibrations & Waves",
+      "coreSummary": "الفصل الحادي عشر سهل جدًا ومضمون العلامات الكاملة: **الموجة تنقل طاقة فقط**؛ معادلة الأم **$v = \\lambda f$**؛ عائلة الجذور الثلاثة (**وتر $\\sqrt{T/\\mu}$، صلب $\\sqrt{Y/\\rho}$، سائل $\\sqrt{B/\\rho}$**)؛ **الصدى $2d = vt$**؛ والكروية (**$I$ بالتربيع، $A$ بدون تربيع**)!",
+      "keywords": [
+        "transverse wave",
+        "longitudinal wave",
+        "crest",
+        "trough",
+        "reflection",
+        "spherical wave"
+      ],
+      "decisionMap": [
+        {
+          "triggerEn": "what does a wave carry / transverse vs longitudinal",
+          "actionAr": "تنقل الطاقة فقط (لا الجزيئات)؛ وتر/ضوء = $\\perp$ مستعرضة؛ صوت = $\\parallel$ طولية.",
+          "formula": "$\\text{Energy only} \\;\\;|\\;\\; \\text{Sound = Longitudinal}$"
+        },
+        {
+          "triggerEn": "periodic wave ($f, T, \\lambda, v$)",
+          "actionAr": "التردد مقلوب الزمن الدوري، والسرعة = طول الموجة × التردد.",
+          "formula": "$f = 1/T, \\;\\; v = \\lambda f = d/t$"
+        },
+        {
+          "triggerEn": "travel time ratio in two media (air vs iron)",
+          "actionAr": "نسبة الزمنين **عكس** نسبة السرعتين لنفس المسافة.",
+          "formula": "$t_1/t_2 = v_2/v_1$"
+        },
+        {
+          "triggerEn": "transverse wave on stretched string / cord",
+          "actionAr": "احسب $\\mu = m/l$ بالكيلوغرام/متر أولًا ($T$ هنا شدّ بالنيوتن!).",
+          "formula": "$v = \\sqrt{T/\\mu}, \\;\\; \\mu = m/l$"
+        },
+        {
+          "triggerEn": "longitudinal wave in solid rod vs fluid",
+          "actionAr": "صلب = معامل يونغ $Y$؛ سائل/غاز = معامل الحجم $B$.",
+          "formula": "$v = \\sqrt{Y/\\rho} \\;\\;|\\;\\; v = \\sqrt{B/\\rho}$"
+        },
+        {
+          "triggerEn": "echo / reflection / dolphin / sonar",
+          "actionAr": "رايح جاي = ضعف المسافة ($2d$)! لا تنسَ الرقم $2$.",
+          "formula": "$2d = v t \\iff t = 2d/v$"
+        },
+        {
+          "triggerEn": "spherical wave intensity $I$ vs amplitude $A$",
+          "actionAr": "الشدة $I$ بالتربيع العكسي؛ والسعة $A$ عكسية **بدون تربيع**!",
+          "formula": "$I = \\frac{P}{4\\pi r^2}, \\;\\; \\frac{I_2}{I_1} = \\left(\\frac{r_1}{r_2}\\right)^2, \\;\\; \\frac{A_2}{A_1} = \\frac{r_1}{r_2}$"
+        }
+      ],
+      "formulaBoard": [
+        {
+          "formula": "$$f = \\frac{1}{T} \\;[\\text{Hz}], \\qquad v = \\lambda f = \\frac{\\lambda}{T} = \\frac{d}{t} \\;[\\text{m/s}]$$",
+          "trigger": "الموجة الدورية (التردد، الزمن الدوري، الطول الموجي، السرعة)",
+          "unit": "$f$: $\\text{Hz}$ | $\\lambda$: $\\text{m}$ | $v$: $\\text{m/s}$",
+          "meaning": "المعادلة الأم لكل مسائل الموجات؛ وسرعة الموجة تعتمد على خصائص الوسط فقط.",
+          "mnemonic": "في = لامدا إف ($v = \\lambda f$)."
+        },
+        {
+          "formula": "$$v_{\\text{string}} = \\sqrt{\\frac{T}{\\mu}} \\;(\\mu = \\frac{m}{l}), \\qquad v_{\\text{solid}} = \\sqrt{\\frac{Y}{\\rho}}, \\qquad v_{\\text{fluid}} = \\sqrt{\\frac{B}{\\rho}}$$",
+          "trigger": "عائلة الجذور الثلاثة لسرعة الموجات الميكانيكية",
+          "unit": "السرعة: $\\text{m/s}$ | $Y, B$: $\\text{N/m}^2$",
+          "meaning": "دائمًا جذر (عامل المرونة ÷ عامل الكثافة).",
+          "mnemonic": "وتر ($T/\\mu$) | صلب ($Y/\\rho$) | سائل ($B/\\rho$) — كلها تحت الجذر!"
+        },
+        {
+          "formula": "$$t_{\\text{echo}} = \\frac{2 d}{v}, \\qquad I = \\frac{P}{4\\pi r^2} \\;[\\text{W/m}^2]$$",
+          "trigger": "الصدى والانعكاس + شدة الموجة الكروية",
+          "unit": "$I$: $\\text{W/m}^2$ | $P$: $\\text{W}$",
+          "meaning": "الصدى يقطع $2d$؛ والشدة الكروية تقسم القدرة على $4\\pi r^2$.",
+          "mnemonic": "صدى = $2d$ | كرة = $4\\pi r^2$."
+        },
+        {
+          "formula": "$$I \\propto A^2, \\qquad \\frac{I_2}{I_1} = \\left(\\frac{r_1}{r_2}\\right)^2, \\qquad \\frac{A_2}{A_1} = \\frac{r_1}{r_2}$$",
+          "trigger": "نسب الشدة والسعة لموجة كروية عند بعدين",
+          "unit": "نسب بلا وحدة (لا حاجة لتحويل $\\text{km}$)",
+          "meaning": "الشدة مربّعة ($r^2$ و$A^2$)، بينما السعة $A$ خطية عكسية مع $r$ بدون تربيع.",
+          "mnemonic": "الشدة $I$ بالتربيع، السعة $A$ بدون تربيع!"
+        }
+      ],
+      "unitCheatSheet": [
+        {
+          "label": "وحدات الحفظ المضمونة",
+          "rule": "التردد $f$: $\\text{Hz} = \\text{s}^{-1}$ | الشدة $I$: $\\text{W/m}^2$ | معامل الحجم $B$: $\\text{N/m}^2$ | $\\mu$: $\\text{kg/m}$."
+        },
+        {
+          "label": "تحويلات التردد والكتلة",
+          "rule": "$1\\text{ kHz} = 10^3\\text{ Hz}$ | $1\\text{ MHz} = 10^6\\text{ Hz}$ | $1\\text{ g} = 10^{-3}\\text{ kg}$."
+        },
+        {
+          "label": "قمة لقاع مقابل قمة لقمة",
+          "rule": "أفقيًا: قمة لقمة $= \\lambda$، قمة لقاع $= \\lambda/2$ | رأسيًا: قاع لقمة $= 2A$."
+        },
+        {
+          "label": "عامل الصدى ($2$)",
+          "rule": "أي كلمة `echo / reflection / returns` $\\implies d_{\\text{total}} = 2d$!"
+        }
+      ],
+      "topTraps": [
+        "**فخ تعويض $m$ بدل $\\mu$ على الوتر:** يجب قسمة الكتلة على الطول أولًا ($\\mu = m/l$) وتحويل الغرام إلى كيلوغرام!",
+        "**فخ الصدى ($2d$):** نسيان الضرب في $2$ لحساب الزمن، أو نسيان القسمة على $2$ لحساب البعد $d = vt/2$!",
+        "**فخ الخلط بين الشدة $I$ والسعة $A$:** للشدة ربّع النسبة $(r_1/r_2)^2$، وللسعة **لا تربّع** ($r_1/r_2$)!",
+        "**فخ نسبة الزمنين في وسطين:** الأسرع زمنه أقل ← $t_1/t_2 = v_2/v_1$ (عكسية!).",
+        "**فخ المسافة من القاع للقمة:** المسافة الرأسية الكاملة تساوي $2A$ وليس $A$!",
+        "**فخ طبيعة الصوت:** الصوت في الهواء والماء موجة **طولية (`longitudinal`)** والموجة تنقل **الطاقة فقط**."
+      ],
+      "memoryCards": [
+        {
+          "tagAr": "نظري #1",
+          "promptAr": "ما نوع موجة الصوت في الماء والهواء؟ وماذا تنقل الموجة؟",
+          "answerAr": "موجة **طولية (`longitudinal`)** تهتز جزيئاتها بموازاة الانتشار، وتنقل **الطاقة فقط** (`energy only`)."
+        },
+        {
+          "tagAr": "عائلة الجذور",
+          "promptAr": "ما القوانين الثلاثة لسرعة الموجة: على وتر، في صلب، وفي سائل؟",
+          "answerAr": "وتر: $\\sqrt{T/\\mu}$ | صلب: $\\sqrt{Y/\\rho}$ | سائل: $\\sqrt{B/\\rho}$."
+        },
+        {
+          "tagAr": "فخ الوتر",
+          "promptAr": "وتر طوله $50\\text{ m}$ وكتلته $2\\text{ kg}$ مشدود بقوة $400\\text{ N}$. كم سرعة الموجة المستعرضة عليه؟",
+          "answerAr": "$\\mu = 2/50 = 0.04\\text{ kg/m} \\implies v = \\sqrt{400/0.04} = \\sqrt{10000} = 100\\text{ m/s}$."
+        },
+        {
+          "tagAr": "فخ الصدى",
+          "promptAr": "أرسل سونار نبضة بسرعة $1500\\text{ m/s}$ وسمع الصدى بعد $0.20\\text{ s}$. كم بُعد الصخرة؟",
+          "answerAr": "$$d = \\frac{v t}{2} = \\frac{1500 \\times 0.20}{2} = 150\\text{ m}$$"
+        },
+        {
+          "tagAr": "الشدة مقابل السعة",
+          "promptAr": "عند الابتعاد $3$ أضعاف المسافة عن مصدر كروي: بكم تقل الشدة $I$؟ وبكم تقل السعة $A$؟",
+          "answerAr": "الشدة تقل **$9$ مرات** ($3^2$)، بينما السعة تقل **$3$ مرات** فقط!"
+        },
+        {
+          "tagAr": "قانون القدرة",
+          "promptAr": "ما قانون شدة الموجة الكروية بدلالة القدرة $P$، وما وحدة كل من $I$ و$B$؟",
+          "answerAr": "$I = \\frac{P}{4\\pi r^2}$ | وحدة $I$: $\\text{W/m}^2$ | وحدة $B$: $\\text{N/m}^2$."
+        },
+        {
+          "tagAr": "الموجة الدورية",
+          "promptAr": "موجة ترددها $50\\text{ Hz}$ تقطع $300\\text{ m}$ في $1.5\\text{ s}$. كم طولها الموجي $\\lambda$؟",
+          "answerAr": "$v = 300/1.5 = 200\\text{ m/s} \\implies \\lambda = v/f = 200/50 = 4.0\\text{ m}$."
+        }
+      ]
     }
   ],
   "checkQuestions": [
